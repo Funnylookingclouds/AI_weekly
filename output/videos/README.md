@@ -1,0 +1,18 @@
+# AI Bounce – videoarkiv
+
+Alla färdiga videor (Studio v3 / Comedy Club, poster-intro + outro med jingel). Varje video har en YouTube-beskrivning med samma namn (`.youtube.md`).
+
+| # | Fil | Titel (YouTube) | Kort beskrivning | Längd |
+|---|---|---|---|---|
+| 1 | [weekly_1_wk43.mp4](weekly_1_wk43.mp4) | AI Just Doubled Long-Range Weather Forecasts 🌦️ | Vecka 43: AI fördubblar träffsäkerheten i väderprognoser 2–6 veckor fram, Carbon-X låter dig "chatta med DNA", robotkemilabb för nya läkemedel. | 58.0 s |
+| 2 | [weekly_2_wk44.mp4](weekly_2_wk44.mp4) | AI Claims 3 of Science's Hardest Problems in 1 Day 🤯 | Vecka 44: OpenAI hävdar bevis inom matte, datavetenskap och fysik (ej granskat), Genie 4 bygger världar från text, Metas hemrobot Max (rapporterad). | 51.4 s |
+| 3 | [weekly_3_wk46.mp4](weekly_3_wk46.mp4) | AI Just Beat 8 Brain Tumor Experts 🧠 | Vecka 46: AI slår åtta hjärntumörexperter (97 %), AlphaProof Code verifierar Signals kryptering, AlphaGenome 2 läser DNA cell för cell. | 54.4 s |
+| 4 | [weekly_4_wk47.mp4](weekly_4_wk47.mp4) | AI May Have Solved a $1,000,000 Math Problem 🤯 | Vecka 47: påstått AI-assisterat bevis av Riemannhypotesen, AI hittar dold hjärtsvikt (78 % vs 48 %), Inkling 2 Mini körs offline på laptop. | 55.5 s |
+| 5 | [weekly_5_wk48.mp4](weekly_5_wk48.mp4) | The AI Riemann Proof Just Passed Its Computer Check 🔋 | Vecka 48 med Wattson som programledare: Riemannbeviset klarar datorkontrollen (mänsklig granskning pågår), GPT-6 designar proteiner, AI i läkemedelsutveckling. | 53.6 s |
+| 6 | [special_1_ai-origins.mp4](special_1_ai-origins.mp4) | Who Invented the Term "Artificial Intelligence"? 🤯 | Special: termen AI myntades 1955 (McCarthy m.fl.), Dartmouth-workshopen 1956 och Turings "Can machines think?" från 1950. | 50.7 s |
+| 7 | [special_2_12-months.mp4](special_2_12-months.mp4) | How Fast Is AI Really Improving? 12 Months, Measured 📈 | Special: AI klarar ~10× längre uppgifter än för ett år sedan (METR) och samma prestanda kostar ~13× mindre (Epoch AI). | 49.1 s |
+| 8 | [special_3_electricity.mp4](special_3_electricity.mp4) | How Much Electricity Does AI Really Use? ⚡ | Special, myt vs fakta: datacenter ≈ 1,5 % av världens el, AI ≈ 0,5 % – men nästan dubbelt så mycket till 2030. Chip vs Wattson. | 48.9 s |
+| 9 | [special_4_alphago.mp4](special_4_alphago.mp4) | The AI Move That Shocked the World (1 in 10,000) 🤯 | Special: AlphaGo vs Lee Sedol 2016 – drag 37 med 1 på 10 000 chans, Lees "God's Touch"-svar och 4–1 till AlphaGo. | 43.7 s |
+| 10 | [special_5_ai-jokes.mp4](special_5_ai-jokes.mp4) | Can AI Actually Be Funny? 2023 vs 2026 😂 | Comedy Club: ChatGPT drog samma 25 skämt 2023, 2024 bedömdes AI-skämt roligare än människors – plus ett nytt AI-skrivet skämt. Bouncy. | 51.0 s |
+| 11 | [special_6_roast-battle.mp4](special_6_roast-battle.mp4) | Has AI Ever Won a Roast Battle? 🔥 | Comedy Club: verkliga roast-battles AI vs människa (New York, Toronto, San Francisco), sedan Bouncy vs Ture – slutställning 1–1. | 46.1 s |
+| 12 | [joke_1_ai-cross-the-road.mp4](joke_1_ai-cross-the-road.mp4) | Why Did the AI Cross the Road? 🐔🤖 | Veckans skämt #1: Bouncy på scenen – "It was trained on chicken data!" + ba-dum-tss och skrattande publik. | 14.3 s |
