@@ -1,32 +1,34 @@
 #!/usr/bin/env bash
 # publish_release.sh <release-tag> "<title>" <notes.md> <file>...
-# Pushes a temporary upload-<tag> tag; the "Publish release" workflow creates the GitHub Release.
-# Files > 95 MB are split into parts for the upload commit only (never on a branch).
+# Writes release/<tag>.json (+ split parts for files > 95 MB, + copies of untracked files),
+# commits and pushes them on the current branch. Then start the "Publish release" workflow
+# (workflow_dispatch, input manifest=release/<tag>.json) – it creates the GitHub Release.
+# After the release is up, `publish_release.sh --cleanup <tag>` removes the parts from the tree.
 set -euo pipefail
 cd "$(git rev-parse --show-toplevel)"
+if [ "$1" = "--cleanup" ]; then
+  git rm -rq --ignore-unmatch "release/parts/$2" "release/files/$2"; git commit -qm "Release $2: remove upload parts" || true; exit 0
+fi
 TAG=$1; TITLE=$2; NOTES=$3; shift 3
-BR=$(git rev-parse --abbrev-ref HEAD); TARGET=$(git rev-parse HEAD)
-WT=$(mktemp -d); git worktree add -q --detach "$WT" "$TARGET"
-mkdir -p "$WT/release"
-FILES=(); declare -A PARTS
+TARGET=$(git rev-parse HEAD)
+mkdir -p release; FILES=(); PJSON="{"
 for f in "$@"; do
-  sz=$(stat -c%s "$f")
+  b=$(basename "$f"); sz=$(stat -c%s "$f")
   if [ "$sz" -gt 95000000 ]; then
-    b=$(basename "$f"); mkdir -p "$WT/release/parts"
-    split -b 95M -d "$f" "$WT/release/parts/$b.part"
-    PARTS[$b]=$(cd "$WT" && ls release/parts/$b.part* | tr '\n' ' ')
+    d="release/parts/$TAG"; mkdir -p "$d"; split -b 95M -d "$f" "$d/$b.part"
+    PJSON+="\"$b\": [$(ls $d/$b.part* | sed 's/.*/"&"/' | paste -sd,)],"
   elif git ls-files --error-unmatch "$f" >/dev/null 2>&1 && git diff --quiet HEAD -- "$f"; then
     FILES+=("$f")
   else
-    mkdir -p "$WT/release/files"; cp "$f" "$WT/release/files/"; FILES+=("release/files/$(basename "$f")")
+    d="release/files/$TAG"; mkdir -p "$d"; cp "$f" "$d/"; FILES+=("$d/$b")
   fi
 done
-python3 - "$WT/release/manifest.json" "$TAG" "$TITLE" "$TARGET" "$NOTES" "${FILES[@]:-}" <<PY
+PJSON="${PJSON%,}}"
+python3 - "release/$TAG.json" "$TAG" "$TITLE" "$TARGET" "$NOTES" "$PJSON" "${FILES[@]:-}" <<'PY'
 import json,sys
-out,tag,title,target,notes,*files=sys.argv[1:]
-parts={k:v.split() for k,v in {$(for k in "${!PARTS[@]}"; do printf '"%s":"%s",' "$k" "${PARTS[$k]}"; done)}.items()}
-json.dump({"tag":tag,"title":title,"target":target,"notes":open(notes).read(),"files":[f for f in files if f],"parts":parts},open(out,"w"),indent=1)
+out,tag,title,target,notes,parts,*files=sys.argv[1:]
+json.dump({"tag":tag,"title":title,"target":target,"notes":open(notes).read(),"files":[f for f in files if f],"parts":json.loads(parts)},open(out,"w"),indent=1)
 PY
-( cd "$WT" && git add -A release && git commit -qm "Release upload: $TAG" && git tag -f "upload-$TAG" && git push -q origin "upload-$TAG" )
-git worktree remove --force "$WT"; git tag -d "upload-$TAG" >/dev/null
-echo "Pushed upload-$TAG – release will appear at https://github.com/Funnylookingclouds/AI_weekly/releases/tag/$TAG"
+git add release && git commit -qm "Release upload: $TAG"
+for i in 1 2 3 4; do git push -q origin HEAD && break || sleep $((2**i)); done
+echo "Manifest: release/$TAG.json – trigger workflow 'Publish release' on $(git rev-parse --abbrev-ref HEAD)"
