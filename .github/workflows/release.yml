@@ -1,0 +1,45 @@
+# Publishes GitHub Releases from an "upload-*" tag.
+# The tagged commit carries release/manifest.json (+ optional split parts for files > 100 MB).
+# The workflow reassembles the files, creates/updates the release on its own tag (pointing at
+# the manifest's target commit) and deletes the temporary upload tag so the parts are not kept.
+name: Publish release
+on:
+  push:
+    tags: ["upload-*"]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: false
+      - name: Assemble files
+        run: |
+          set -euo pipefail
+          M=release/manifest.json
+          mkdir -p dist
+          # whole files already in the repo
+          for f in $(jq -r '.files[]?' $M); do cp "$f" dist/; done
+          # files split into parts (each < 100 MB)
+          for name in $(jq -r '.parts // {} | keys[]' $M); do
+            jq -r --arg n "$name" '.parts[$n][]' $M | xargs cat > "dist/$name"
+          done
+          ls -la dist
+      - name: Create or update release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          M=release/manifest.json
+          TAG=$(jq -r .tag $M); TITLE=$(jq -r .title $M); TARGET=$(jq -r .target $M)
+          jq -r .notes $M > notes.md
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" dist/* --clobber
+            gh release edit "$TAG" --title "$TITLE" --notes-file notes.md
+          else
+            gh release create "$TAG" dist/* --target "$TARGET" --title "$TITLE" --notes-file notes.md
+          fi
+      - name: Remove temporary upload tag
+        run: git push origin ":refs/tags/${GITHUB_REF_NAME}"
