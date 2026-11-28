@@ -14,6 +14,23 @@ export type BouncyMood = "talk" | "laugh" | "wink" | "wow" | "bored";
 type W = { start: number; end: number; word: string };
 
 /** 0..1 mouth opening from word timings (syllable-ish flapping inside each word). */
+export type Talk = { open: number; round: number; stress: number };
+/**
+ * Richer lip-sync: opening + mouth shape (round "oo/oh/w" vs wide "ee/i") + stress (keywords and the
+ * start of each word raise the brows / nod the head). Use with <Toon {...talk(WORDS, t)} />.
+ */
+export const talk = (words: (W & { keyword?: boolean })[], t: number): Talk => {
+  const w = words.find((x) => t >= x.start && t <= x.end + 0.04);
+  if (!w) return { open: 0, round: 0, stress: 0 };
+  const open = mouthOpen(words, t);
+  const vs = w.word.toLowerCase().replace(/[^aeiouyw]/g, "") || "a";
+  const ph = Math.min(0.999, Math.max(0, (t - w.start) / Math.max(0.08, w.end - w.start)));
+  const v = vs[Math.floor(ph * vs.length)];
+  const round = "ouw".includes(v) ? 1 : "eiy".includes(v) ? -0.6 : 0;
+  const stress = (w.keyword ? 1 : 0.35) * Math.max(0, 1 - ph * 1.6);
+  return { open, round, stress };
+};
+
 export const mouthOpen = (words: W[], t: number) => {
   const w = words.find((x) => t >= x.start && t <= x.end + 0.04);
   if (!w) return 0;

@@ -7,6 +7,7 @@ import React from "react";
 import { AbsoluteFill, random, spring, useCurrentFrame } from "remotion";
 import { PaperBurst } from "./room";
 import { WORDS } from "../timing";
+import { talk } from "../presenter/Bouncy";
 import { Toon, type CastId } from "./cast";
 import type { Expr } from "./rig";
 
@@ -113,7 +114,7 @@ export const Ensemble: React.FC<{ members: Member[]; t: number; open: number; ti
           <React.Fragment key={m.id}>
           {room && <div style={{ position: "absolute", left: x - size * 0.42 * shadowK, top: FLOOR - 26, width: size * 0.84 * shadowK, height: 44, borderRadius: "50%", background: "radial-gradient(ellipse, #000c, transparent 70%)", opacity: 0.75 * shadowK }} />}
           <div style={{ position: "absolute", left: x - size / 2, top: top + jump, transform: `scale(${2 - sqY}, ${sqY})`, transformOrigin: "50% 100%", filter: `drop-shadow(0 0 22px ${tint}aa) ${front || n >= 4 ? "" : "brightness(0.82) saturate(0.9)"}`, zIndex: front ? 2 : 1 }}>
-            <Toon id={m.id} expr={m.expr} f={f + k * 17} size={size} yaw={k === speakerIdx ? Math.sin(t / 1.5) * 0.3 : lookX * 0.5} open={m.talk ? open : 0} look={{ x: lookX, y: -0.1 }} />
+            <Toon id={m.id} expr={m.expr} f={f + k * 17} size={size} yaw={k === speakerIdx ? Math.sin(t / 1.5) * 0.3 : lookX * 0.5} {...(m.talk ? talk(WORDS, t) : {})} look={{ x: lookX, y: -0.1 }} />
           </div>
           {room && isSp && kw && <PaperBurst x={x} y={top + size * 0.25} age={kwAge} seed={`${kw.start}`} />}
           </React.Fragment>

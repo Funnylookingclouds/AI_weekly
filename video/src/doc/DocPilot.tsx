@@ -11,7 +11,7 @@ import { WORDS, FPS, TOTAL_SEC } from "../timing";
 import { P, HAND, tornPath, clamp } from "../presenter/kit";
 import { Toon, CAST, type CastId } from "../cast/cast";
 import type { Expr } from "../cast/rig";
-import { mouthOpen } from "../presenter/Bouncy";
+import { talk } from "../presenter/Bouncy";
 import { Wordmark, Ball } from "../brand/Brand";
 import { mix } from "../cast/room";
 
@@ -86,31 +86,45 @@ const Timeline: React.FC<{ year: number; from: number }> = ({ year, from }) => {
 };
 
 /** commentary booth: a cast member behind a paper desk with a mic (full = close-up, else corner) */
+/** where each character's face sits inside the Toon viewBox (y units, viewBox is -300..300) */
+const FACE_Y: Record<CastId, number> = { pixel: 25, lumi: -25, chip: 0, cloudy: 0, wattson: 0 };
+
+/** commentary close-ups: tight head-and-shoulders portrait (full) or a portrait-crop corner window */
 const Booth: React.FC<{ id: CastId; expr: Expr; seg: string; full?: boolean; t: number }> = ({ id, expr, seg, full, t }) => {
   const f = useCurrentFrame();
   const c = CAST.find((x) => x.id === id)!;
   const talking = WORDS.some((w) => w.segment === seg && t >= w.start - 0.05 && t <= w.end + 0.05);
-  const pop = spring({ frame: f, fps: FPS, config: { damping: 9, stiffness: 170 } });
+  const tk = talking ? talk(WORDS, t) : {};
+  const pop = spring({ frame: f, fps: FPS, config: { damping: 11, stiffness: 150 } });
   if (full) {
+    const S = 1500, k = S / 460;
+    const push = 1 + Math.min(1, f / 200) * 0.07;
     return (
-      <AbsoluteFill style={{ background: `radial-gradient(ellipse at 50% 40%, ${mix(c.accent, "#ffffff", 0.25)}, ${mix(c.accent, "#0b0d18", 0.75)})` }}>
-        {[...Array(9)].map((_, i) => <div key={i} style={{ position: "absolute", left: i * 230 - 40, top: 0, width: 120, height: H, background: "#ffffff0d", transform: "skewX(-12deg)" }} />)}
-        <div style={{ position: "absolute", left: 960 - 390, top: 20 + (1 - pop) * 500 }}>
-          <Toon id={id} expr={expr} f={Math.round(t * FPS)} size={780} yaw={-0.15} open={talking ? mouthOpen(WORDS, t) : 0} look={{ x: 0.2, y: -0.1 }} />
-        </div>
-        <Paper w={1300} h={300} seed={`desk${id}`} fill={mix(P.paper, c.accent, 0.15)} style={{ left: 310, top: 860 }}>
-          <div style={{ position: "absolute", top: 24, width: "100%", textAlign: "center", fontWeight: 900, fontSize: 30, letterSpacing: 8 }}>AI BOUNCE · LIVE COMMENTARY</div>
-        </Paper>
-        <svg width={200} height={400} style={{ position: "absolute", left: 1250, top: 560 }}><line x1={100} y1={100} x2={100} y2={330} stroke="#222" strokeWidth={12} /><rect x={60} y={20} width={80} height={110} rx={40} fill="#333" stroke={P.ink} strokeWidth={5} /></svg>
-        <div style={{ position: "absolute", left: 80, top: 130, padding: "8px 22px", background: P.red, color: "#fff", fontFamily: FONT, fontWeight: 900, fontSize: 34, letterSpacing: 4 }}>● {c.name}</div>
+      <AbsoluteFill style={{ overflow: "hidden", background: `radial-gradient(ellipse at 60% 40%, ${mix(c.accent, "#ffffff", 0.3)}, ${mix(c.accent, "#0b0d18", 0.8)} 75%)` }}>
+        {/* out-of-focus studio lights (shallow depth of field) */}
+        {[...Array(14)].map((_, i) => <div key={i} style={{ position: "absolute", left: random(`bk${id}${i}`) * W, top: random(`bt${id}${i}`) * H * 0.8, width: 80 + random(`bs${id}${i}`) * 160, height: 80 + random(`bs${id}${i}`) * 160, borderRadius: "50%", background: i % 2 ? "#fff6" : `${mix(c.accent, "#ffffff", 0.5)}88`, filter: "blur(18px)", opacity: 0.5 + 0.3 * Math.sin(f / 40 + i) }} />)}
+        <AbsoluteFill style={{ transform: `scale(${push})`, transformOrigin: "60% 40%" }}>
+          <div style={{ position: "absolute", left: 1080 - S / 2, top: 560 - (300 + FACE_Y[id]) * k + (1 - pop) * 300, filter: `drop-shadow(0 0 40px ${c.accent}aa)` }}>
+            <Toon id={id} expr={expr} f={Math.round(t * FPS)} size={S} yaw={-0.22} {...tk} look={{ x: -0.35, y: 0 }} />
+          </div>
+        </AbsoluteFill>
+        {/* blurred mic in the foreground */}
+        <svg width={420} height={700} style={{ position: "absolute", left: 120, top: 520, filter: "blur(6px)" }}><line x1={200} y1={200} x2={170} y2={700} stroke="#111" strokeWidth={34} /><rect x={120} y={30} width={170} height={250} rx={85} fill="#222" stroke="#000" strokeWidth={8} transform="rotate(12 205 155)" /></svg>
+        <div style={{ position: "absolute", left: 80, top: 130, padding: "8px 22px", background: P.red, color: "#fff", fontFamily: FONT, fontWeight: 900, fontSize: 34, letterSpacing: 4 }}>● {c.name} · COMMENTARY</div>
+        <Vignette k={0.55} />
       </AbsoluteFill>
     );
   }
+  const S = 860, k = S / 460;
   return (
-    <div style={{ position: "absolute", right: 50, top: 520 + (1 - pop) * 600, width: 440, height: 470 }}>
-      <Paper w={440} h={470} seed={`pip${id}`} fill={mix(c.accent, "#0b0d18", 0.55)}>
-        <div style={{ position: "absolute", left: 70, top: 30 }}><Toon id={id} expr={expr} f={Math.round(t * FPS)} size={300} yaw={-0.3} open={talking ? mouthOpen(WORDS, t) : 0} look={{ x: -0.5, y: 0 }} /></div>
-        <div style={{ position: "absolute", left: 20, bottom: 24, right: 20, background: P.paper, borderRadius: 8, textAlign: "center", fontWeight: 900, fontSize: 30, letterSpacing: 4, padding: "6px 0" }}>{c.name} · COMMENTARY</div>
+    <div style={{ position: "absolute", right: 50, top: 470 + (1 - pop) * 600, width: 460, height: 520 }}>
+      <Paper w={460} h={520} seed={`pip${id}`} fill={mix(c.accent, "#0b0d18", 0.5)}>
+        <div style={{ position: "absolute", left: 14, top: 14, width: 432, height: 420, overflow: "hidden", borderRadius: 10, background: `radial-gradient(circle at 50% 40%, ${mix(c.accent, "#ffffff", 0.35)}, ${mix(c.accent, "#0b0d18", 0.7)})` }}>
+          <div style={{ position: "absolute", left: 216 - S / 2, top: 220 - (300 + FACE_Y[id]) * k }}>
+            <Toon id={id} expr={expr} f={Math.round(t * FPS)} size={S} yaw={-0.3} {...tk} look={{ x: -0.6, y: 0 }} />
+          </div>
+        </div>
+        <div style={{ position: "absolute", left: 20, bottom: 22, right: 20, background: P.paper, borderRadius: 8, textAlign: "center", fontWeight: 900, fontSize: 30, letterSpacing: 4, padding: "6px 0" }}>{c.name} · COMMENTARY</div>
       </Paper>
     </div>
   );

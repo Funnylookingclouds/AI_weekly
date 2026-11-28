@@ -136,11 +136,13 @@ const Eye: React.FC<{ side: -1 | 1; E: number; P: Preset; lidT: number; look: { 
   );
 };
 
-const Mouth: React.FC<{ M: number; P: Preset; open: number; screen?: boolean; f: number }> = ({ M, P, open, screen, f }) => {
+const Mouth: React.FC<{ M: number; P: Preset; open: number; round?: number; screen?: boolean; f: number }> = ({ M, P, open, round = 0, screen, f }) => {
   const id = React.useId().replace(/:/g, "");
   const m = P.mouth;
-  const o = Math.min(1, m.o + open * 0.75);
-  const w = m.w * M, sk = m.skew ?? 0;
+  const o = Math.min(1, m.o + open * 0.75 + (open > 0.05 ? Math.max(0, round) * 0.15 : 0));
+  // viseme: round vowels pucker the mouth narrow, wide vowels stretch it
+  const shapeK = open > 0.05 ? (round > 0 ? 1 - 0.42 * round : 1 - 0.25 * round) : 1;
+  const w = m.w * M * shapeK, sk = m.skew ?? 0;
   const L = { x: -w, y: sk * M * 0.12 }, R = { x: w, y: -sk * M * 0.4 };
   const uy = m.c * M * 0.42;
   const ly = uy + o * M * 1.0 + (o > 0.03 ? M * 0.06 : 0);
@@ -171,8 +173,11 @@ const Mouth: React.FC<{ M: number; P: Preset; open: number; screen?: boolean; f:
   );
 };
 
-export const Face: React.FC<{ th: FaceTheme; expr: Expr; yaw: number; pitch?: number; open?: number; blink?: boolean; look?: { x: number; y: number }; f: number }> = ({ th, expr, yaw, pitch = 0, open = 0, blink = false, look = { x: 0, y: 0 }, f }) => {
-  const P = PRESET[expr];
+export const Face: React.FC<{ th: FaceTheme; expr: Expr; yaw: number; pitch?: number; open?: number; round?: number; stress?: number; blink?: boolean; look?: { x: number; y: number }; f: number }> = ({ th, expr, yaw, pitch = 0, open = 0, round = 0, stress = 0, blink = false, look = { x: 0, y: 0 }, f }) => {
+  const P0 = PRESET[expr];
+  // micro-expressions: brows lift with speech + stress, happy faces squint a little on stressed words
+  const lift = -(stress * th.E * 0.5 + open * th.E * 0.14);
+  const P: Preset = { ...P0, bl: { ...P0.bl, y: P0.bl.y + lift }, br: { ...P0.br, y: P0.br.y + lift * (P0.br.y < P0.bl.y ? 1.15 : 1) }, lidB: Math.min(0.6, P0.lidB + (P0.mouth.c > 0.3 ? stress * 0.12 : 0)) };
   const lidT = blink && !P.arcs ? 1 : P.lidT;
   const E = th.E, M = E * 1.35;
   const at = (theta: number, phi: number) => project(theta, phi, th, yaw, pitch);
@@ -191,7 +196,7 @@ export const Face: React.FC<{ th: FaceTheme; expr: Expr; yaw: number; pitch?: nu
           {(() => { const br = s < 0 ? P.bl : P.br; return <line x1={-E * 0.72} y1={0} x2={E * 0.72} y2={0} transform={`translate(0 ${-E * 1.42 + br.y}) rotate(${s < 0 ? -br.a : br.a})`} stroke={browStroke} strokeWidth={E * 0.26} strokeLinecap="round" />; })()}
         </g>
       ))}
-      {vis(mouth) && <g transform={tf(mouth)}><Mouth M={M} P={P} open={open} screen={th.screen} f={f} /></g>}
+      {vis(mouth) && <g transform={tf(mouth)}><Mouth M={M} P={P} open={open} round={round} screen={th.screen} f={f} /></g>}
       {/* extras */}
       {P.tears && eyes.map(({ s, p }) => vis(p) && [0, 1, 2].map((k) => { const t = ((f + k * 9) % 27) / 27; return <path key={`${s}${k}`} d={`M0 0 q -5 9 0 13 q 5 -4 0 -13`} transform={`translate(${p.x + s * (E * 0.9 + t * E * 1.4)} ${p.y - E * 0.1 + t * t * E * 1.6}) scale(${E / 14})`} fill="#7dd3fc" stroke={INK} strokeWidth={1.2} opacity={1 - t} />; }))}
       {P.tear && vis(eyes[0].p) && (() => { const t = (f % 60) / 60; const p = eyes[0].p; return <path d="M0 0 q -6 11 0 16 q 6 -5 0 -16" transform={`translate(${p.x - E * 0.3} ${p.y + E * 0.9 + t * E * 2.2}) scale(${E / 13})`} fill="#7dd3fc" stroke={INK} strokeWidth={1.2} opacity={1 - t * 0.6} />; })()}

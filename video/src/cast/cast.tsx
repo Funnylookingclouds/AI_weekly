@@ -7,6 +7,7 @@
  *  Wattson – grumpy battery whose charge meter shows his mood (cylinder)
  */
 import React from "react";
+import { random } from "remotion";
 import { INK, Arms, Face, StickerFilter, boxGeo, lambert, rot, scr, shade, type Expr, type V3 } from "./rig";
 
 export type CastId = "pixel" | "lumi" | "chip" | "cloudy" | "wattson";
@@ -18,10 +19,10 @@ export const CAST: { id: CastId; name: string; tag: string; traits: string[]; ac
   { id: "wattson", name: "WATTSON", tag: "the grumpy battery", traits: ["charge meter = mood meter", "sparks fly when angry", "hates video calls"], accent: "#f97316", voice: "MKlLqCItoCkvdhrxgtLv" },
 ];
 
-type BP = { expr: Expr; yaw: number; open: number; blink: boolean; look: { x: number; y: number }; f: number };
+type BP = { expr: Expr; yaw: number; open: number; round?: number; stress?: number; blink: boolean; look: { x: number; y: number }; f: number };
 
 // ---------------------------------------------------------------------------
-const Pixel: React.FC<BP> = ({ expr, yaw, open, blink, look, f }) => {
+const Pixel: React.FC<BP> = ({ expr, yaw, open, round, stress, blink, look, f }) => {
   const pitch = 0.3;
   const g = boxGeo(190, 175, 175, yaw, pitch, "#38bdf8");
   const top = g.at([0, 87.5, 0]);
@@ -39,7 +40,7 @@ const Pixel: React.FC<BP> = ({ expr, yaw, open, blink, look, f }) => {
             <g transform={g.m}>
               <rect x={-78} y={-70} width={156} height={130} rx={22} fill="#0b1220" stroke={INK} strokeWidth={5} />
               <g transform={`translate(${glitch} 0)`} opacity={0.97}>
-                <Face th={{ mode: "flat", R: 92, E: 27, lid: "#0b1220", screen: true }} expr={expr} yaw={0} open={open} blink={blink} look={look} f={f} />
+                <Face th={{ mode: "flat", R: 92, E: 27, lid: "#0b1220", screen: true }} expr={expr} yaw={0} open={open} round={round} stress={stress} blink={blink} look={look} f={f} />
               </g>
               {[...Array(6)].map((_, i) => <line key={i} x1={-74} x2={74} y1={-60 + i * 22 + (f % 22)} y2={-60 + i * 22 + (f % 22)} stroke="#ffffff10" strokeWidth={3} />)}
             </g>
@@ -53,7 +54,7 @@ const Pixel: React.FC<BP> = ({ expr, yaw, open, blink, look, f }) => {
 };
 
 // ---------------------------------------------------------------------------
-const Lumi: React.FC<BP> = ({ expr, yaw, open, blink, look, f }) => {
+const Lumi: React.FC<BP> = ({ expr, yaw, open, round, stress, blink, look, f }) => {
   const id = React.useId().replace(/:/g, "");
   const bright = { happy: 1, laugh: 1, love: 1, surprised: 0.9, smug: 0.75, neutral: 0.6, confused: 0.45, angry: 0.7, sad: 0.2, scared: 0.3 }[expr];
   const flick = expr === "scared" ? (Math.sin(f * 1.7) > 0.3 ? 0.4 : 1) : 1;
@@ -77,14 +78,14 @@ const Lumi: React.FC<BP> = ({ expr, yaw, open, blink, look, f }) => {
       <path d={`M${fil(-14, 96)} L${fil(-8, 80)} L${fil(-3, 90)} L${fil(3, 80)} L${fil(8, 90)} L${fil(14, 96)}`} stroke={shade("#f97316", 0.8 + bright * 0.4)} strokeWidth={5} fill="none" strokeLinejoin="round" opacity={0.35 + bright * 0.5} style={{ filter: `drop-shadow(0 0 ${6 + bright * 10}px #fb923c)` }} />
       <circle cx={0} cy={cy} r={R} fill={`url(#gl${id})`} stroke={INK} strokeWidth={6} opacity={0.9} />
 
-      <Face th={{ mode: "sphere", R, E: 25, lid: "#fde68a", iris: "#a16207" }} expr={expr} yaw={yaw} pitch={0.05} open={open} blink={blink} look={look} f={f} />
+      <Face th={{ mode: "sphere", R, E: 25, lid: "#fde68a", iris: "#a16207" }} expr={expr} yaw={yaw} pitch={0.05} open={open} round={round} stress={stress} blink={blink} look={look} f={f} />
       <ellipse cx={-38 - yaw * 30} cy={cy - 48} rx={20} ry={11} transform={`rotate(-35 ${-38 - yaw * 30} ${cy - 48})`} fill="#fff" opacity={0.8} />
     </g>
   );
 };
 
 // ---------------------------------------------------------------------------
-const Chip: React.FC<BP> = ({ expr, yaw, open, blink, look, f }) => {
+const Chip: React.FC<BP> = ({ expr, yaw, open, round, stress, blink, look, f }) => {
   const g = boxGeo(175, 175, 34, yaw, 0.22, "#256d4a");
   const tap = (i: number) => Math.max(0, Math.sin(f / 3 + i * Math.PI)) * 10;
   const legs = [g.at([-40, -87.5, 0]), g.at([40, -87.5, 0])];
@@ -104,7 +105,7 @@ const Chip: React.FC<BP> = ({ expr, yaw, open, blink, look, f }) => {
               {[...Array(5)].map((_, i) => <path key={i} d={`M${-70} ${-50 + i * 25} h ${12 + (i % 2) * 10} v 8`} stroke="#d4a01755" strokeWidth={3} fill="none" />)}
               <circle cx={-56} cy={-56} r={6} fill="#d4a017" />
               <text x={38} y={64} fontSize={20} fontWeight={900} fill="#d4a01799" fontFamily="DejaVu Sans Mono, monospace">AI</text>
-              <Face th={{ mode: "flat", R: 86, E: 27, lid: "#1f5a3c", iris: "#16a34a" }} expr={expr} yaw={0} open={open} blink={blink} look={look} f={f} />
+              <Face th={{ mode: "flat", R: 86, E: 27, lid: "#1f5a3c", iris: "#16a34a" }} expr={expr} yaw={0} open={open} round={round} stress={stress} blink={blink} look={look} f={f} />
             </g>
           )}
         </g>
@@ -117,7 +118,7 @@ const Chip: React.FC<BP> = ({ expr, yaw, open, blink, look, f }) => {
 const PUFFS: [number, number, number, number][] = [
   [0, 0, 30, 88], [-92, -8, -6, 64], [94, -4, -6, 62], [-48, 62, -14, 60], [52, 66, -18, 64], [0, 40, -40, 72], [-140, -26, -34, 44], [142, -22, -34, 44],
 ];
-const Cloudy: React.FC<BP> = ({ expr, yaw, open, blink, look, f }) => {
+const Cloudy: React.FC<BP> = ({ expr, yaw, open, round, stress, blink, look, f }) => {
   const id = React.useId().replace(/:/g, "");
   const dark = expr === "angry" ? 0.62 : expr === "sad" ? 0.82 : 1;
   const base = "#f1f5f9";
@@ -136,7 +137,7 @@ const Cloudy: React.FC<BP> = ({ expr, yaw, open, blink, look, f }) => {
       {hands.map(([hx, hy], i) => <circle key={i} cx={hx} cy={hy + bob(i + 3)} r={24} fill={`url(#cp${id})`} stroke={INK} strokeWidth={5} />)}
       {puffs.map((p, i) => <circle key={i} cx={p.x} cy={p.y + bob(i)} r={p.r} fill={`url(#cp${id})`} stroke={INK} strokeWidth={5} />)}
       <g transform={`translate(${main.x} ${main.y + bob(0) + 6})`}>
-        <Face th={{ mode: "sphere", R: 88, E: 22, lid: shade("#e2e8f0", dark), iris: "#0ea5e9" }} expr={expr} yaw={yaw * 0.8} pitch={0.08} open={open} blink={blink} look={look} f={f} />
+        <Face th={{ mode: "sphere", R: 88, E: 22, lid: shade("#e2e8f0", dark), iris: "#0ea5e9" }} expr={expr} yaw={yaw * 0.8} pitch={0.08} open={open} round={round} stress={stress} blink={blink} look={look} f={f} />
       </g>
       {expr === "neutral" && [0, 1].map((k) => { const t = ((f + k * 40) % 80) / 80; return <text key={k} x={110 + t * 30} y={-90 - t * 60} fontSize={30 + k * 10} fontWeight={900} fill={INK} opacity={1 - t} fontFamily="Inter, sans-serif">z</text>; })}
     </g>
@@ -148,7 +149,7 @@ const LEVEL: Record<Expr, [number, string]> = {
   neutral: [3, "#22c55e"], happy: [4, "#22c55e"], laugh: [5, "#22c55e"], love: [5, "#ec4899"], surprised: [3, "#facc15"],
   sad: [1, "#ef4444"], angry: [4, "#f97316"], smug: [4, "#22c55e"], confused: [2, "#facc15"], scared: [1, "#ef4444"],
 };
-const Wattson: React.FC<BP> = ({ expr, yaw, open, blink, look, f }) => {
+const Wattson: React.FC<BP> = ({ expr, yaw, open, round, stress, blink, look, f }) => {
   const id = React.useId().replace(/:/g, "");
   const r = 80, H = 215, top = -H / 2 - 10, bot = H / 2 - 10, ry = r * 0.28;
   const hl = Math.max(0.08, Math.min(0.85, 0.32 - yaw * 0.3));
@@ -178,7 +179,7 @@ const Wattson: React.FC<BP> = ({ expr, yaw, open, blink, look, f }) => {
         </g>
       )}
       <g transform={`translate(0 ${top + 112})`}>
-        <Face th={{ mode: "cylinder", R: r, E: 22, lid: "#374151", iris: "#f97316" }} expr={expr} yaw={yaw} open={open} blink={blink} look={look} f={f} />
+        <Face th={{ mode: "cylinder", R: r, E: 22, lid: "#374151", iris: "#f97316" }} expr={expr} yaw={yaw} open={open} round={round} stress={stress} blink={blink} look={look} f={f} />
       </g>
       {(expr === "angry" || expr === "surprised") && [0, 1, 2].map((k) => { const show = Math.floor(f / 4 + k) % 3 === 0; const a = -1.2 + k * 1.2; return show && <path key={k} d={`M${Math.cos(a) * 40} ${top - 30 + Math.sin(a) * 10} l ${Math.cos(a) * 18} -14 l -8 8 l ${Math.cos(a) * 22} -16`} stroke="#facc15" strokeWidth={6} fill="none" strokeLinejoin="round" />; })}
     </g>
@@ -189,21 +190,28 @@ const Wattson: React.FC<BP> = ({ expr, yaw, open, blink, look, f }) => {
 const BODY: Record<CastId, React.FC<BP>> = { pixel: Pixel, lumi: Lumi, chip: Chip, cloudy: Cloudy, wattson: Wattson };
 
 /** Character with idle life (bob, squash on talk, laugh shake, scared shiver), sticker outline and ground shadow. */
-export const Toon: React.FC<{ id: CastId; expr: Expr; f: number; size?: number; yaw?: number; open?: number; look?: { x: number; y: number }; still?: boolean }> = ({ id, expr, f, size = 300, yaw = 0, open = 0, look = { x: 0, y: 0 }, still = false }) => {
+export const Toon: React.FC<{ id: CastId; expr: Expr; f: number; size?: number; yaw?: number; open?: number; round?: number; stress?: number; look?: { x: number; y: number }; still?: boolean }> = ({ id, expr, f, size = 300, yaw = 0, open = 0, round = 0, stress = 0, look = { x: 0, y: 0 }, still = false }) => {
   const fid = React.useId().replace(/:/g, "");
   const B = BODY[id];
-  const blink = !still && f % 170 < 6;
+  // natural blinking: irregular intervals, sometimes a double blink
+  const cyc = Math.floor(f / 150), at = Math.floor(random(`bl${id}${cyc}`) * 120), ph = f % 150;
+  const blink = !still && ((ph >= at && ph < at + 6) || (random(`db${id}${cyc}`) > 0.72 && ph >= at + 12 && ph < at + 17));
+  // eye saccades: small quick look shifts every ~0.8 s
+  const sk = Math.floor(f / 48);
+  const sac = still ? { x: 0, y: 0 } : { x: (random(`sx${id}${sk}`) - 0.5) * 0.45, y: (random(`sy${id}${sk}`) - 0.5) * 0.25 };
+  const eyes = { x: Math.max(-1, Math.min(1, look.x + sac.x)), y: look.y + sac.y };
   const bob = still ? 0 : Math.sin(f / 14) * 6;
   const shake = expr === "laugh" ? Math.sin(f / 1.6) * 4 : expr === "scared" ? Math.sin(f * 1.9) * 2.5 : 0;
   const hop = expr === "surprised" ? -14 : 0;
   const sq = 1 + open * 0.04;
   const sway = still ? 0 : Math.sin(f / 50) * 0.06;
+  const nod = stress * -10, tilt = stress * 4 * Math.sin(f / 9) + (expr === "confused" ? 6 : 0);
   return (
     <svg width={size} height={size * 1.3} viewBox="-230 -300 460 600" style={{ overflow: "visible" }}>
       <defs><StickerFilter id={`st${fid}`} /></defs>
       <ellipse cx={0} cy={250} rx={130 + bob * 2} ry={20} fill="#0004" />
-      <g transform={`translate(${shake} ${bob + hop}) scale(${1 / sq} ${sq})`} filter={`url(#st${fid})`}>
-        <B expr={expr} yaw={yaw + sway} open={open} blink={blink} look={look} f={f} />
+      <g transform={`translate(${shake} ${bob + hop + nod}) rotate(${tilt} 0 200) scale(${1 / sq} ${sq})`} filter={`url(#st${fid})`}>
+        <B expr={expr} yaw={yaw + sway} open={open} round={round} stress={stress} blink={blink} look={eyes} f={f} />
       </g>
     </svg>
   );

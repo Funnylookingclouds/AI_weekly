@@ -5,7 +5,7 @@ import { FONT } from "../theme";
 import { WORDS, FPS, TOTAL_SEC } from "../timing";
 import { CHARACTERS, type Character, type Mood } from "./characters";
 import { P, HAND, onTwos, clamp } from "./kit";
-import { Bouncy, mouthOpen, type BouncyMood } from "./Bouncy";
+import { Bouncy, mouthOpen, talk, type BouncyMood } from "./Bouncy";
 import { Toon, CAST, type CastId } from "../cast/cast";
 import { ComedyClub, Marquee, MicStand, Audience } from "../club/Club";
 import { Studio, Ensemble, type Member } from "../cast/stage";
@@ -199,7 +199,7 @@ const ToonHost: React.FC<{ id: CastId; expr: Expr; t: number; i: number }> = ({ 
   const yaw = Math.sin((t * FPS) / 45 + i) * 0.4 + (i % 2 ? 0.15 : -0.15);
   return (
     <div style={{ position: "absolute", left: 540 - 270, top: 1120, transform: `translateY(${(1 - enter) * 120}px) scale(${0.85 + 0.15 * enter})`, transformOrigin: "50% 100%" }}>
-      <Toon id={id} expr={expr} f={Math.round(t * FPS)} size={540} yaw={yaw} open={mouthOpen(WORDS, t)} look={{ x: Math.sin(t / 2) * 0.4, y: -0.3 }} />
+      <Toon id={id} expr={expr} f={Math.round(t * FPS)} size={540} yaw={yaw} {...talk(WORDS, t)} look={{ x: Math.sin(t / 2) * 0.4, y: -0.3 }} />
     </div>
   );
 };
@@ -415,7 +415,7 @@ const Heckler: React.FC<{ id: CastId; expr: Expr; t: number }> = ({ id, expr, t 
   const s = spring({ frame: lf, fps: FPS, config: { damping: 8, stiffness: 180 } });
   return (
     <div style={{ position: "absolute", left: 540, top: 960 + (1 - s) * 600, transform: `rotate(${(1 - s) * 20}deg)` }}>
-      <Toon id={id} expr={expr} f={Math.round(t * FPS)} size={420} yaw={-0.35} open={mouthOpen(WORDS, t)} look={{ x: -0.8, y: -0.1 }} />
+      <Toon id={id} expr={expr} f={Math.round(t * FPS)} size={420} yaw={-0.35} {...talk(WORDS, t)} look={{ x: -0.8, y: -0.1 }} />
     </div>
   );
 };
