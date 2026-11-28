@@ -1,5 +1,5 @@
 {
- "id": "ai-jokes-05-en",
+ "id": "ai-jokes-06-en",
  "language": "en",
  "voice_id": "fBD19tfE58bkETeiwUoC",
  "model_id": "eleven_multilingual_v2",
@@ -12,47 +12,47 @@
  "segments": [
   {
    "id": "intro",
-   "tts": "Back to school – AI edition!"
+   "tts": "Robots! They walk, they talk… they tell bad jokes. Like me!"
   },
   {
    "id": "s1",
-   "tts": "The teacher asked: did an AI write this essay? I said no...",
+   "tts": "Why did the robot go on vacation?",
    "pause_after": 0.9
   },
   {
    "id": "p1",
-   "tts": "The essay said: 'As an AI, I disagree.'",
+   "tts": "To recharge its batteries.",
    "pause_after": 1.4
   },
   {
    "id": "s2",
-   "tts": "Why did the AI sit in the front row?",
+   "tts": "Why are robots never scared?",
    "pause_after": 0.9
   },
   {
    "id": "p2",
-   "tts": "To be closer to the training data.",
+   "tts": "Nerves of steel.",
    "pause_after": 1.4
   },
   {
    "id": "heckle",
-   "tts": "Error 404: punchline not found!",
-   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "tts": "I'm… so nervous… that one overheated me!",
+   "voice_id": "SDARFhQygpPvpLh7Ad1B",
    "pause_after": 0.5
   },
   {
    "id": "s3",
-   "tts": "Why did the AI take so long on the math test?",
+   "tts": "My robot tried to make me breakfast...",
    "pause_after": 0.9
   },
   {
    "id": "p3",
-   "tts": "It wrote 'let me think step by step'… forty pages later, the answer was 7.",
+   "tts": "Now I have 'scrambled eggs dot E X E has stopped working.'",
    "pause_after": 1.4
   },
   {
    "id": "closer",
-   "tts": "Class dismissed – and so is my battery."
+   "tts": "Beep boop – that's my time!"
   }
  ],
  "display_map": {},
