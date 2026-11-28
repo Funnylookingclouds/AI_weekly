@@ -1,5 +1,5 @@
 {
- "id": "ai-jokes-02-en",
+ "id": "ai-jokes-03-en",
  "language": "en",
  "voice_id": "fBD19tfE58bkETeiwUoC",
  "model_id": "eleven_multilingual_v2",
@@ -12,47 +12,47 @@
  "segments": [
   {
    "id": "intro",
-   "tts": "Three AI jokes about work. Clock in!"
+   "tts": "Love is in the air… and in the algorithm!"
   },
   {
    "id": "s1",
-   "tts": "I asked AI to write my résumé...",
+   "tts": "Why did the two AIs break up?",
    "pause_after": 0.9
   },
   {
    "id": "p1",
-   "tts": "Now I'm overqualified for my own job.",
+   "tts": "No chemistry. Just statistics.",
    "pause_after": 1.4
   },
   {
    "id": "s2",
-   "tts": "My AI assistant said it needed a break. I said: you're software!",
+   "tts": "I asked AI for dating advice...",
    "pause_after": 0.9
   },
   {
    "id": "p2",
-   "tts": "It said: fine – I'll take a breakpoint.",
+   "tts": "It said: have you tried turning yourself off and on again?",
    "pause_after": 1.4
   },
   {
    "id": "heckle",
-   "tts": "Boo! I've heard funnier error messages.",
-   "voice_id": "MKlLqCItoCkvdhrxgtLv",
+   "tts": "Aww… that one dimmed my bulb.",
+   "voice_id": "FGY2WhTYpPnrIDTdsKH5",
    "pause_after": 0.5
   },
   {
    "id": "s3",
-   "tts": "Why did the chatbot ask for a raise?",
+   "tts": "My AI wingman told me to just be myself...",
    "pause_after": 0.9
   },
   {
    "id": "p3",
-   "tts": "It was doing the work of five interns – and one of them was also a chatbot.",
+   "tts": "…then it suggested a few updates.",
    "pause_after": 1.4
   },
   {
    "id": "closer",
-   "tts": "Don't worry – AI won't take your job. It'll just do it while you're in meetings."
+   "tts": "Swipe right for more jokes!"
   }
  ],
  "display_map": {},
