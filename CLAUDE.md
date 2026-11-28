@@ -68,7 +68,8 @@ When I ask you to create this week's video (or give you a list of stories), alwa
 After **every** render (including re-renders after fixes): commit and push `output/weekly_ai_short.mp4`, then always give me a link to the video:
 * **Permalink (locked to the commit):** `https://github.com/Funnylookingclouds/AI_weekly/blob/<commit-sha>/output/weekly_ai_short.mp4`
 * **Direct download:** `https://github.com/Funnylookingclouds/AI_weekly/raw/<commit-sha>/output/weekly_ai_short.mp4`
-Use the commit SHA (not the branch name) so the link always points to that exact version. Also send the file directly in the chat when possible.
+Use the commit SHA (not the branch name) so the link always points to that exact version.
+**Archive copy with index (owner's naming):** every finished video is also saved as `output/videos/<category>_<n>_<slug>.mp4` (+ `<same>.youtube.md`), numbered from 1 per category in release order: `weekly_N_wkNN` (weekly news), `special_N_<topic>` (special editions), `daily_N_<topic>` (daily shorts), `joke_N_<topic>` (joke of the week). Current: weekly 1–5 = wk 43, 44, 46, 47, 48; special 1–6 = AI origins, 12 months, electricity, AlphaGo, AI jokes, roast battle; joke 1 = AI cross the road. Give the permalink to this file too. Also send the file directly in the chat when possible.
 
 **File size:** Target ≈ 40 MB per video. `scripts/build.sh` encodes at a fixed video bitrate of 5.5 Mbps (≈ 38–42 MB for 52–58 s). Keep it below GitHub's 50 MB warning limit.
 
