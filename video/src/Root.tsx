@@ -8,11 +8,13 @@ import { JokeProto, JOKE_LEN } from "./proto/Joke";
 import { HockeyMascots } from "./proto/HockeyMascot";
 import { CastSheet, CastTurn, CastLoop } from "./cast/Sheet";
 import { CastDemo, CAST_DEMO_LEN } from "./cast/Demo";
+import { DocPilotFull, DOC_DURATION } from "./doc/DocPilot";
 
 const V = { fps: FPS, width: 1080, height: 1920 } as const;
 
 export const Root: React.FC = () => (
   <>
+    <Composition id="DocPilot" component={DocPilotFull} durationInFrames={DOC_DURATION} fps={FPS} width={1920} height={1080} />
     <Composition id="WeeklyShort" component={WeeklyShort} durationInFrames={DURATION} {...V} />
     {/* brand proposals (3 s each) */}
     <Composition id="IntroHyperbounce" component={B.IntroHyperbounce} durationInFrames={B.SEG} {...V} />

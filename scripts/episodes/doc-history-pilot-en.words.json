@@ -1,0 +1,754 @@
+[
+ {
+  "word": "In",
+  "display": "In",
+  "start": 0.046,
+  "end": 0.139,
+  "segment": "cold1",
+  "keyword": false
+ },
+ {
+  "word": "1956,",
+  "display": "1956,",
+  "start": 0.186,
+  "end": 1.231,
+  "segment": "cold1",
+  "keyword": false
+ },
+ {
+  "word": "ten",
+  "display": "ten",
+  "start": 1.265,
+  "end": 1.474,
+  "segment": "cold1",
+  "keyword": false
+ },
+ {
+  "word": "scientists",
+  "display": "scientists",
+  "start": 1.556,
+  "end": 2.101,
+  "segment": "cold1",
+  "keyword": false
+ },
+ {
+  "word": "said",
+  "display": "said",
+  "start": 2.125,
+  "end": 2.264,
+  "segment": "cold1",
+  "keyword": false
+ },
+ {
+  "word": "they",
+  "display": "they",
+  "start": 2.287,
+  "end": 2.38,
+  "segment": "cold1",
+  "keyword": false
+ },
+ {
+  "word": "could",
+  "display": "could",
+  "start": 2.403,
+  "end": 2.543,
+  "segment": "cold1",
+  "keyword": false
+ },
+ {
+  "word": "crack",
+  "display": "crack",
+  "start": 2.589,
+  "end": 2.833,
+  "segment": "cold1",
+  "keyword": false
+ },
+ {
+  "word": "artificial",
+  "display": "artificial",
+  "start": 2.902,
+  "end": 3.367,
+  "segment": "cold1",
+  "keyword": false
+ },
+ {
+  "word": "intelligence",
+  "display": "intelligence",
+  "start": 3.425,
+  "end": 3.959,
+  "segment": "cold1",
+  "keyword": false
+ },
+ {
+  "word": "in",
+  "display": "in",
+  "start": 3.994,
+  "end": 4.063,
+  "segment": "cold1",
+  "keyword": false
+ },
+ {
+  "word": "one",
+  "display": "one",
+  "start": 4.133,
+  "end": 4.284,
+  "segment": "cold1",
+  "keyword": false
+ },
+ {
+  "word": "summer.",
+  "display": "summer.",
+  "start": 4.319,
+  "end": 4.702,
+  "segment": "cold1",
+  "keyword": true
+ },
+ {
+  "word": "One",
+  "display": "One",
+  "start": 5.304,
+  "end": 5.478,
+  "segment": "w1",
+  "keyword": false
+ },
+ {
+  "word": "summer.",
+  "display": "summer.",
+  "start": 5.536,
+  "end": 5.954,
+  "segment": "w1",
+  "keyword": true
+ },
+ {
+  "word": "It",
+  "display": "It",
+  "start": 6.583,
+  "end": 6.687,
+  "segment": "cold2",
+  "keyword": false
+ },
+ {
+  "word": "took",
+  "display": "took",
+  "start": 6.722,
+  "end": 6.92,
+  "segment": "cold2",
+  "keyword": false
+ },
+ {
+  "word": "seventy",
+  "display": "seventy",
+  "start": 7.001,
+  "end": 7.396,
+  "segment": "cold2",
+  "keyword": true
+ },
+ {
+  "word": "years.",
+  "display": "years.",
+  "start": 7.442,
+  "end": 7.872,
+  "segment": "cold2",
+  "keyword": false
+ },
+ {
+  "word": "And",
+  "display": "And",
+  "start": 8.104,
+  "end": 8.243,
+  "segment": "cold2",
+  "keyword": false
+ },
+ {
+  "word": "they're",
+  "display": "they're",
+  "start": 8.278,
+  "end": 8.464,
+  "segment": "cold2",
+  "keyword": false
+ },
+ {
+  "word": "still",
+  "display": "still",
+  "start": 8.498,
+  "end": 8.707,
+  "segment": "cold2",
+  "keyword": false
+ },
+ {
+  "word": "not",
+  "display": "not",
+  "start": 8.766,
+  "end": 8.916,
+  "segment": "cold2",
+  "keyword": false
+ },
+ {
+  "word": "done.",
+  "display": "done.",
+  "start": 8.974,
+  "end": 9.369,
+  "segment": "cold2",
+  "keyword": false
+ },
+ {
+  "word": "Which",
+  "display": "Which",
+  "start": 9.971,
+  "end": 10.168,
+  "segment": "c1",
+  "keyword": false
+ },
+ {
+  "word": "summer",
+  "display": "summer",
+  "start": 10.226,
+  "end": 10.505,
+  "segment": "c1",
+  "keyword": true
+ },
+ {
+  "word": "are",
+  "display": "are",
+  "start": 10.54,
+  "end": 10.656,
+  "segment": "c1",
+  "keyword": false
+ },
+ {
+  "word": "we",
+  "display": "we",
+  "start": 10.679,
+  "end": 10.761,
+  "segment": "c1",
+  "keyword": false
+ },
+ {
+  "word": "on?!",
+  "display": "on?!",
+  "start": 10.83,
+  "end": 11.237,
+  "segment": "c1",
+  "keyword": false
+ },
+ {
+  "word": "Is",
+  "display": "Is",
+  "start": 11.376,
+  "end": 11.55,
+  "segment": "c1",
+  "keyword": false
+ },
+ {
+  "word": "it",
+  "display": "it",
+  "start": 11.608,
+  "end": 11.678,
+  "segment": "c1",
+  "keyword": false
+ },
+ {
+  "word": "still",
+  "display": "still",
+  "start": 11.736,
+  "end": 12.026,
+  "segment": "c1",
+  "keyword": false
+ },
+ {
+  "word": "summer?!",
+  "display": "summer?!",
+  "start": 12.107,
+  "end": 12.607,
+  "segment": "c1",
+  "keyword": true
+ },
+ {
+  "word": "Chapter",
+  "display": "Chapter",
+  "start": 15.462,
+  "end": 15.892,
+  "segment": "ch1a",
+  "keyword": false
+ },
+ {
+  "word": "one.",
+  "display": "one.",
+  "start": 16.008,
+  "end": 16.449,
+  "segment": "ch1a",
+  "keyword": false
+ },
+ {
+  "word": "Nineteen",
+  "display": "1950.",
+  "start": 16.879,
+  "end": 17.459,
+  "segment": "ch1a",
+  "keyword": false
+ },
+ {
+  "word": "fifty.",
+  "display": "",
+  "start": 17.552,
+  "end": 18.156,
+  "segment": "ch1a",
+  "keyword": false
+ },
+ {
+  "word": "It",
+  "display": "It",
+  "start": 18.388,
+  "end": 18.527,
+  "segment": "ch1b",
+  "keyword": false
+ },
+ {
+  "word": "starts",
+  "display": "starts",
+  "start": 18.585,
+  "end": 18.887,
+  "segment": "ch1b",
+  "keyword": false
+ },
+ {
+  "word": "with",
+  "display": "with",
+  "start": 18.922,
+  "end": 19.05,
+  "segment": "ch1b",
+  "keyword": false
+ },
+ {
+  "word": "Alan",
+  "display": "Alan",
+  "start": 19.096,
+  "end": 19.317,
+  "segment": "ch1b",
+  "keyword": false
+ },
+ {
+  "word": "Turing.",
+  "display": "Turing.",
+  "start": 19.375,
+  "end": 19.909,
+  "segment": "ch1b",
+  "keyword": true
+ },
+ {
+  "word": "He",
+  "display": "He",
+  "start": 20.222,
+  "end": 20.327,
+  "segment": "ch1b",
+  "keyword": false
+ },
+ {
+  "word": "asked",
+  "display": "asked",
+  "start": 20.385,
+  "end": 20.594,
+  "segment": "ch1b",
+  "keyword": false
+ },
+ {
+  "word": "a",
+  "display": "a",
+  "start": 20.629,
+  "end": 20.652,
+  "segment": "ch1b",
+  "keyword": false
+ },
+ {
+  "word": "simple",
+  "display": "simple",
+  "start": 20.71,
+  "end": 20.989,
+  "segment": "ch1b",
+  "keyword": false
+ },
+ {
+  "word": "question:",
+  "display": "question:",
+  "start": 21.023,
+  "end": 21.581,
+  "segment": "ch1b",
+  "keyword": false
+ },
+ {
+  "word": "can",
+  "display": "can",
+  "start": 21.952,
+  "end": 22.092,
+  "segment": "ch1b",
+  "keyword": false
+ },
+ {
+  "word": "machines",
+  "display": "machines",
+  "start": 22.15,
+  "end": 22.637,
+  "segment": "ch1b",
+  "keyword": false
+ },
+ {
+  "word": "think?",
+  "display": "think?",
+  "start": 22.695,
+  "end": 23.171,
+  "segment": "ch1b",
+  "keyword": true
+ },
+ {
+  "word": "Then,",
+  "display": "Then,",
+  "start": 23.601,
+  "end": 23.821,
+  "segment": "ch1b",
+  "keyword": false
+ },
+ {
+  "word": "because",
+  "display": "because",
+  "start": 23.845,
+  "end": 24.216,
+  "segment": "ch1b",
+  "keyword": false
+ },
+ {
+  "word": "that",
+  "display": "that",
+  "start": 24.251,
+  "end": 24.379,
+  "segment": "ch1b",
+  "keyword": false
+ },
+ {
+  "word": "was",
+  "display": "was",
+  "start": 24.425,
+  "end": 24.53,
+  "segment": "ch1b",
+  "keyword": false
+ },
+ {
+  "word": "too",
+  "display": "too",
+  "start": 24.576,
+  "end": 24.727,
+  "segment": "ch1b",
+  "keyword": false
+ },
+ {
+  "word": "hard,",
+  "display": "hard,",
+  "start": 24.808,
+  "end": 25.261,
+  "segment": "ch1b",
+  "keyword": false
+ },
+ {
+  "word": "he",
+  "display": "he",
+  "start": 25.4,
+  "end": 25.493,
+  "segment": "ch1b",
+  "keyword": false
+ },
+ {
+  "word": "asked",
+  "display": "asked",
+  "start": 25.551,
+  "end": 25.749,
+  "segment": "ch1b",
+  "keyword": false
+ },
+ {
+  "word": "a",
+  "display": "a",
+  "start": 25.783,
+  "end": 25.807,
+  "segment": "ch1b",
+  "keyword": false
+ },
+ {
+  "word": "different",
+  "display": "different",
+  "start": 25.865,
+  "end": 26.155,
+  "segment": "ch1b",
+  "keyword": false
+ },
+ {
+  "word": "one:",
+  "display": "one:",
+  "start": 26.201,
+  "end": 26.503,
+  "segment": "ch1b",
+  "keyword": false
+ },
+ {
+  "word": "can",
+  "display": "can",
+  "start": 26.933,
+  "end": 27.13,
+  "segment": "ch1b",
+  "keyword": false
+ },
+ {
+  "word": "a",
+  "display": "a",
+  "start": 27.188,
+  "end": 27.223,
+  "segment": "ch1b",
+  "keyword": false
+ },
+ {
+  "word": "machine",
+  "display": "machine",
+  "start": 27.281,
+  "end": 27.688,
+  "segment": "ch1b",
+  "keyword": false
+ },
+ {
+  "word": "fool",
+  "display": "fool",
+  "start": 27.78,
+  "end": 28.047,
+  "segment": "ch1b",
+  "keyword": false
+ },
+ {
+  "word": "you",
+  "display": "you",
+  "start": 28.105,
+  "end": 28.198,
+  "segment": "ch1b",
+  "keyword": false
+ },
+ {
+  "word": "into",
+  "display": "into",
+  "start": 28.268,
+  "end": 28.419,
+  "segment": "ch1b",
+  "keyword": false
+ },
+ {
+  "word": "thinking",
+  "display": "thinking",
+  "start": 28.512,
+  "end": 28.825,
+  "segment": "ch1b",
+  "keyword": false
+ },
+ {
+  "word": "it",
+  "display": "it",
+  "start": 28.872,
+  "end": 28.941,
+  "segment": "ch1b",
+  "keyword": false
+ },
+ {
+  "word": "thinks?",
+  "display": "thinks?",
+  "start": 28.988,
+  "end": 29.51,
+  "segment": "ch1b",
+  "keyword": false
+ },
+ {
+  "word": "It's",
+  "display": "It's",
+  "start": 30.031,
+  "end": 30.205,
+  "segment": "l1",
+  "keyword": false
+ },
+ {
+  "word": "called",
+  "display": "called",
+  "start": 30.263,
+  "end": 30.495,
+  "segment": "l1",
+  "keyword": false
+ },
+ {
+  "word": "the",
+  "display": "the",
+  "start": 30.518,
+  "end": 30.588,
+  "segment": "l1",
+  "keyword": false
+ },
+ {
+  "word": "imitation",
+  "display": "imitation",
+  "start": 30.635,
+  "end": 31.18,
+  "segment": "l1",
+  "keyword": true
+ },
+ {
+  "word": "game.",
+  "display": "game.",
+  "start": 31.238,
+  "end": 31.587,
+  "segment": "l1",
+  "keyword": false
+ },
+ {
+  "word": "If",
+  "display": "If",
+  "start": 31.726,
+  "end": 31.854,
+  "segment": "l1",
+  "keyword": false
+ },
+ {
+  "word": "you",
+  "display": "you",
+  "start": 31.912,
+  "end": 31.993,
+  "segment": "l1",
+  "keyword": false
+ },
+ {
+  "word": "chat",
+  "display": "chat",
+  "start": 32.074,
+  "end": 32.26,
+  "segment": "l1",
+  "keyword": true
+ },
+ {
+  "word": "with",
+  "display": "with",
+  "start": 32.295,
+  "end": 32.399,
+  "segment": "l1",
+  "keyword": false
+ },
+ {
+  "word": "a",
+  "display": "a",
+  "start": 32.446,
+  "end": 32.469,
+  "segment": "l1",
+  "keyword": false
+ },
+ {
+  "word": "machine",
+  "display": "machine",
+  "start": 32.515,
+  "end": 32.829,
+  "segment": "l1",
+  "keyword": false
+ },
+ {
+  "word": "and",
+  "display": "and",
+  "start": 32.864,
+  "end": 32.933,
+  "segment": "l1",
+  "keyword": false
+ },
+ {
+  "word": "can't",
+  "display": "can't",
+  "start": 32.98,
+  "end": 33.212,
+  "segment": "l1",
+  "keyword": false
+ },
+ {
+  "word": "tell",
+  "display": "tell",
+  "start": 33.247,
+  "end": 33.421,
+  "segment": "l1",
+  "keyword": false
+ },
+ {
+  "word": "it's",
+  "display": "it's",
+  "start": 33.479,
+  "end": 33.583,
+  "segment": "l1",
+  "keyword": false
+ },
+ {
+  "word": "a",
+  "display": "a",
+  "start": 33.618,
+  "end": 33.642,
+  "segment": "l1",
+  "keyword": false
+ },
+ {
+  "word": "machine,",
+  "display": "machine,",
+  "start": 33.688,
+  "end": 34.222,
+  "segment": "l1",
+  "keyword": false
+ },
+ {
+  "word": "it",
+  "display": "it",
+  "start": 34.419,
+  "end": 34.559,
+  "segment": "l1",
+  "keyword": false
+ },
+ {
+  "word": "passes.",
+  "display": "passes.",
+  "start": 34.617,
+  "end": 35.325,
+  "segment": "l1",
+  "keyword": false
+ },
+ {
+  "word": "So",
+  "display": "So",
+  "start": 35.868,
+  "end": 35.996,
+  "segment": "p1",
+  "keyword": false
+ },
+ {
+  "word": "basically...",
+  "display": "basically...",
+  "start": 36.054,
+  "end": 36.797,
+  "segment": "p1",
+  "keyword": false
+ },
+ {
+  "word": "a",
+  "display": "a",
+  "start": 37.169,
+  "end": 37.227,
+  "segment": "p1",
+  "keyword": false
+ },
+ {
+  "word": "group",
+  "display": "group",
+  "start": 37.296,
+  "end": 37.494,
+  "segment": "p1",
+  "keyword": false
+ },
+ {
+  "word": "chat.",
+  "display": "chat.",
+  "start": 37.54,
+  "end": 37.912,
+  "segment": "p1",
+  "keyword": true
+ }
+]

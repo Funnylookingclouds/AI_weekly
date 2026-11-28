@@ -1,0 +1,22 @@
+{
+ "id": "doc-history-pilot-en",
+ "language": "en",
+ "voice_id": "nPczCjzI2devNBz1zQrb",
+ "model_id": "eleven_multilingual_v2",
+ "speed": 1.04,
+ "voice_gap": 0.3,
+ "voice_settings": {"stability": 0.4, "style": 0.45},
+ "segments": [
+  {"id": "cold1", "tts": "In 1956, ten scientists said they could crack artificial intelligence in one summer."},
+  {"id": "w1", "tts": "One summer.", "voice_id": "MKlLqCItoCkvdhrxgtLv", "pause_after": 0.35},
+  {"id": "cold2", "tts": "It took seventy years. And they're still not done."},
+  {"id": "c1", "tts": "Which summer are we on?! Is it still summer?!", "voice_id": "SDARFhQygpPvpLh7Ad1B", "pause_after": 2.6},
+  {"id": "ch1a", "tts": "Chapter one. Nineteen fifty."},
+  {"id": "ch1b", "tts": "It starts with Alan Turing. He asked a simple question: can machines think? Then, because that was too hard, he asked a different one: can a machine fool you into thinking it thinks?"},
+  {"id": "l1", "tts": "It's called the imitation game. If you chat with a machine and can't tell it's a machine, it passes.", "voice_id": "FGY2WhTYpPnrIDTdsKH5"},
+  {"id": "p1", "tts": "So basically… a group chat.", "voice_id": "TX3LPaxmHKxFdv7VOQHJ"}
+ ],
+ "display_map": {"1956": "1956"},
+ "keywords": ["summer", "seventy", "Turing", "think", "imitation", "chat"],
+ "tail": 0.8
+}
