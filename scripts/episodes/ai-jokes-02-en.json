@@ -1,0 +1,61 @@
+{
+ "id": "ai-jokes-02-en",
+ "language": "en",
+ "voice_id": "fBD19tfE58bkETeiwUoC",
+ "model_id": "eleven_multilingual_v2",
+ "speed": 1.05,
+ "voice_gap": 0.3,
+ "voice_settings": {
+  "stability": 0.3,
+  "style": 0.6
+ },
+ "segments": [
+  {
+   "id": "intro",
+   "tts": "Three AI jokes about work. Clock in!"
+  },
+  {
+   "id": "s1",
+   "tts": "I asked AI to write my résumé...",
+   "pause_after": 0.9
+  },
+  {
+   "id": "p1",
+   "tts": "Now I'm overqualified for my own job.",
+   "pause_after": 1.4
+  },
+  {
+   "id": "s2",
+   "tts": "My AI assistant said it needed a break. I said: you're software!",
+   "pause_after": 0.9
+  },
+  {
+   "id": "p2",
+   "tts": "It said: fine – I'll take a breakpoint.",
+   "pause_after": 1.4
+  },
+  {
+   "id": "heckle",
+   "tts": "Boo! I've heard funnier error messages.",
+   "voice_id": "MKlLqCItoCkvdhrxgtLv",
+   "pause_after": 0.5
+  },
+  {
+   "id": "s3",
+   "tts": "Why did the chatbot ask for a raise?",
+   "pause_after": 0.9
+  },
+  {
+   "id": "p3",
+   "tts": "It was doing the work of five interns – and one of them was also a chatbot.",
+   "pause_after": 1.4
+  },
+  {
+   "id": "closer",
+   "tts": "Don't worry – AI won't take your job. It'll just do it while you're in meetings."
+  }
+ ],
+ "display_map": {},
+ "keywords": [],
+ "tail": 2.2
+}

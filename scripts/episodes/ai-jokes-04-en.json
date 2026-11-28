@@ -1,0 +1,61 @@
+{
+ "id": "ai-jokes-04-en",
+ "language": "en",
+ "voice_id": "fBD19tfE58bkETeiwUoC",
+ "model_id": "eleven_multilingual_v2",
+ "speed": 1.05,
+ "voice_gap": 0.3,
+ "voice_settings": {
+  "stability": 0.3,
+  "style": 0.6
+ },
+ "segments": [
+  {
+   "id": "intro",
+   "tts": "My house is smarter than me. Here's proof."
+  },
+  {
+   "id": "s1",
+   "tts": "My smart fridge started giving diet advice...",
+   "pause_after": 0.9
+  },
+  {
+   "id": "p1",
+   "tts": "Now it locks itself at midnight.",
+   "pause_after": 1.4
+  },
+  {
+   "id": "s2",
+   "tts": "Why did the robot vacuum quit?",
+   "pause_after": 0.9
+  },
+  {
+   "id": "p2",
+   "tts": "Everyone kept walking all over it.",
+   "pause_after": 1.4
+  },
+  {
+   "id": "heckle",
+   "tts": "That joke was so dry, I almost rained on it.",
+   "voice_id": "wGkprrTXgBM5EC3Znt6U",
+   "pause_after": 0.5
+  },
+  {
+   "id": "s3",
+   "tts": "I asked my smart home to dim the lights...",
+   "pause_after": 0.9
+  },
+  {
+   "id": "p3",
+   "tts": "Now it calls me 'dim' too.",
+   "pause_after": 1.4
+  },
+  {
+   "id": "closer",
+   "tts": "At least the toaster still likes me."
+  }
+ ],
+ "display_map": {},
+ "keywords": [],
+ "tail": 2.2
+}

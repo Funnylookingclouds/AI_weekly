@@ -13,7 +13,7 @@ import { Room, RoomLights, Foreground, LedSign, SpeedLines, Vignette } from "../
 import type { Expr } from "../cast/rig";
 
 export type PlateMood = Mood | "group";
-export type Plate = { t: number; C: React.FC; mood: PlateMood; from?: "left" | "right" | "top"; who?: Character; bouncy?: BouncyMood; toon?: { id: CastId; expr: Expr }; cast?: Member[]; tint?: string; chip?: string; /** audience laughs from plate start (true) or from this time in seconds */ laugh?: boolean | number };
+export type Plate = { t: number; C: React.FC; mood: PlateMood; from?: "left" | "right" | "top"; who?: Character; bouncy?: BouncyMood; toon?: { id: CastId; expr: Expr }; cast?: Member[]; tint?: string; chip?: string; /** audience laughs from plate start (true) or from this time in seconds */ laugh?: boolean | number; /** club: a cast member heckles from stage right on this plate (lip-synced) */ heckler?: { id: CastId; expr: Expr } };
 export type Show = { presenter: Character; plates: Plate[]; stage?: boolean; scene?: "club"; /** Studio v3: angled 2.5D room, live camera, wall monitor, lower-third captions */ room?: boolean; /** start straight in the scene (no separate intro; brand as watermark) */ coldOpen?: boolean; /** intro poster: title + kicker */ poster?: { title: string; kicker: string } };
 
 const norm = (s: string) => s.toLowerCase().replace(/[^\p{L}\p{N}]/gu, "");
@@ -172,9 +172,10 @@ export const PresenterMain: React.FC<{ show: Show }> = ({ show }) => {
           <Sequence key={i} from={from} durationInFrames={Math.max(1, to - from)} name={`plate${i}`}>
             {!show.stage && !show.scene && <Backdrop ch={ch} />}
             <PlateSlot p={p} stage={show.stage} club={show.scene === "club"} />
-            {show.scene === "club" && !p.cast && !p.toon && <MicStand x={p.bouncy ? 860 : 900} />}
+            {show.scene === "club" && !p.cast && !p.toon && !p.heckler && <MicStand x={p.bouncy ? 860 : 900} />}
+            {show.scene === "club" && p.heckler && <Heckler id={p.heckler.id} expr={p.heckler.expr} t={t} />}
             {(show.stage || show.scene) && p.chip && <TopicChip label={p.chip} tint={p.tint ?? "#7c3aed"} />}
-            {p.cast ? <Ensemble members={p.cast} t={t} open={mouthOpen(WORDS, t)} tint={p.tint ?? "#7c3aed"} i={i} /> : p.toon ? <ToonHost id={p.toon.id} expr={p.toon.expr} t={t} i={i} /> : p.bouncy ? <div style={{ position: "absolute", left: club.on ? 340 : 300, top: club.on ? 1040 : 1190 }}><Bouncy size={club.on ? 400 : 480} mood={typeof p.laugh === "number" && t >= p.laugh ? "laugh" : p.bouncy} open={p.bouncy === "laugh" || (typeof p.laugh === "number" && t >= p.laugh) ? 0 : mouthOpen(WORDS, t)} /></div> : club.on ? <AbsoluteFill style={{ transform: "translate(40px, -200px) scale(0.85)", transformOrigin: "0 100%" }}><Presenter ch={ch} mood={p.mood} i={i} t={t} /></AbsoluteFill> : <Presenter ch={ch} mood={p.mood} i={i} t={t} />}
+            {p.cast ? <Ensemble members={p.cast} t={t} open={mouthOpen(WORDS, t)} tint={p.tint ?? "#7c3aed"} i={i} /> : p.toon ? <ToonHost id={p.toon.id} expr={p.toon.expr} t={t} i={i} /> : p.bouncy ? <div style={{ position: "absolute", left: club.on ? (p.heckler ? 120 : 340) : 300, top: club.on ? 1040 : 1190 }}><Bouncy size={club.on ? 400 : 480} mood={typeof p.laugh === "number" && t >= p.laugh ? "laugh" : p.bouncy} open={p.heckler || p.bouncy === "laugh" || (typeof p.laugh === "number" && t >= p.laugh) ? 0 : mouthOpen(WORDS, t)} /></div> : club.on ? <AbsoluteFill style={{ transform: "translate(40px, -200px) scale(0.85)", transformOrigin: "0 100%" }}><Presenter ch={ch} mood={p.mood} i={i} t={t} /></AbsoluteFill> : <Presenter ch={ch} mood={p.mood} i={i} t={t} />}
             <Audio src={staticFile(i === 0 ? "whoosh.wav" : i % 3 === 0 ? "pop.wav" : "whoosh.wav")} volume={0.4} />
           </Sequence>
         );
@@ -404,6 +405,17 @@ const LowerCaptions: React.FC<{ t: number; accent: string }> = ({ t, accent }) =
           </span>
         );
       })}
+    </div>
+  );
+};
+
+/** club heckler: pops up on stage right with a spring, lip-synced to the heckle line */
+const Heckler: React.FC<{ id: CastId; expr: Expr; t: number }> = ({ id, expr, t }) => {
+  const lf = useCurrentFrame();
+  const s = spring({ frame: lf, fps: FPS, config: { damping: 8, stiffness: 180 } });
+  return (
+    <div style={{ position: "absolute", left: 540, top: 960 + (1 - s) * 600, transform: `rotate(${(1 - s) * 20}deg)` }}>
+      <Toon id={id} expr={expr} f={Math.round(t * FPS)} size={420} yaw={-0.35} open={mouthOpen(WORDS, t)} look={{ x: -0.8, y: -0.1 }} />
     </div>
   );
 };

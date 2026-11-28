@@ -1,0 +1,61 @@
+{
+ "id": "ai-jokes-06-en",
+ "language": "en",
+ "voice_id": "fBD19tfE58bkETeiwUoC",
+ "model_id": "eleven_multilingual_v2",
+ "speed": 1.05,
+ "voice_gap": 0.3,
+ "voice_settings": {
+  "stability": 0.3,
+  "style": 0.6
+ },
+ "segments": [
+  {
+   "id": "intro",
+   "tts": "Robots! They walk, they talk… they tell bad jokes. Like me!"
+  },
+  {
+   "id": "s1",
+   "tts": "Why did the robot go on vacation?",
+   "pause_after": 0.9
+  },
+  {
+   "id": "p1",
+   "tts": "To recharge its batteries.",
+   "pause_after": 1.4
+  },
+  {
+   "id": "s2",
+   "tts": "Why are robots never scared?",
+   "pause_after": 0.9
+  },
+  {
+   "id": "p2",
+   "tts": "Nerves of steel.",
+   "pause_after": 1.4
+  },
+  {
+   "id": "heckle",
+   "tts": "I'm… so nervous… that one overheated me!",
+   "voice_id": "SDARFhQygpPvpLh7Ad1B",
+   "pause_after": 0.5
+  },
+  {
+   "id": "s3",
+   "tts": "My robot tried to make me breakfast...",
+   "pause_after": 0.9
+  },
+  {
+   "id": "p3",
+   "tts": "Now I have 'scrambled eggs dot E X E has stopped working.'",
+   "pause_after": 1.4
+  },
+  {
+   "id": "closer",
+   "tts": "Beep boop – that's my time!"
+  }
+ ],
+ "display_map": {},
+ "keywords": [],
+ "tail": 2.2
+}

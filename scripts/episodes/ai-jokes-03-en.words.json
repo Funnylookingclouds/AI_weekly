@@ -1,0 +1,506 @@
+[
+ {
+  "word": "Love",
+  "display": "Love",
+  "start": 0.046,
+  "end": 0.348,
+  "segment": "intro",
+  "keyword": false
+ },
+ {
+  "word": "is",
+  "display": "is",
+  "start": 0.383,
+  "end": 0.499,
+  "segment": "intro",
+  "keyword": false
+ },
+ {
+  "word": "in",
+  "display": "in",
+  "start": 0.569,
+  "end": 0.639,
+  "segment": "intro",
+  "keyword": false
+ },
+ {
+  "word": "the",
+  "display": "the",
+  "start": 0.685,
+  "end": 0.766,
+  "segment": "intro",
+  "keyword": false
+ },
+ {
+  "word": "air...",
+  "display": "air...",
+  "start": 0.813,
+  "end": 1.289,
+  "segment": "intro",
+  "keyword": false
+ },
+ {
+  "word": "and",
+  "display": "and",
+  "start": 1.602,
+  "end": 1.846,
+  "segment": "intro",
+  "keyword": false
+ },
+ {
+  "word": "in",
+  "display": "in",
+  "start": 1.916,
+  "end": 1.974,
+  "segment": "intro",
+  "keyword": false
+ },
+ {
+  "word": "the",
+  "display": "the",
+  "start": 2.009,
+  "end": 2.078,
+  "segment": "intro",
+  "keyword": false
+ },
+ {
+  "word": "algorithm!",
+  "display": "algorithm!",
+  "start": 2.136,
+  "end": 2.949,
+  "segment": "intro",
+  "keyword": true
+ },
+ {
+  "word": "Why",
+  "display": "Why",
+  "start": 3.529,
+  "end": 3.831,
+  "segment": "s1",
+  "keyword": false
+ },
+ {
+  "word": "did",
+  "display": "did",
+  "start": 3.889,
+  "end": 4.017,
+  "segment": "s1",
+  "keyword": false
+ },
+ {
+  "word": "the",
+  "display": "the",
+  "start": 4.052,
+  "end": 4.122,
+  "segment": "s1",
+  "keyword": false
+ },
+ {
+  "word": "two",
+  "display": "two",
+  "start": 4.156,
+  "end": 4.342,
+  "segment": "s1",
+  "keyword": false
+ },
+ {
+  "word": "AIs",
+  "display": "AIs",
+  "start": 4.458,
+  "end": 4.876,
+  "segment": "s1",
+  "keyword": false
+ },
+ {
+  "word": "break",
+  "display": "break",
+  "start": 4.957,
+  "end": 5.236,
+  "segment": "s1",
+  "keyword": false
+ },
+ {
+  "word": "up?",
+  "display": "up?",
+  "start": 5.317,
+  "end": 5.584,
+  "segment": "s1",
+  "keyword": false
+ },
+ {
+  "word": "No",
+  "display": "No",
+  "start": 6.74,
+  "end": 6.937,
+  "segment": "p1",
+  "keyword": false
+ },
+ {
+  "word": "chemistry.",
+  "display": "chemistry.",
+  "start": 7.007,
+  "end": 7.645,
+  "segment": "p1",
+  "keyword": true
+ },
+ {
+  "word": "Just",
+  "display": "Just",
+  "start": 8.005,
+  "end": 8.307,
+  "segment": "p1",
+  "keyword": false
+ },
+ {
+  "word": "statistics.",
+  "display": "statistics.",
+  "start": 8.342,
+  "end": 9.027,
+  "segment": "p1",
+  "keyword": true
+ },
+ {
+  "word": "I",
+  "display": "I",
+  "start": 10.508,
+  "end": 10.554,
+  "segment": "s2",
+  "keyword": false
+ },
+ {
+  "word": "asked",
+  "display": "asked",
+  "start": 10.67,
+  "end": 10.903,
+  "segment": "s2",
+  "keyword": false
+ },
+ {
+  "word": "AI",
+  "display": "AI",
+  "start": 10.984,
+  "end": 11.204,
+  "segment": "s2",
+  "keyword": false
+ },
+ {
+  "word": "for",
+  "display": "for",
+  "start": 11.297,
+  "end": 11.448,
+  "segment": "s2",
+  "keyword": false
+ },
+ {
+  "word": "dating",
+  "display": "dating",
+  "start": 11.518,
+  "end": 11.82,
+  "segment": "s2",
+  "keyword": false
+ },
+ {
+  "word": "advice...",
+  "display": "advice...",
+  "start": 11.855,
+  "end": 12.377,
+  "segment": "s2",
+  "keyword": false
+ },
+ {
+  "word": "It",
+  "display": "It",
+  "start": 13.545,
+  "end": 13.661,
+  "segment": "p2",
+  "keyword": false
+ },
+ {
+  "word": "said:",
+  "display": "said:",
+  "start": 13.707,
+  "end": 14.09,
+  "segment": "p2",
+  "keyword": false
+ },
+ {
+  "word": "have",
+  "display": "have",
+  "start": 14.149,
+  "end": 14.323,
+  "segment": "p2",
+  "keyword": false
+ },
+ {
+  "word": "you",
+  "display": "you",
+  "start": 14.358,
+  "end": 14.439,
+  "segment": "p2",
+  "keyword": false
+ },
+ {
+  "word": "tried",
+  "display": "tried",
+  "start": 14.485,
+  "end": 14.764,
+  "segment": "p2",
+  "keyword": false
+ },
+ {
+  "word": "turning",
+  "display": "turning",
+  "start": 14.81,
+  "end": 15.135,
+  "segment": "p2",
+  "keyword": false
+ },
+ {
+  "word": "yourself",
+  "display": "yourself",
+  "start": 15.17,
+  "end": 15.553,
+  "segment": "p2",
+  "keyword": false
+ },
+ {
+  "word": "off",
+  "display": "off",
+  "start": 15.646,
+  "end": 15.855,
+  "segment": "p2",
+  "keyword": true
+ },
+ {
+  "word": "and",
+  "display": "and",
+  "start": 15.913,
+  "end": 16.006,
+  "segment": "p2",
+  "keyword": false
+ },
+ {
+  "word": "on",
+  "display": "on",
+  "start": 16.076,
+  "end": 16.18,
+  "segment": "p2",
+  "keyword": false
+ },
+ {
+  "word": "again?",
+  "display": "again?",
+  "start": 16.215,
+  "end": 16.621,
+  "segment": "p2",
+  "keyword": false
+ },
+ {
+  "word": "Aww...",
+  "display": "Aww...",
+  "start": 18.288,
+  "end": 18.659,
+  "segment": "heckle",
+  "keyword": false
+ },
+ {
+  "word": "that",
+  "display": "that",
+  "start": 18.799,
+  "end": 18.973,
+  "segment": "heckle",
+  "keyword": false
+ },
+ {
+  "word": "one",
+  "display": "one",
+  "start": 19.031,
+  "end": 19.159,
+  "segment": "heckle",
+  "keyword": false
+ },
+ {
+  "word": "dimmed",
+  "display": "dimmed",
+  "start": 19.193,
+  "end": 19.426,
+  "segment": "heckle",
+  "keyword": false
+ },
+ {
+  "word": "my",
+  "display": "my",
+  "start": 19.484,
+  "end": 19.577,
+  "segment": "heckle",
+  "keyword": false
+ },
+ {
+  "word": "bulb.",
+  "display": "bulb.",
+  "start": 19.646,
+  "end": 20.018,
+  "segment": "heckle",
+  "keyword": false
+ },
+ {
+  "word": "My",
+  "display": "My",
+  "start": 20.703,
+  "end": 20.889,
+  "segment": "s3",
+  "keyword": false
+ },
+ {
+  "word": "AI",
+  "display": "AI",
+  "start": 20.97,
+  "end": 21.191,
+  "segment": "s3",
+  "keyword": false
+ },
+ {
+  "word": "wingman",
+  "display": "wingman",
+  "start": 21.249,
+  "end": 21.632,
+  "segment": "s3",
+  "keyword": false
+ },
+ {
+  "word": "told",
+  "display": "told",
+  "start": 21.69,
+  "end": 21.911,
+  "segment": "s3",
+  "keyword": false
+ },
+ {
+  "word": "me",
+  "display": "me",
+  "start": 21.957,
+  "end": 22.027,
+  "segment": "s3",
+  "keyword": false
+ },
+ {
+  "word": "to",
+  "display": "to",
+  "start": 22.073,
+  "end": 22.131,
+  "segment": "s3",
+  "keyword": false
+ },
+ {
+  "word": "just",
+  "display": "just",
+  "start": 22.201,
+  "end": 22.41,
+  "segment": "s3",
+  "keyword": false
+ },
+ {
+  "word": "be",
+  "display": "be",
+  "start": 22.457,
+  "end": 22.538,
+  "segment": "s3",
+  "keyword": false
+ },
+ {
+  "word": "myself...",
+  "display": "myself...",
+  "start": 22.596,
+  "end": 23.211,
+  "segment": "s3",
+  "keyword": false
+ },
+ {
+  "word": "...then",
+  "display": "...then",
+  "start": 24.32,
+  "end": 24.843,
+  "segment": "p3",
+  "keyword": false
+ },
+ {
+  "word": "it",
+  "display": "it",
+  "start": 24.901,
+  "end": 24.97,
+  "segment": "p3",
+  "keyword": false
+ },
+ {
+  "word": "suggested",
+  "display": "suggested",
+  "start": 25.005,
+  "end": 25.528,
+  "segment": "p3",
+  "keyword": false
+ },
+ {
+  "word": "a",
+  "display": "a",
+  "start": 25.562,
+  "end": 25.597,
+  "segment": "p3",
+  "keyword": false
+ },
+ {
+  "word": "few",
+  "display": "few",
+  "start": 25.644,
+  "end": 25.795,
+  "segment": "p3",
+  "keyword": false
+ },
+ {
+  "word": "updates.",
+  "display": "updates.",
+  "start": 25.853,
+  "end": 26.445,
+  "segment": "p3",
+  "keyword": true
+ },
+ {
+  "word": "Swipe",
+  "display": "Swipe",
+  "start": 28.136,
+  "end": 28.472,
+  "segment": "closer",
+  "keyword": false
+ },
+ {
+  "word": "right",
+  "display": "right",
+  "start": 28.519,
+  "end": 28.705,
+  "segment": "closer",
+  "keyword": true
+ },
+ {
+  "word": "for",
+  "display": "for",
+  "start": 28.739,
+  "end": 28.879,
+  "segment": "closer",
+  "keyword": false
+ },
+ {
+  "word": "more",
+  "display": "more",
+  "start": 28.948,
+  "end": 29.157,
+  "segment": "closer",
+  "keyword": false
+ },
+ {
+  "word": "jokes!",
+  "display": "jokes!",
+  "start": 29.204,
+  "end": 29.657,
+  "segment": "closer",
+  "keyword": false
+ }
+]

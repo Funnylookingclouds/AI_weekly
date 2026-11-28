@@ -1,0 +1,490 @@
+[
+ {
+  "word": "Robots!",
+  "display": "Robots!",
+  "start": 0.035,
+  "end": 0.813,
+  "segment": "intro",
+  "keyword": true
+ },
+ {
+  "word": "They",
+  "display": "They",
+  "start": 1.01,
+  "end": 1.184,
+  "segment": "intro",
+  "keyword": false
+ },
+ {
+  "word": "walk,",
+  "display": "walk,",
+  "start": 1.242,
+  "end": 1.591,
+  "segment": "intro",
+  "keyword": false
+ },
+ {
+  "word": "they",
+  "display": "they",
+  "start": 1.66,
+  "end": 1.834,
+  "segment": "intro",
+  "keyword": false
+ },
+ {
+  "word": "talk...",
+  "display": "talk...",
+  "start": 1.892,
+  "end": 2.519,
+  "segment": "intro",
+  "keyword": false
+ },
+ {
+  "word": "they",
+  "display": "they",
+  "start": 2.682,
+  "end": 2.821,
+  "segment": "intro",
+  "keyword": false
+ },
+ {
+  "word": "tell",
+  "display": "tell",
+  "start": 2.879,
+  "end": 3.088,
+  "segment": "intro",
+  "keyword": false
+ },
+ {
+  "word": "bad",
+  "display": "bad",
+  "start": 3.181,
+  "end": 3.448,
+  "segment": "intro",
+  "keyword": false
+ },
+ {
+  "word": "jokes.",
+  "display": "jokes.",
+  "start": 3.541,
+  "end": 4.272,
+  "segment": "intro",
+  "keyword": false
+ },
+ {
+  "word": "Like",
+  "display": "Like",
+  "start": 4.853,
+  "end": 5.132,
+  "segment": "intro",
+  "keyword": false
+ },
+ {
+  "word": "me!",
+  "display": "me!",
+  "start": 5.201,
+  "end": 5.759,
+  "segment": "intro",
+  "keyword": false
+ },
+ {
+  "word": "Why",
+  "display": "Why",
+  "start": 6.339,
+  "end": 6.641,
+  "segment": "s1",
+  "keyword": false
+ },
+ {
+  "word": "did",
+  "display": "did",
+  "start": 6.699,
+  "end": 6.85,
+  "segment": "s1",
+  "keyword": false
+ },
+ {
+  "word": "the",
+  "display": "the",
+  "start": 6.873,
+  "end": 6.943,
+  "segment": "s1",
+  "keyword": false
+ },
+ {
+  "word": "robot",
+  "display": "robot",
+  "start": 7.001,
+  "end": 7.349,
+  "segment": "s1",
+  "keyword": false
+ },
+ {
+  "word": "go",
+  "display": "go",
+  "start": 7.384,
+  "end": 7.558,
+  "segment": "s1",
+  "keyword": false
+ },
+ {
+  "word": "on",
+  "display": "on",
+  "start": 7.581,
+  "end": 7.639,
+  "segment": "s1",
+  "keyword": false
+ },
+ {
+  "word": "vacation?",
+  "display": "vacation?",
+  "start": 7.709,
+  "end": 8.429,
+  "segment": "s1",
+  "keyword": false
+ },
+ {
+  "word": "To",
+  "display": "To",
+  "start": 9.561,
+  "end": 9.63,
+  "segment": "p1",
+  "keyword": false
+ },
+ {
+  "word": "recharge",
+  "display": "recharge",
+  "start": 9.712,
+  "end": 10.141,
+  "segment": "p1",
+  "keyword": false
+ },
+ {
+  "word": "its",
+  "display": "its",
+  "start": 10.176,
+  "end": 10.28,
+  "segment": "p1",
+  "keyword": false
+ },
+ {
+  "word": "batteries.",
+  "display": "batteries.",
+  "start": 10.327,
+  "end": 10.803,
+  "segment": "p1",
+  "keyword": true
+ },
+ {
+  "word": "Why",
+  "display": "Why",
+  "start": 12.505,
+  "end": 12.667,
+  "segment": "s2",
+  "keyword": false
+ },
+ {
+  "word": "are",
+  "display": "are",
+  "start": 12.737,
+  "end": 12.853,
+  "segment": "s2",
+  "keyword": false
+ },
+ {
+  "word": "robots",
+  "display": "robots",
+  "start": 12.9,
+  "end": 13.283,
+  "segment": "s2",
+  "keyword": true
+ },
+ {
+  "word": "never",
+  "display": "never",
+  "start": 13.341,
+  "end": 13.55,
+  "segment": "s2",
+  "keyword": false
+ },
+ {
+  "word": "scared?",
+  "display": "scared?",
+  "start": 13.608,
+  "end": 13.991,
+  "segment": "s2",
+  "keyword": false
+ },
+ {
+  "word": "Nerves",
+  "display": "Nerves",
+  "start": 15.124,
+  "end": 15.426,
+  "segment": "p2",
+  "keyword": false
+ },
+ {
+  "word": "of",
+  "display": "of",
+  "start": 15.484,
+  "end": 15.588,
+  "segment": "p2",
+  "keyword": false
+ },
+ {
+  "word": "steel.",
+  "display": "steel.",
+  "start": 15.658,
+  "end": 16.122,
+  "segment": "p2",
+  "keyword": true
+ },
+ {
+  "word": "I'm...",
+  "display": "I'm...",
+  "start": 17.754,
+  "end": 18.16,
+  "segment": "heckle",
+  "keyword": false
+ },
+ {
+  "word": "so",
+  "display": "so",
+  "start": 18.358,
+  "end": 18.555,
+  "segment": "heckle",
+  "keyword": false
+ },
+ {
+  "word": "nervous...",
+  "display": "nervous...",
+  "start": 18.648,
+  "end": 19.426,
+  "segment": "heckle",
+  "keyword": false
+ },
+ {
+  "word": "that",
+  "display": "that",
+  "start": 19.739,
+  "end": 19.972,
+  "segment": "heckle",
+  "keyword": false
+ },
+ {
+  "word": "one",
+  "display": "one",
+  "start": 20.041,
+  "end": 20.204,
+  "segment": "heckle",
+  "keyword": false
+ },
+ {
+  "word": "overheated",
+  "display": "overheated",
+  "start": 20.239,
+  "end": 20.924,
+  "segment": "heckle",
+  "keyword": false
+ },
+ {
+  "word": "me!",
+  "display": "me!",
+  "start": 20.993,
+  "end": 21.365,
+  "segment": "heckle",
+  "keyword": false
+ },
+ {
+  "word": "My",
+  "display": "My",
+  "start": 22.167,
+  "end": 22.283,
+  "segment": "s3",
+  "keyword": false
+ },
+ {
+  "word": "robot",
+  "display": "robot",
+  "start": 22.341,
+  "end": 22.689,
+  "segment": "s3",
+  "keyword": false
+ },
+ {
+  "word": "tried",
+  "display": "tried",
+  "start": 22.724,
+  "end": 22.968,
+  "segment": "s3",
+  "keyword": false
+ },
+ {
+  "word": "to",
+  "display": "to",
+  "start": 23.003,
+  "end": 23.084,
+  "segment": "s3",
+  "keyword": false
+ },
+ {
+  "word": "make",
+  "display": "make",
+  "start": 23.165,
+  "end": 23.339,
+  "segment": "s3",
+  "keyword": false
+ },
+ {
+  "word": "me",
+  "display": "me",
+  "start": 23.374,
+  "end": 23.455,
+  "segment": "s3",
+  "keyword": false
+ },
+ {
+  "word": "breakfast...",
+  "display": "breakfast...",
+  "start": 23.502,
+  "end": 24.152,
+  "segment": "s3",
+  "keyword": false
+ },
+ {
+  "word": "Now",
+  "display": "Now",
+  "start": 25.284,
+  "end": 25.493,
+  "segment": "p3",
+  "keyword": false
+ },
+ {
+  "word": "I",
+  "display": "I",
+  "start": 25.574,
+  "end": 25.598,
+  "segment": "p3",
+  "keyword": false
+ },
+ {
+  "word": "have",
+  "display": "have",
+  "start": 25.667,
+  "end": 25.806,
+  "segment": "p3",
+  "keyword": false
+ },
+ {
+  "word": "'scrambled",
+  "display": "'scrambled",
+  "start": 25.841,
+  "end": 26.306,
+  "segment": "p3",
+  "keyword": false
+ },
+ {
+  "word": "eggs",
+  "display": "eggs.exe",
+  "start": 26.352,
+  "end": 26.538,
+  "segment": "p3",
+  "keyword": true
+ },
+ {
+  "word": "dot",
+  "display": "",
+  "start": 26.573,
+  "end": 26.724,
+  "segment": "p3",
+  "keyword": false
+ },
+ {
+  "word": "E",
+  "display": "",
+  "start": 26.805,
+  "end": 26.921,
+  "segment": "p3",
+  "keyword": false
+ },
+ {
+  "word": "X",
+  "display": "",
+  "start": 27.002,
+  "end": 27.165,
+  "segment": "p3",
+  "keyword": false
+ },
+ {
+  "word": "E",
+  "display": "",
+  "start": 27.362,
+  "end": 27.385,
+  "segment": "p3",
+  "keyword": false
+ },
+ {
+  "word": "has",
+  "display": "has",
+  "start": 27.432,
+  "end": 27.536,
+  "segment": "p3",
+  "keyword": false
+ },
+ {
+  "word": "stopped",
+  "display": "stopped",
+  "start": 27.594,
+  "end": 27.861,
+  "segment": "p3",
+  "keyword": false
+ },
+ {
+  "word": "working.'",
+  "display": "working.'",
+  "start": 27.896,
+  "end": 28.337,
+  "segment": "p3",
+  "keyword": false
+ },
+ {
+  "word": "Beep",
+  "display": "Beep",
+  "start": 30.051,
+  "end": 30.272,
+  "segment": "closer",
+  "keyword": false
+ },
+ {
+  "word": "boop",
+  "display": "boop",
+  "start": 30.33,
+  "end": 30.62,
+  "segment": "closer",
+  "keyword": true
+ },
+ {
+  "word": "that's",
+  "display": "that's",
+  "start": 30.701,
+  "end": 30.945,
+  "segment": "closer",
+  "keyword": false
+ },
+ {
+  "word": "my",
+  "display": "my",
+  "start": 31.003,
+  "end": 31.154,
+  "segment": "closer",
+  "keyword": false
+ },
+ {
+  "word": "time!",
+  "display": "time!",
+  "start": 31.212,
+  "end": 31.619,
+  "segment": "closer",
+  "keyword": false
+ }
+]
