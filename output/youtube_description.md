@@ -1,21 +1,21 @@
-# YouTube upload – AI Jokes #5: AI at School – Bouncy at the AI Bounce Comedy Club (heckler: Pixel)
+# YouTube upload – AI Jokes #6: Robots – Bouncy at the AI Bounce Comedy Club (heckler: Chip)
 
 ## Title options
-1. **Did an AI Write This Essay? 😂🎓** ← recommended
-2. 3 AI Jokes About School (+ a Heckler!)
-3. AI Goes Back to School 😂
+1. **Why Do Robots Never Get Scared? 🤖😂** ← recommended
+2. 3 AI Jokes About Robots (+ a Heckler!)
+3. Robot Jokes That Actually Compute 🤖
 
 ## Description (copy everything between the lines)
 
 ---
-Back to school – AI edition! Bouncy takes the stage at the AI Bounce Comedy Club with three AI jokes about school – and Pixel heckles from the front row. 🎤🎓
+Robots! They walk, they talk… they tell bad jokes. Like me! Bouncy takes the stage at the AI Bounce Comedy Club with three AI jokes about robots – and Chip heckles from the front row. 🎤🤖
 
 😂 TONIGHT'S SET
-1. The teacher asked: did an AI write this essay? I said no… → The essay said: 'As an AI, I disagree.'
-2. Why did the AI sit in the front row? → To be closer to the training data.
-3. Why did the AI take so long on the math test? → It wrote 'let me think step by step'… forty pages later, the answer was 7.
+1. Why did the robot go on vacation? → To recharge its batteries.
+2. Why are robots never scared? → Nerves of steel.
+3. My robot tried to make me breakfast… → Now I have 'scrambled eggs.exe has stopped working.'
 
-🗣️ HECKLER: Pixel – "Error 404: punchline not found!"
+🗣️ HECKLER: Chip – "I'm… so nervous… that one overheated me!"
 
 Got a better AI joke? Drop it in the comments – the best one might make the stage.
 
@@ -27,7 +27,7 @@ Got a better AI joke? Drop it in the comments – the best one might make the st
 ---
 
 ## Tags (paste into the Tags field)
-AI jokes, funny AI, AI humor, AI comedy, AI at School jokes, ai at school, AI joke compilation, 3 AI jokes, dad jokes, tech jokes, nerd jokes, robot jokes, chatbot jokes, comedy club, stand up comedy, heckler, Bouncy, Pixel, AI Bounce, AI shorts, funny shorts, artificial intelligence
+AI jokes, funny AI, AI humor, AI comedy, Robots jokes, robots, AI joke compilation, 3 AI jokes, dad jokes, tech jokes, nerd jokes, robot jokes, chatbot jokes, comedy club, stand up comedy, heckler, Bouncy, Chip, AI Bounce, AI shorts, funny shorts, artificial intelligence
 
 ## Pinned comment
 Which of the three jokes was best – 1, 2 or 3? 👇 And drop your best AI joke!
