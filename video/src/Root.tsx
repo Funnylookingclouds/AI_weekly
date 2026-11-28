@@ -9,11 +9,13 @@ import { HockeyMascots } from "./proto/HockeyMascot";
 import { CastSheet, CastTurn, CastLoop } from "./cast/Sheet";
 import { CastDemo, CAST_DEMO_LEN } from "./cast/Demo";
 import { DocPilotFull, DOC_DURATION } from "./doc/DocPilot";
+import { DocSketches, SKETCH_LEN } from "./doc/sketches";
 
 const V = { fps: FPS, width: 1080, height: 1920 } as const;
 
 export const Root: React.FC = () => (
   <>
+    <Composition id="DocSketches" component={DocSketches} durationInFrames={SKETCH_LEN} fps={30} width={1920} height={1080} />
     <Composition id="DocPilot" component={DocPilotFull} durationInFrames={DOC_DURATION} fps={FPS} width={1920} height={1080} />
     <Composition id="WeeklyShort" component={WeeklyShort} durationInFrames={DURATION} {...V} />
     {/* brand proposals (3 s each) */}
