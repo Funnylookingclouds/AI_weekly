@@ -1,5 +1,5 @@
 {
- "id": "ai-jokes-04-en",
+ "id": "ai-jokes-05-en",
  "language": "en",
  "voice_id": "fBD19tfE58bkETeiwUoC",
  "model_id": "eleven_multilingual_v2",
@@ -12,47 +12,47 @@
  "segments": [
   {
    "id": "intro",
-   "tts": "My house is smarter than me. Here's proof."
+   "tts": "Back to school – AI edition!"
   },
   {
    "id": "s1",
-   "tts": "My smart fridge started giving diet advice...",
+   "tts": "The teacher asked: did an AI write this essay? I said no...",
    "pause_after": 0.9
   },
   {
    "id": "p1",
-   "tts": "Now it locks itself at midnight.",
+   "tts": "The essay said: 'As an AI, I disagree.'",
    "pause_after": 1.4
   },
   {
    "id": "s2",
-   "tts": "Why did the robot vacuum quit?",
+   "tts": "Why did the AI sit in the front row?",
    "pause_after": 0.9
   },
   {
    "id": "p2",
-   "tts": "Everyone kept walking all over it.",
+   "tts": "To be closer to the training data.",
    "pause_after": 1.4
   },
   {
    "id": "heckle",
-   "tts": "That joke was so dry, I almost rained on it.",
-   "voice_id": "wGkprrTXgBM5EC3Znt6U",
+   "tts": "Error 404: punchline not found!",
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
    "pause_after": 0.5
   },
   {
    "id": "s3",
-   "tts": "I asked my smart home to dim the lights...",
+   "tts": "Why did the AI take so long on the math test?",
    "pause_after": 0.9
   },
   {
    "id": "p3",
-   "tts": "Now it calls me 'dim' too.",
+   "tts": "It wrote 'let me think step by step'… forty pages later, the answer was 7.",
    "pause_after": 1.4
   },
   {
    "id": "closer",
-   "tts": "At least the toaster still likes me."
+   "tts": "Class dismissed – and so is my battery."
   }
  ],
  "display_map": {},
