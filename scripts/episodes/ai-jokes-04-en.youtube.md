@@ -2,13 +2,13 @@
 
 ## Title options
 1. **My Smart Fridge Put Me on a Diet 😂🏠** ← recommended
-2. 3 AI Jokes About Smart Home (+ a Heckler!)
+2. 3 AI Jokes About Smart Homes (+ a Heckler!)
 3. Smart Home Jokes That Hit Too Close 🏠
 
 ## Description (copy everything between the lines)
 
 ---
-My house is smarter than me. Here's proof. Bouncy takes the stage at the AI Bounce Comedy Club with three AI jokes about smart home – and Cloudy heckles from the front row. 🎤🏠
+My house is smarter than me. Here's proof. Bouncy takes the stage at the AI Bounce Comedy Club with three AI jokes about smart homes – and Cloudy heckles from the front row. 🎤🏠
 
 😂 TONIGHT'S SET
 1. My smart fridge started giving diet advice… → Now it locks itself at midnight.

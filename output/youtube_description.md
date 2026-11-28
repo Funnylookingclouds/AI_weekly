@@ -2,13 +2,13 @@
 
 ## Title options
 1. **AI Took My Job… Then Made It Funny 😂** ← recommended
-2. 3 AI Jokes About At Work (+ a Heckler!)
+2. 3 AI Jokes About Work (+ a Heckler!)
 3. AI Jokes for Your Next Meeting 💼
 
 ## Description (copy everything between the lines)
 
 ---
-Three AI jokes about work. Clock in! Bouncy takes the stage at the AI Bounce Comedy Club with three AI jokes about at work – and Wattson heckles from the front row. 🎤💼
+Three AI jokes about work. Clock in! Bouncy takes the stage at the AI Bounce Comedy Club with three AI jokes about work – and Wattson heckles from the front row. 🎤💼
 
 😂 TONIGHT'S SET
 1. I asked AI to write my résumé… → Now I'm overqualified for my own job.

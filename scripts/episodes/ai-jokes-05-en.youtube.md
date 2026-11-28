@@ -2,13 +2,13 @@
 
 ## Title options
 1. **Did an AI Write This Essay? 😂🎓** ← recommended
-2. 3 AI Jokes About At School (+ a Heckler!)
+2. 3 AI Jokes About School (+ a Heckler!)
 3. AI Goes Back to School 😂
 
 ## Description (copy everything between the lines)
 
 ---
-Back to school – AI edition! Bouncy takes the stage at the AI Bounce Comedy Club with three AI jokes about at school – and Pixel heckles from the front row. 🎤🎓
+Back to school – AI edition! Bouncy takes the stage at the AI Bounce Comedy Club with three AI jokes about school – and Pixel heckles from the front row. 🎤🎓
 
 😂 TONIGHT'S SET
 1. The teacher asked: did an AI write this essay? I said no… → The essay said: 'As an AI, I disagree.'
