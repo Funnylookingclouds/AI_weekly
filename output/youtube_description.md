@@ -1,21 +1,21 @@
-# YouTube upload – AI Jokes #2: AI at Work – Bouncy at the AI Bounce Comedy Club (heckler: Wattson)
+# YouTube upload – AI Jokes #3: AI Dating – Bouncy at the AI Bounce Comedy Club (heckler: Lumi)
 
 ## Title options
-1. **AI Took My Job… Then Made It Funny 😂** ← recommended
-2. 3 AI Jokes About Work (+ a Heckler!)
-3. AI Jokes for Your Next Meeting 💼
+1. **Why Did the Two AIs Break Up? 💔😂** ← recommended
+2. 3 AI Jokes About Dating (+ a Heckler!)
+3. AI Dating Advice Gone Wrong 😂
 
 ## Description (copy everything between the lines)
 
 ---
-Three AI jokes about work. Clock in! Bouncy takes the stage at the AI Bounce Comedy Club with three AI jokes about work – and Wattson heckles from the front row. 🎤💼
+Love is in the air… and in the algorithm! Bouncy takes the stage at the AI Bounce Comedy Club with three AI jokes about dating – and Lumi heckles from the front row. 🎤💘
 
 😂 TONIGHT'S SET
-1. I asked AI to write my résumé… → Now I'm overqualified for my own job.
-2. My AI assistant said it needed a break. I said: you're software! → It said: fine – I'll take a breakpoint.
-3. Why did the chatbot ask for a raise? → It was doing the work of five interns – and one of them was also a chatbot.
+1. Why did the two AIs break up? → No chemistry. Just statistics.
+2. I asked AI for dating advice… → It said: have you tried turning yourself off and on again?
+3. My AI wingman told me to just be myself… → …then it suggested a few updates.
 
-🗣️ HECKLER: Wattson – "Boo! I've heard funnier error messages."
+🗣️ HECKLER: Lumi – "Aww… that one dimmed my bulb."
 
 Got a better AI joke? Drop it in the comments – the best one might make the stage.
 
@@ -27,7 +27,7 @@ Got a better AI joke? Drop it in the comments – the best one might make the st
 ---
 
 ## Tags (paste into the Tags field)
-AI jokes, funny AI, AI humor, AI comedy, AI at Work jokes, ai at work, AI joke compilation, 3 AI jokes, dad jokes, tech jokes, nerd jokes, robot jokes, chatbot jokes, comedy club, stand up comedy, heckler, Bouncy, Wattson, AI Bounce, AI shorts, funny shorts, artificial intelligence
+AI jokes, funny AI, AI humor, AI comedy, AI Dating jokes, ai dating, AI joke compilation, 3 AI jokes, dad jokes, tech jokes, nerd jokes, robot jokes, chatbot jokes, comedy club, stand up comedy, heckler, Bouncy, Lumi, AI Bounce, AI shorts, funny shorts, artificial intelligence
 
 ## Pinned comment
 Which of the three jokes was best – 1, 2 or 3? 👇 And drop your best AI joke!

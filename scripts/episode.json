@@ -1,5 +1,5 @@
 {
- "id": "ai-jokes-03-en",
+ "id": "ai-jokes-04-en",
  "language": "en",
  "voice_id": "fBD19tfE58bkETeiwUoC",
  "model_id": "eleven_multilingual_v2",
@@ -12,47 +12,47 @@
  "segments": [
   {
    "id": "intro",
-   "tts": "Love is in the air… and in the algorithm!"
+   "tts": "My house is smarter than me. Here's proof."
   },
   {
    "id": "s1",
-   "tts": "Why did the two AIs break up?",
+   "tts": "My smart fridge started giving diet advice...",
    "pause_after": 0.9
   },
   {
    "id": "p1",
-   "tts": "No chemistry. Just statistics.",
+   "tts": "Now it locks itself at midnight.",
    "pause_after": 1.4
   },
   {
    "id": "s2",
-   "tts": "I asked AI for dating advice...",
+   "tts": "Why did the robot vacuum quit?",
    "pause_after": 0.9
   },
   {
    "id": "p2",
-   "tts": "It said: have you tried turning yourself off and on again?",
+   "tts": "Everyone kept walking all over it.",
    "pause_after": 1.4
   },
   {
    "id": "heckle",
-   "tts": "Aww… that one dimmed my bulb.",
-   "voice_id": "FGY2WhTYpPnrIDTdsKH5",
+   "tts": "That joke was so dry, I almost rained on it.",
+   "voice_id": "wGkprrTXgBM5EC3Znt6U",
    "pause_after": 0.5
   },
   {
    "id": "s3",
-   "tts": "My AI wingman told me to just be myself...",
+   "tts": "I asked my smart home to dim the lights...",
    "pause_after": 0.9
   },
   {
    "id": "p3",
-   "tts": "…then it suggested a few updates.",
+   "tts": "Now it calls me 'dim' too.",
    "pause_after": 1.4
   },
   {
    "id": "closer",
-   "tts": "Swipe right for more jokes!"
+   "tts": "At least the toaster still likes me."
   }
  ],
  "display_map": {},
