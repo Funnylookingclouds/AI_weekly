@@ -1,0 +1,732 @@
+{
+ "id": "doc-history-of-ai-en",
+ "language": "en",
+ "voice_id": "nPczCjzI2devNBz1zQrb",
+ "model_id": "eleven_multilingual_v2",
+ "speed": 1.04,
+ "voice_gap": 0.3,
+ "voice_settings": {
+  "stability": 0.4,
+  "style": 0.45
+ },
+ "segments": [
+  {
+   "id": "cold1",
+   "tts": "In 1956, ten scientists said they could crack artificial intelligence in one summer."
+  },
+  {
+   "id": "cold_w",
+   "tts": "One summer.",
+   "voice_id": "MKlLqCItoCkvdhrxgtLv",
+   "voice_settings": {
+    "stability": 0.3,
+    "style": 0.6
+   }
+  },
+  {
+   "id": "cold2",
+   "tts": "It took seventy years. And they're still not done."
+  },
+  {
+   "id": "cold_c",
+   "tts": "Which summer are we on?! Is it still summer?!",
+   "voice_id": "SDARFhQygpPvpLh7Ad1B",
+   "voice_settings": {
+    "stability": 0.3,
+    "style": 0.6
+   },
+   "pause_after": 2.6
+  },
+  {
+   "id": "ch1a",
+   "tts": "Chapter one. Nineteen fifty.",
+   "pause_after": 2.0
+  },
+  {
+   "id": "ch1b",
+   "tts": "It starts with Alan Turing. He asked a simple question: can machines think? Then, because that was too hard, he asked a different one: can a machine fool you into thinking it thinks?"
+  },
+  {
+   "id": "ch1_l",
+   "tts": "It's called the imitation game. If you chat with a machine and can't tell it's a machine, it passes.",
+   "voice_id": "FGY2WhTYpPnrIDTdsKH5",
+   "voice_settings": {
+    "stability": 0.3,
+    "style": 0.6
+   }
+  },
+  {
+   "id": "ch1_p",
+   "tts": "So basically… a group chat.",
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "voice_settings": {
+    "stability": 0.3,
+    "style": 0.6
+   }
+  },
+  {
+   "id": "ch1c",
+   "tts": "Turing even guessed computers would get there in about fifty years."
+  },
+  {
+   "id": "ch1_w",
+   "tts": "Optimist.",
+   "voice_id": "MKlLqCItoCkvdhrxgtLv",
+   "voice_settings": {
+    "stability": 0.3,
+    "style": 0.6
+   }
+  },
+  {
+   "id": "ch1_l2",
+   "tts": "He was off by a few decades.",
+   "voice_id": "FGY2WhTYpPnrIDTdsKH5",
+   "voice_settings": {
+    "stability": 0.3,
+    "style": 0.6
+   }
+  },
+  {
+   "id": "ch1_p2",
+   "tts": "Classic developer estimate.",
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "voice_settings": {
+    "stability": 0.3,
+    "style": 0.6
+   },
+   "pause_after": 1.2
+  },
+  {
+   "id": "ch2a",
+   "tts": "Chapter two. The summer plan.",
+   "pause_after": 2.0
+  },
+  {
+   "id": "ch2b",
+   "tts": "In 1955, John McCarthy and three colleagues wrote a funding proposal with a brand-new phrase in the title: artificial intelligence. The plan: a two-month, ten-man study at Dartmouth, in the summer of 1956."
+  },
+  {
+   "id": "ch2_cl",
+   "tts": "Two months. That's how long my quick nap lasts.",
+   "voice_id": "wGkprrTXgBM5EC3Znt6U",
+   "voice_settings": {
+    "stability": 0.3,
+    "style": 0.6
+   }
+  },
+  {
+   "id": "ch2c",
+   "tts": "They believed every feature of intelligence could be described so precisely that a machine could simulate it."
+  },
+  {
+   "id": "ch2_b",
+   "tts": "Bold! I can't even describe my own feelings, and I'm a ball!",
+   "voice_id": "fBD19tfE58bkETeiwUoC",
+   "voice_settings": {
+    "stability": 0.3,
+    "style": 0.6
+   }
+  },
+  {
+   "id": "ch2d",
+   "tts": "Two years later, the hype got bigger. In 1958, the New York Times reported on the Perceptron, a machine the Navy expected would one day walk, talk, see, write, reproduce itself, and be conscious of its existence."
+  },
+  {
+   "id": "ch2_c",
+   "tts": "Reproduce itself?!",
+   "voice_id": "SDARFhQygpPvpLh7Ad1B",
+   "voice_settings": {
+    "stability": 0.3,
+    "style": 0.6
+   }
+  },
+  {
+   "id": "ch2_w",
+   "tts": "It could tell left from right. On a good day.",
+   "voice_id": "MKlLqCItoCkvdhrxgtLv",
+   "voice_settings": {
+    "stability": 0.3,
+    "style": 0.6
+   }
+  },
+  {
+   "id": "ch2_cl2",
+   "tts": "Same, honestly.",
+   "voice_id": "wGkprrTXgBM5EC3Znt6U",
+   "voice_settings": {
+    "stability": 0.3,
+    "style": 0.6
+   }
+  },
+  {
+   "id": "ch2e",
+   "tts": "The workshop did happen. Brilliant people came and went all summer. Intelligence stayed unsolved."
+  },
+  {
+   "id": "ch2_c2",
+   "tts": "Did they at least get a nice tan?",
+   "voice_id": "SDARFhQygpPvpLh7Ad1B",
+   "voice_settings": {
+    "stability": 0.3,
+    "style": 0.6
+   }
+  },
+  {
+   "id": "ch2_w2",
+   "tts": "No. They were mathematicians.",
+   "voice_id": "MKlLqCItoCkvdhrxgtLv",
+   "voice_settings": {
+    "stability": 0.3,
+    "style": 0.6
+   },
+   "pause_after": 1.2
+  },
+  {
+   "id": "ch3a",
+   "tts": "Chapter three. The first chatbot.",
+   "pause_after": 2.0
+  },
+  {
+   "id": "ch3b",
+   "tts": "In 1966, Joseph Weizenbaum built ELIZA, a chatbot that pretended to be a therapist. It mostly repeated your sentences back as questions."
+  },
+  {
+   "id": "ch3b2",
+   "tts": "Its most famous script was called DOCTOR."
+  },
+  {
+   "id": "ch3_p0",
+   "tts": "Doctor ELIZA will see you now… and repeat everything you say.",
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "voice_settings": {
+    "stability": 0.3,
+    "style": 0.6
+   }
+  },
+  {
+   "id": "ch3_p",
+   "tts": "I'm sad. Why do you say you're sad? Ten out of ten. No notes.",
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "voice_settings": {
+    "stability": 0.3,
+    "style": 0.6
+   }
+  },
+  {
+   "id": "ch3c",
+   "tts": "It was simple, but people got attached. Weizenbaum's own secretary asked him to leave the room, so she could talk to it in private."
+  },
+  {
+   "id": "ch3_l",
+   "tts": "The first person ever to say: please give me and my chatbot some privacy.",
+   "voice_id": "FGY2WhTYpPnrIDTdsKH5",
+   "voice_settings": {
+    "stability": 0.3,
+    "style": 0.6
+   }
+  },
+  {
+   "id": "ch3_w",
+   "tts": "And it was not the last.",
+   "voice_id": "MKlLqCItoCkvdhrxgtLv",
+   "voice_settings": {
+    "stability": 0.3,
+    "style": 0.6
+   },
+   "pause_after": 1.2
+  },
+  {
+   "id": "ch4a",
+   "tts": "Chapter four. Winter is coming.",
+   "pause_after": 2.0
+  },
+  {
+   "id": "ch4b",
+   "tts": "Then reality arrived. The machines couldn't do what was promised, and the money dried up. In 1973, a report for the British government by James Lighthill concluded that AI had failed to deliver on its grand promises. Funding was cut. The field froze."
+  },
+  {
+   "id": "ch4_w0",
+   "tts": "I remember the seventies. Everything ran on batteries and optimism.",
+   "voice_id": "MKlLqCItoCkvdhrxgtLv",
+   "voice_settings": {
+    "stability": 0.3,
+    "style": 0.6
+   }
+  },
+  {
+   "id": "ch4_cl0",
+   "tts": "Mostly batteries.",
+   "voice_id": "wGkprrTXgBM5EC3Znt6U",
+   "voice_settings": {
+    "stability": 0.3,
+    "style": 0.6
+   }
+  },
+  {
+   "id": "ch4_cl",
+   "tts": "Ooh. I did that.",
+   "voice_id": "wGkprrTXgBM5EC3Znt6U",
+   "voice_settings": {
+    "stability": 0.3,
+    "style": 0.6
+   }
+  },
+  {
+   "id": "ch4c",
+   "tts": "It thawed in the 1980s with expert systems: giant rulebooks typed in by humans. And then, by the end of the decade, it froze again."
+  },
+  {
+   "id": "ch4_c",
+   "tts": "Two winters?! I'm a processor! I overheat AND I freeze?!",
+   "voice_id": "SDARFhQygpPvpLh7Ad1B",
+   "voice_settings": {
+    "stability": 0.3,
+    "style": 0.6
+   }
+  },
+  {
+   "id": "ch4_b",
+   "tts": "AI winter: the only season where your funding melts and your hopes freeze!",
+   "voice_id": "fBD19tfE58bkETeiwUoC",
+   "voice_settings": {
+    "stability": 0.3,
+    "style": 0.6
+   },
+   "pause_after": 1.2
+  },
+  {
+   "id": "ch5a",
+   "tts": "Chapter five. Checkmate.",
+   "pause_after": 2.0
+  },
+  {
+   "id": "ch5b",
+   "tts": "In 1997, IBM's Deep Blue played world chess champion Garry Kasparov, and won the match."
+  },
+  {
+   "id": "ch5b2",
+   "tts": "Kasparov had actually beaten an earlier version of Deep Blue in 1996. Then he lost the rematch."
+  },
+  {
+   "id": "ch5_w0",
+   "tts": "Rematches. Never a good idea.",
+   "voice_id": "MKlLqCItoCkvdhrxgtLv",
+   "voice_settings": {
+    "stability": 0.3,
+    "style": 0.6
+   }
+  },
+  {
+   "id": "ch5_w",
+   "tts": "A machine beating a human at chess. Centuries of strategy, beaten by a refrigerator-sized box.",
+   "voice_id": "MKlLqCItoCkvdhrxgtLv",
+   "voice_settings": {
+    "stability": 0.3,
+    "style": 0.6
+   }
+  },
+  {
+   "id": "ch5_l",
+   "tts": "To be fair, Deep Blue couldn't do anything else. Not even tic-tac-toe.",
+   "voice_id": "FGY2WhTYpPnrIDTdsKH5",
+   "voice_settings": {
+    "stability": 0.3,
+    "style": 0.6
+   }
+  },
+  {
+   "id": "ch5_p",
+   "tts": "World champion. Zero friends. Relatable.",
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "voice_settings": {
+    "stability": 0.3,
+    "style": 0.6
+   },
+   "pause_after": 1.2
+  },
+  {
+   "id": "ch6a",
+   "tts": "Chapter six. The internet's cats.",
+   "pause_after": 2.0
+  },
+  {
+   "id": "ch6b",
+   "tts": "Then came a new idea: instead of writing the rules, let the machine learn them from data. In 2012, a Google project showed a huge neural network millions of frames from YouTube videos, with no labels. What did it learn to recognise, all by itself?"
+  },
+  {
+   "id": "ch6_c",
+   "tts": "Faces? Cars? Nuclear codes?!",
+   "voice_id": "SDARFhQygpPvpLh7Ad1B",
+   "voice_settings": {
+    "stability": 0.3,
+    "style": 0.6
+   }
+  },
+  {
+   "id": "ch6c",
+   "tts": "Cats."
+  },
+  {
+   "id": "ch6_cl",
+   "tts": "Honestly? Correct.",
+   "voice_id": "wGkprrTXgBM5EC3Znt6U",
+   "voice_settings": {
+    "stability": 0.3,
+    "style": 0.6
+   }
+  },
+  {
+   "id": "ch6_l",
+   "tts": "Of all the things on the internet, it picked cats.",
+   "voice_id": "FGY2WhTYpPnrIDTdsKH5",
+   "voice_settings": {
+    "stability": 0.3,
+    "style": 0.6
+   }
+  },
+  {
+   "id": "ch6_c0",
+   "tts": "It could have been worse. It could have been the comment sections!",
+   "voice_id": "SDARFhQygpPvpLh7Ad1B",
+   "voice_settings": {
+    "stability": 0.3,
+    "style": 0.6
+   }
+  },
+  {
+   "id": "ch6d",
+   "tts": "That same year, a neural network called AlexNet crushed an image recognition contest. Deep learning had arrived, and it was hungry for data and graphics chips."
+  },
+  {
+   "id": "ch6_c2",
+   "tts": "Wait. Graphics chips? Like… me? I'm important now!",
+   "voice_id": "SDARFhQygpPvpLh7Ad1B",
+   "voice_settings": {
+    "stability": 0.3,
+    "style": 0.6
+   },
+   "pause_after": 1.2
+  },
+  {
+   "id": "ch7a",
+   "tts": "Chapter seven. Move thirty-seven.",
+   "pause_after": 2.0
+  },
+  {
+   "id": "ch7b",
+   "tts": "In 2016, Google DeepMind's AlphaGo played Go legend Lee Sedol. Go has more possible board positions than there are atoms in the universe. In game two, AlphaGo played move thirty-seven: a move with roughly a one-in-ten-thousand chance of being played by a human."
+  },
+  {
+   "id": "ch7_w",
+   "tts": "Everyone said it was a mistake.",
+   "voice_id": "MKlLqCItoCkvdhrxgtLv",
+   "voice_settings": {
+    "stability": 0.3,
+    "style": 0.6
+   }
+  },
+  {
+   "id": "ch7_p",
+   "tts": "Move thirty-seven. Sounds like a dance move.",
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "voice_settings": {
+    "stability": 0.3,
+    "style": 0.6
+   }
+  },
+  {
+   "id": "ch7_cl",
+   "tts": "Show me.",
+   "voice_id": "wGkprrTXgBM5EC3Znt6U",
+   "voice_settings": {
+    "stability": 0.3,
+    "style": 0.6
+   },
+   "pause_after": 1.6
+  },
+  {
+   "id": "ch7c",
+   "tts": "It won the game. AlphaGo took the match four to one. But Lee Sedol's own one-in-ten-thousand move in game four won him a game, and the world's respect."
+  },
+  {
+   "id": "ch7_l",
+   "tts": "The first time a machine was called creative without anyone laughing.",
+   "voice_id": "FGY2WhTYpPnrIDTdsKH5",
+   "voice_settings": {
+    "stability": 0.3,
+    "style": 0.6
+   }
+  },
+  {
+   "id": "ch7_b",
+   "tts": "People call me creative all the time! They are laughing, though.",
+   "voice_id": "fBD19tfE58bkETeiwUoC",
+   "voice_settings": {
+    "stability": 0.3,
+    "style": 0.6
+   },
+   "pause_after": 1.2
+  },
+  {
+   "id": "ch8a",
+   "tts": "Chapter eight. Attention, please.",
+   "pause_after": 2.0
+  },
+  {
+   "id": "ch8b",
+   "tts": "In 2017, Google researchers published a paper with a cheeky title: Attention Is All You Need. It introduced the Transformer, the design behind almost every chatbot today."
+  },
+  {
+   "id": "ch8_l",
+   "tts": "Attention means the model looks at all the words at once, and decides which ones matter most.",
+   "voice_id": "FGY2WhTYpPnrIDTdsKH5",
+   "voice_settings": {
+    "stability": 0.3,
+    "style": 0.6
+   }
+  },
+  {
+   "id": "ch8_p0",
+   "tts": "Like reading a group chat and only paying attention to your own name.",
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "voice_settings": {
+    "stability": 0.3,
+    "style": 0.6
+   }
+  },
+  {
+   "id": "ch8_p",
+   "tts": "Imagine writing the most important paper of the decade, and naming it like a breakup text.",
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "voice_settings": {
+    "stability": 0.3,
+    "style": 0.6
+   }
+  },
+  {
+   "id": "ch8c",
+   "tts": "Five years later, in November 2022, ChatGPT launched. It's estimated to have reached a hundred million users in about two months, one of the fastest-growing apps ever."
+  },
+  {
+   "id": "ch8_c",
+   "tts": "A hundred million?! That's a lot of people asking me to write their emails!",
+   "voice_id": "SDARFhQygpPvpLh7Ad1B",
+   "voice_settings": {
+    "stability": 0.3,
+    "style": 0.6
+   }
+  },
+  {
+   "id": "ch8_w",
+   "tts": "And half of them asked for a poem about their cat.",
+   "voice_id": "MKlLqCItoCkvdhrxgtLv",
+   "voice_settings": {
+    "stability": 0.3,
+    "style": 0.6
+   }
+  },
+  {
+   "id": "ch8_cl",
+   "tts": "Full circle.",
+   "voice_id": "wGkprrTXgBM5EC3Znt6U",
+   "voice_settings": {
+    "stability": 0.3,
+    "style": 0.6
+   },
+   "pause_after": 1.2
+  },
+  {
+   "id": "ch9a",
+   "tts": "Chapter nine. What did AI solve?",
+   "pause_after": 2.0
+  },
+  {
+   "id": "ch9b",
+   "tts": "And today? AI helps predict the weather weeks ahead, spot hidden heart failure, and check encryption code. It has even been part of claimed proofs of famous math problems, still under review."
+  },
+  {
+   "id": "ch9_l",
+   "tts": "From can machines think, to can machines check my math homework?",
+   "voice_id": "FGY2WhTYpPnrIDTdsKH5",
+   "voice_settings": {
+    "stability": 0.3,
+    "style": 0.6
+   }
+  },
+  {
+   "id": "ch9_w",
+   "tts": "Claimed. Under review. I'll believe it when I see it.",
+   "voice_id": "MKlLqCItoCkvdhrxgtLv",
+   "voice_settings": {
+    "stability": 0.3,
+    "style": 0.6
+   }
+  },
+  {
+   "id": "ch9_c",
+   "tts": "Wait. Are we… part of history now?",
+   "voice_id": "SDARFhQygpPvpLh7Ad1B",
+   "voice_settings": {
+    "stability": 0.3,
+    "style": 0.6
+   }
+  },
+  {
+   "id": "ch9_w2",
+   "tts": "You're part of a YouTube video. Calm down.",
+   "voice_id": "MKlLqCItoCkvdhrxgtLv",
+   "voice_settings": {
+    "stability": 0.3,
+    "style": 0.6
+   },
+   "pause_after": 1.2
+  },
+  {
+   "id": "rc0",
+   "tts": "Speed recap! Go, go, go!",
+   "voice_id": "fBD19tfE58bkETeiwUoC",
+   "voice_settings": {
+    "stability": 0.3,
+    "style": 0.6
+   }
+  },
+  {
+   "id": "rc1",
+   "tts": "1950: can machines think?",
+   "voice_id": "FGY2WhTYpPnrIDTdsKH5",
+   "voice_settings": {
+    "stability": 0.3,
+    "style": 0.6
+   }
+  },
+  {
+   "id": "rc2",
+   "tts": "1956: one summer.",
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "voice_settings": {
+    "stability": 0.3,
+    "style": 0.6
+   }
+  },
+  {
+   "id": "rc3",
+   "tts": "1973: winter.",
+   "voice_id": "wGkprrTXgBM5EC3Znt6U",
+   "voice_settings": {
+    "stability": 0.3,
+    "style": 0.6
+   }
+  },
+  {
+   "id": "rc4",
+   "tts": "1997: checkmate.",
+   "voice_id": "MKlLqCItoCkvdhrxgtLv",
+   "voice_settings": {
+    "stability": 0.3,
+    "style": 0.6
+   }
+  },
+  {
+   "id": "rc5",
+   "tts": "2012: cats!",
+   "voice_id": "SDARFhQygpPvpLh7Ad1B",
+   "voice_settings": {
+    "stability": 0.3,
+    "style": 0.6
+   }
+  },
+  {
+   "id": "rc6",
+   "tts": "2016: move thirty-seven.",
+   "voice_id": "FGY2WhTYpPnrIDTdsKH5",
+   "voice_settings": {
+    "stability": 0.3,
+    "style": 0.6
+   }
+  },
+  {
+   "id": "rc7",
+   "tts": "2022: ChatGPT.",
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "voice_settings": {
+    "stability": 0.3,
+    "style": 0.6
+   }
+  },
+  {
+   "id": "rc8",
+   "tts": "2026: still not done.",
+   "voice_id": "MKlLqCItoCkvdhrxgtLv",
+   "voice_settings": {
+    "stability": 0.3,
+    "style": 0.6
+   },
+   "pause_after": 1.0
+  },
+  {
+   "id": "end1",
+   "tts": "Seventy years. Two winters. One cat-obsessed neural network. That's the history of AI, so far."
+  },
+  {
+   "id": "end_b",
+   "tts": "And the next chapter? It's probably being written right now, by an AI!",
+   "voice_id": "fBD19tfE58bkETeiwUoC",
+   "voice_settings": {
+    "stability": 0.3,
+    "style": 0.6
+   }
+  },
+  {
+   "id": "end_c",
+   "tts": "Wait. Is it writing THIS?!",
+   "voice_id": "SDARFhQygpPvpLh7Ad1B",
+   "voice_settings": {
+    "stability": 0.3,
+    "style": 0.6
+   }
+  },
+  {
+   "id": "end_all",
+   "tts": "See you in the next chapter!",
+   "voice_id": "FGY2WhTYpPnrIDTdsKH5",
+   "voice_settings": {
+    "stability": 0.3,
+    "style": 0.6
+   }
+  }
+ ],
+ "display_map": {},
+ "keywords": [
+  "summer",
+  "seventy",
+  "Turing",
+  "think",
+  "imitation",
+  "chat",
+  "artificial",
+  "intelligence",
+  "Perceptron",
+  "ELIZA",
+  "privacy",
+  "winter",
+  "froze",
+  "Deep",
+  "Blue",
+  "chess",
+  "cats",
+  "AlexNet",
+  "AlphaGo",
+  "thirty-seven",
+  "creative",
+  "Attention",
+  "Transformer",
+  "ChatGPT",
+  "million",
+  "cat",
+  "weather",
+  "heart",
+  "claimed",
+  "AI"
+ ],
+ "tail": 1.0
+}

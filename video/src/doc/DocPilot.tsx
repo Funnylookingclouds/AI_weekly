@@ -24,7 +24,7 @@ export const DOC_MAIN = Math.ceil(TOTAL_SEC * FPS);
 export const DOC_DURATION = DOC_MAIN + END_CARD;
 
 // ---------------------------------------------------------------- building blocks
-const Paper: React.FC<{ w: number; h: number; seed: string; fill?: string; style?: React.CSSProperties; children?: React.ReactNode }> = ({ w, h, seed, fill = P.paper, style, children }) => (
+export const Paper: React.FC<{ w: number; h: number; seed: string; fill?: string; style?: React.CSSProperties; children?: React.ReactNode }> = ({ w, h, seed, fill = P.paper, style, children }) => (
   <div style={{ position: "absolute", width: w, height: h, filter: "drop-shadow(10px 16px 18px #0007)", ...style }}>
     <svg width={w} height={h} style={{ position: "absolute", inset: 0 }}>
       <path d={tornPath(w, h, seed + "o", 20, 10)} fill={P.paper2} />
@@ -34,7 +34,7 @@ const Paper: React.FC<{ w: number; h: number; seed: string; fill?: string; style
   </div>
 );
 
-const Grain: React.FC<{ o?: number }> = ({ o = 0.5 }) => (
+export const Grain: React.FC<{ o?: number }> = ({ o = 0.5 }) => (
   <svg width={W} height={H} style={{ position: "absolute", inset: 0, opacity: o, pointerEvents: "none" }}>
     <filter id="dgrain"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed={Math.floor(useCurrentFrame() / 5)} /><feColorMatrix values="0 0 0 0 0.3  0 0 0 0 0.25  0 0 0 0 0.2  0 0 0 0.16 0" /></filter>
     <rect width={W} height={H} filter="url(#dgrain)" />
@@ -43,7 +43,7 @@ const Grain: React.FC<{ o?: number }> = ({ o = 0.5 }) => (
 
 const Vignette: React.FC<{ k?: number }> = ({ k = 0.75 }) => <AbsoluteFill style={{ background: `radial-gradient(ellipse 75% 70% at 50% 48%, transparent 55%, rgba(0,0,0,${k}) 100%)`, pointerEvents: "none" }} />;
 
-const Stamp: React.FC<{ at: number; text: string; color?: string; x: number; y: number; rot?: number; size?: number }> = ({ at, text, color = P.red, x, y, rot = -8, size = 64 }) => {
+export const Stamp: React.FC<{ at: number; text: string; color?: string; x: number; y: number; rot?: number; size?: number }> = ({ at, text, color = P.red, x, y, rot = -8, size = 64 }) => {
   const f = useCurrentFrame() - at;
   if (f < 0) return null;
   const s = interpolate(f, [0, 6, 10], [2.4, 0.92, 1], clamp);
@@ -51,10 +51,10 @@ const Stamp: React.FC<{ at: number; text: string; color?: string; x: number; y: 
 };
 
 /** "ILLUSTRATION" label required on illustrative scenes */
-const IllustrationTag: React.FC = () => <div style={{ position: "absolute", right: 40, top: 120, padding: "6px 16px", background: "#0009", color: "#fff", fontFamily: FONT, fontWeight: 800, fontSize: 24, letterSpacing: 4, borderRadius: 6 }}>ILLUSTRATION</div>;
+export const IllustrationTag: React.FC = () => <div style={{ position: "absolute", right: 40, top: 120, padding: "6px 16px", background: "#0009", color: "#fff", fontFamily: FONT, fontWeight: 800, fontSize: 24, letterSpacing: 4, borderRadius: 6 }}>ILLUSTRATION</div>;
 
 /** lower-third name plate */
-const NamePlate: React.FC<{ at: number; name: string; sub: string }> = ({ at, name, sub }) => {
+export const NamePlate: React.FC<{ at: number; name: string; sub: string }> = ({ at, name, sub }) => {
   const f = useCurrentFrame() - at;
   const s = spring({ frame: f, fps: FPS, config: { damping: 14 } });
   if (f < 0) return null;
@@ -67,7 +67,7 @@ const NamePlate: React.FC<{ at: number; name: string; sub: string }> = ({ at, na
 };
 
 /** timeline strip along the top: 1950 → 2026, marker slides to `year` */
-const Timeline: React.FC<{ year: number; from: number }> = ({ year, from }) => {
+export const Timeline: React.FC<{ year: number; from: number }> = ({ year, from }) => {
   const f = useCurrentFrame();
   const k = interpolate(f - from, [0, 40], [0, 1], { ...clamp, easing: Easing.out(Easing.cubic) });
   const years = [1950, 1956, 1966, 1973, 1997, 2012, 2016, 2022, 2026];
@@ -87,10 +87,10 @@ const Timeline: React.FC<{ year: number; from: number }> = ({ year, from }) => {
 
 /** commentary booth: a cast member behind a paper desk with a mic (full = close-up, else corner) */
 /** where each character's face sits inside the Toon viewBox (y units, viewBox is -300..300) */
-const FACE_Y: Record<CastId, number> = { pixel: 25, lumi: -25, chip: 0, cloudy: 0, wattson: 0 };
+export const FACE_Y: Record<CastId, number> = { pixel: 25, lumi: -25, chip: 0, cloudy: 0, wattson: 0 };
 
 /** commentary close-ups: tight head-and-shoulders portrait (full) or a portrait-crop corner window */
-const Booth: React.FC<{ id: CastId; expr: Expr; seg: string; full?: boolean; t: number }> = ({ id, expr, seg, full, t }) => {
+export const Booth: React.FC<{ id: CastId; expr: Expr; seg: string; full?: boolean; t: number }> = ({ id, expr, seg, full, t }) => {
   const f = useCurrentFrame();
   const c = CAST.find((x) => x.id === id)!;
   const talking = WORDS.some((w) => w.segment === seg && t >= w.start - 0.05 && t <= w.end + 0.05);
@@ -164,7 +164,7 @@ const Summer1956: React.FC = () => {
   );
 };
 
-const Seventy: React.FC = () => {
+export const Seventy: React.FC = () => {
   const f = useCurrentFrame();
   const yr = Math.round(interpolate(f, [0, 110], [1956, 2026], { ...clamp, easing: Easing.inOut(Easing.cubic) }));
   const season = Math.floor((yr - 1956) * 4) % 4;
@@ -185,7 +185,7 @@ const Seventy: React.FC = () => {
   );
 };
 
-const TitleCard: React.FC = () => {
+export const TitleCard: React.FC = () => {
   const f = useCurrentFrame();
   const s = spring({ frame: f, fps: FPS, config: { damping: 9, stiffness: 150 } });
   const ids: CastId[] = ["wattson", "chip", "lumi", "pixel", "cloudy"];
@@ -209,7 +209,7 @@ const TitleCard: React.FC = () => {
   );
 };
 
-const ChapterCard: React.FC<{ n: number; year: string; title: string }> = ({ n, year, title }) => {
+export const ChapterCard: React.FC<{ n: number; year: string; title: string }> = ({ n, year, title }) => {
   const f = useCurrentFrame();
   const s = spring({ frame: f, fps: FPS, config: { damping: 10, stiffness: 160 } });
   return (
@@ -225,7 +225,7 @@ const ChapterCard: React.FC<{ n: number; year: string; title: string }> = ({ n, 
 };
 
 /** Illustrated archive: a paper-cutout figure writes on a chalkboard (generic silhouette, not a portrait) */
-const Chalkboard: React.FC<{ crossAt: number }> = ({ crossAt }) => {
+export const Chalkboard: React.FC<{ crossAt: number }> = ({ crossAt }) => {
   const f = useCurrentFrame();
   const q1 = "Can machines think?", q2 = "Can a machine FOOL you?";
   const n1 = Math.floor(interpolate(f, [20, 90], [0, q1.length], clamp));
@@ -259,7 +259,7 @@ const Chalkboard: React.FC<{ crossAt: number }> = ({ crossAt }) => {
   );
 };
 
-const ImitationGame: React.FC = () => {
+export const ImitationGame: React.FC = () => {
   const f = useCurrentFrame();
   const bubbles: [string, "L" | "R", number][] = [["Hi! Are you human?", "L", 10], ["Of course. I love… breathing.", "R", 50], ["What's 2+2?", "L", 100], ["4. Also: I am definitely not a robot.", "R", 140]];
   return (
@@ -283,7 +283,7 @@ const ImitationGame: React.FC = () => {
   );
 };
 
-const GroupChat: React.FC = () => {
+export const GroupChat: React.FC = () => {
   const f = useCurrentFrame();
   const msgs: [string, string, number][] = [["Mom", "who ate my sandwich", 0], ["Dad", "not me", 14], ["🤖 Toaster", "As a human, I also did not eat it.", 30], ["Mom", "...", 60]];
   return (
@@ -304,7 +304,7 @@ const GroupChat: React.FC = () => {
   );
 };
 
-const EndCard: React.FC = () => {
+export const EndCard: React.FC = () => {
   const f = useCurrentFrame();
   return (
     <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 40%, #2a2350, #0b0d18)", alignItems: "center", justifyContent: "center" }}>
@@ -327,7 +327,7 @@ const CH: Chunk[] = (() => {
   });
   return out;
 })();
-const Captions: React.FC<{ t: number }> = ({ t }) => {
+export const Captions: React.FC<{ t: number }> = ({ t }) => {
   const i = CH.findIndex((c, k) => t >= c.start - 0.05 && t < (CH[k + 1]?.start ?? 1e9) - 0.05);
   const c = CH[i];
   if (!c || t > c.end + 0.5) return null;
