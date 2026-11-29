@@ -1,0 +1,16 @@
+{
+ "tag": "doc-1-history-of-ai",
+ "title": "AI Bounce Docs #1 \u2013 The History of AI (8:07)",
+ "target": "a2ab6a6e62032c015e572c5aceec92f5f98e2252",
+ "notes": "# AI Bounce Docs #1 \u2013 The History of AI (explained by people who are literally AI)\n\n**8:07 \u00b7 16:9 \u00b7 1080p30 \u00b7 \u221214 LUFS**\n\nA funny animated documentary: 70 years of AI in 9 chapters \u2013 Turing (1950), the one-summer plan (1956), ELIZA (1966), the AI winters, Deep Blue (1997), the cat-obsessed neural network & AlexNet (2012), AlphaGo's Move 37 (2016), Transformers & ChatGPT (2017\u20132022), and what AI solves today \u2013 with Wattson, Chip, Lumi, Pixel, Cloudy and Bouncy reacting, joking and dancing in their new 2.5D lounge.\n\n**Download:** `AI_Bounce_Docs_1_The_History_of_AI.mp4` (Assets below). YouTube title, description with chapters, sources, tags and pinned comment: `AI_Bounce_Docs_1_youtube_description.md`.\n\nScenes and people are illustrations (labelled ILLUSTRATION), not archive footage.\n",
+ "files": [
+  "release/files/doc-1-history-of-ai/AI_Bounce_Docs_1_youtube_description.md"
+ ],
+ "parts": {
+  "AI_Bounce_Docs_1_The_History_of_AI.mp4": [
+   "release/parts/doc-1-history-of-ai/AI_Bounce_Docs_1_The_History_of_AI.mp4.part00",
+   "release/parts/doc-1-history-of-ai/AI_Bounce_Docs_1_The_History_of_AI.mp4.part01",
+   "release/parts/doc-1-history-of-ai/AI_Bounce_Docs_1_The_History_of_AI.mp4.part02"
+  ]
+ }
+}
