@@ -21,3 +21,9 @@ Alla färdiga videor (Studio v3 / Comedy Club, poster-intro + outro med jingel).
 | 15 | [joke_4_smart-home.mp4](joke_4_smart-home.mp4) | My Smart Fridge Put Me on a Diet 😂🏠 | AI-skämt #4, 3 skämt om smarta hem (kylskåpet låser sig, robotdammsugaren säger upp sig, "dim") – Cloudy heckar. | 35.5 s |
 | 16 | [joke_5_ai-at-school.mp4](joke_5_ai-at-school.mp4) | Did an AI Write This Essay? 😂🎓 | AI-skämt #5, 3 skämt om skolan (uppsatsen säger emot, träningsdata, "step by step" i 40 sidor) – Pixel: "Error 404". | 43.3 s |
 | 17 | [joke_6_robots.mp4](joke_6_robots.mp4) | Why Do Robots Never Get Scared? 🤖😂 | AI-skämt #6, 3 robotskämt (laddar batterierna, nerver av stål, eggs.exe) – nervösa Chip heckar. | 39.1 s |
+
+## AI Bounce Docs (16:9, via GitHub Releases)
+
+| # | Fil | Titel | Kort beskrivning | Längd |
+|---|---|---|---|---|
+| D1 | [AI_Bounce_Docs_1_The_History_of_AI.mp4](https://github.com/Funnylookingclouds/AI_weekly/releases/tag/doc-1-history-of-ai) | The History of AI… Explained by AI 🤖 | Rolig animerad dokumentär: 70 år av AI i 9 kapitel (Turing → ChatGPT) med gänget i nya 2.5D-loungen. | 8:07 |

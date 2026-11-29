@@ -52,6 +52,11 @@ When I ask you to create this week's video (or give you a list of stories), alwa
 * **Multiple presenters:** plates can set `who` (per-plate presenter → own backdrop and caption name) and `mood: "group"` (all four hop in). Use for specials and debates.
 * **Assets:** cutouts in `video/public/chars/<name>_<pose>.png` (regenerate with `scripts/cutout_characters.py` / `scripts/cutout_rune_heads.py` from the original art), blurred backdrops `bg_<name>.jpg`. New expression sheets from the owner → add rectangles to `STICKERS` and re-run.
 
+## 4d. AI Bounce Docs (long-form, 16:9)
+* **Format:** 1920×1080, **30 fps** (4-core box), ~8 min (≥ 8:00 for mid-roll ads), humorous documentary: narrator (Brian) + the cast as an energetic ensemble. Module `video/src/doc/DocHistory.tsx` (doc #1), FX/2.5D/lighting kit `video/src/doc/fx.tsx` (`Cam`/`Layer` parallax, `Gels` coloured rim/key lights + god rays + dust, `Glow`, `Grade`, `Gang` = cast that grooves, looks at the speaker and reacts: laugh/hop/highfive/dance/shock/facepalm/cheer), sets `video/src/doc/sets.tsx` (Lounge hangout, Summer1956v2, Winter + IceBlock, Chess, CatWall), shared pieces in `DocPilot.tsx` (chapter cards, timeline strip, captions, portraits). Punchlines get tight portrait close-ups; facts go on colourful fact cards with a cast cameo.
+* **Render:** `scripts/render_doc_chunks.sh <id> <voice-dir> <Composition> <out.mp4>` (resumable 2000-frame chunks, PCM audio, joined + −14 LUFS; ~1 h 45 min for 8 min), then re-encode `-c:v libx264 -preset slow -crf 20` (~250 MB) and deliver via GitHub Releases (masters stay in `temp/`, never in git).
+* Doc #1 "The History of AI" → release `doc-1-history-of-ai`.
+
 ## 4b. Branding – intro, outro & logo (every video)
 * **Logo:** "AI" in a cyan→purple→pink gradient + "BOUNCE" in heavy italic on an exponentially rising baseline, with the glowing ball and speed trails. Files: `output/brand/AIBounce_logo.png`, channel avatar `output/brand/AIBounce_avatar.png`. Components in `video/src/brand/Brand.tsx`.
 * **Intro (2 s, never longer than 3 s; studio/club shows use the poster intro + jingle instead, see Studio v3):** "Warp Speed" (`IntroWarp`) – light-speed streaks, speed counter 1× → ∞, glitching "AI", BOUNCE letters ricochet in, "KEEP UP WITH AI". Riser + impact SFX.
