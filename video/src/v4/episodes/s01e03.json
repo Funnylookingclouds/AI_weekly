@@ -3,7 +3,7 @@
   "series": "THE UNFOLDED FILES",
   "episode": 3,
   "title": "1,800 Fake Applicants vs. 1 AI Detective",
-  "vo": false,
+  "vo": true,
   "voiceover": "v4/s01e03/voiceover.mp3",
   "tail": 0.6,
   "sets": {
@@ -588,15 +588,17 @@
     },
     {
       "kind": "wikipage",
-      "plane": "stage",
+      "plane": "screen",
       "at": "m7:needs",
-      "x": 600,
-      "y": 300
+      "x": 620,
+      "y": 230
     }
   ],
   "end": {
     "at": "m7:page+0.15",
     "kicker": "TO BE CONTINUED",
     "next": "PART 4 → THE $100M GHOST WIKI"
-  }
+  },
+  "music": "v4/noir_bed.wav",
+  "musicVolume": 0.9
 }

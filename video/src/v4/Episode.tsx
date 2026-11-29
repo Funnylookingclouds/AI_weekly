@@ -19,16 +19,16 @@ import { Kip, KipMood, KipPose } from "./rigs/Kip";
 
 // ------------------------------------------------------------------ types
 export type TRef = number | string;
-type ActorSpec<M, P> = { x?: number; y?: number; size?: number; mood?: M; pose?: P; flip?: boolean; hide?: boolean; flatAt?: TRef; yaw?: number };
+type ActorSpec<M, P> = { x?: number; y?: number; size?: number; mood?: M; pose?: P; flip?: boolean; hide?: boolean; flatAt?: TRef; yaw?: number; leap?: { at: TRef; to: [number, number]; dur?: number } };
 export type ShotSpec = {
   at: TRef; set: string; cam: ShotKind; page?: string; target?: "margin" | "kip"; focus?: [number, number]; z?: number;
   in?: "cut" | "slam" | "dive" | "whip"; portal?: [number, number];
   margin?: ActorSpec<MarginMood, MarginPose>; kip?: ActorSpec<KipMood, KipPose>;
 };
 export type FxSpec = (Omit<Fx, "at" | "until"> & { at: TRef; until?: TRef; plane?: "screen" | "stage" | "mid" });
-export type PropSpec = { kind: string; at: TRef; until?: TRef; plane?: "stage" | "mid"; [k: string]: unknown };
+export type PropSpec = { kind: string; at: TRef; until?: TRef; plane?: "stage" | "mid" | "screen"; [k: string]: unknown };
 export type EpData = {
-  id: string; series: string; episode: number; title: string; vo: boolean; voiceover?: string; tail: number;
+  id: string; series: string; episode: number; title: string; vo: boolean; voiceover?: string; music?: string; musicVolume?: number; tail: number;
   sets: Record<string, { margin: { x: number; y: number; size: number }; kip: { x: number; y: number; size: number } }>;
   shots: ShotSpec[]; cues: Record<string, TRef | TRef[]>; fx: FxSpec[]; props: PropSpec[];
   end: { at: TRef; kicker: string; next: string };
@@ -114,7 +114,7 @@ export const EpisodePlayer: React.FC<{ ep: EpisodeDef }> = ({ ep }) => {
     const st = states[idx];
     const ml = lips(words, frame / FPS4, "m"), kl = lips(words, frame / FPS4, "k");
     const hop = (talking: boolean, stress: number) => (talking ? -stress * 22 : 0);
-    const flatK = st.kip.flatAt !== undefined ? spring({ frame: frame - R(st.kip.flatAt), fps: FPS4, config: { damping: 8, stiffness: 260 } }) : 0;
+    const flatK = st.kip.flatAt != null ? spring({ frame: frame - R(st.kip.flatAt), fps: FPS4, config: { damping: 8, stiffness: 260 } }) : 0;
     const actors = (
       <>
         {!st.margin.hide && (
@@ -122,11 +122,19 @@ export const EpisodePlayer: React.FC<{ ep: EpisodeDef }> = ({ ep }) => {
             <Margin f={frame} size={st.margin.size} mood={st.margin.mood} pose={st.margin.pose} open={ml.open} round={ml.round} stress={ml.stress} flip={st.margin.flip} id={`mg${s.set}`} look={kl.talking ? { x: st.kip.x > st.margin.x ? 0.9 : -0.9, y: 0 } : undefined} />
           </div>
         )}
-        {!st.kip.hide && (
-          <div style={{ position: "absolute", left: st.kip.x - st.kip.size * (320 / 510) / 2, top: st.kip.y - st.kip.size * 0.96 + hop(kl.talking, kl.stress) }}>
+        {!st.kip.hide && (() => {
+          // optional leap: arc from the anchor to `to`, shrinking into it (e.g. headfirst into a portal)
+          let kx = st.kip.x, ky = st.kip.y, ks = 1, kr = 0;
+          if (st.kip.leap) {
+            const la = R(st.kip.leap.at), ld = Math.round((st.kip.leap.dur ?? 0.5) * FPS4);
+            const lk = Math.max(0, Math.min(1, (frame - la) / ld));
+            if (lk > 0) { kx += (st.kip.leap.to[0] - kx) * lk; ky += (st.kip.leap.to[1] - ky) * lk - Math.sin(lk * Math.PI) * 150; ks = 1 - 0.75 * lk; kr = lk * 200; }
+          }
+          return (
+          <div style={{ position: "absolute", left: kx - st.kip.size * (320 / 510) / 2, top: ky - st.kip.size * 0.96 + hop(kl.talking, kl.stress), transform: `scale(${ks}) rotate(${kr}deg)`, transformOrigin: "50% 60%" }}>
             <Kip f={frame} size={st.kip.size} mood={flatK > 0.5 ? "shocked" : st.kip.mood} pose={st.kip.pose} open={kl.open} round={kl.round} stress={kl.stress} flat={Math.min(1, flatK)} flip={st.kip.flip} yaw={st.kip.yaw ?? -0.3} id={`kp${s.set}`} look={ml.talking ? { x: st.margin.x < st.kip.x ? -0.9 : 0.9, y: -0.2 } : undefined} />
           </div>
-        )}
+          ); })()}
       </>
     );
     const Scene = ep.scenes[s.set];
@@ -156,6 +164,7 @@ export const EpisodePlayer: React.FC<{ ep: EpisodeDef }> = ({ ep }) => {
       <svg width={0} height={0} style={{ position: "absolute" }}><defs><filter id="v4whip" x="-20%" y="0" width="140%" height="100%"><feGaussianBlur stdDeviation={`${whipBlur.toFixed(1)} 0`} /></filter></defs></svg>
       <AbsoluteFill style={{ transform: `translate(${shake + whipX}px, ${shake * 0.6}px) scale(${slam})`, filter: whipBlur > 0.5 ? "url(#v4whip)" : undefined }}>{view}</AbsoluteFill>
       <RoughOverlay fx={fx.screen} />
+      {ep.renderProp && props.filter((p) => p.plane === "screen" && f >= p.at - 2 && (p.until === undefined || f <= p.until + 12)).map((p, i) => ep.renderProp!(p, i))}
       {/* cliffhanger card (cut mid-revelation) */}
       {endK > 0 && (
         <AbsoluteFill style={{ background: `rgba(120,20,12,${0.35 * Math.min(1, endK)})` }}>
@@ -168,7 +177,7 @@ export const EpisodePlayer: React.FC<{ ep: EpisodeDef }> = ({ ep }) => {
       <Captions words={words} t={t} />
       {/* audio */}
       {data.vo && data.voiceover && <Audio src={staticFile(data.voiceover)} />}
-      <Audio src={staticFile("music.wav")} volume={0.16} />
+      <Audio src={staticFile(data.music ?? "music.wav")} volume={data.musicVolume ?? 0.16} />
       {sfx.map((s, i) => <Sequence key={`w${i}`} from={Math.max(0, s)} durationInFrames={60}><Audio src={staticFile("whoosh.wav")} volume={0.5} /></Sequence>)}
       {stampAts.map((s, i) => <Sequence key={`p${i}`} from={s} durationInFrames={40}><Audio src={staticFile("pop.wav")} volume={0.55} /></Sequence>)}
       <Sequence from={endAt} durationInFrames={60}><Audio src={staticFile("pop.wav")} volume={0.8} /></Sequence>

@@ -145,9 +145,9 @@ function renderProp(p0: PropSpec & { at: number; until?: number }, key: number):
     case "phone": return (
       <EvidenceCard key={key} at={p.at} until={p.until} x={p.x!} y={p.y!} seed="ph" rot={-5}>
         <div style={{ position: "absolute", top: 20, left: 28, fontFamily: HAND4, fontSize: 34, color: PAL.red }}>application form · phone</div>
-        <div style={{ position: "absolute", top: 80, left: 40, fontFamily: "Courier New, monospace", fontWeight: 900, fontSize: 54, color: PAL.ink }}>+1 (555) 014-2266</div>
-        <div style={{ position: "absolute", top: 160, left: 40, fontFamily: HAND4, fontSize: 32, color: PAL.ink }}>a US local would write "1 (555)…"</div>
-        <svg width={460} height={230} style={{ position: "absolute", left: 0, top: 0, overflow: "visible" }}><g><RoughCircleInline at={p.at + 14} cx={62} cy={112} r={34} /></g></svg>
+        <div style={{ position: "absolute", top: 84, left: 34, fontFamily: "Courier New, monospace", fontWeight: 900, fontSize: 38, color: PAL.ink, whiteSpace: "nowrap" }}>+1 (555) 014-2266</div>
+        <div style={{ position: "absolute", top: 160, left: 40, fontFamily: HAND4, fontSize: 32, color: PAL.ink, whiteSpace: "nowrap" }}>a US local would write "1 (555)…"</div>
+        <svg width={460} height={230} style={{ position: "absolute", left: 0, top: 0, overflow: "visible" }}><g><RoughCircleInline at={p.at + 14} cx={56} cy={107} r={29} /></g></svg>
       </EvidenceCard>
     );
     case "diploma": return (

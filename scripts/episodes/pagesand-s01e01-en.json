@@ -1,0 +1,110 @@
+{
+ "id": "pagesand-s01e01-en",
+ "series": "The Unfolded Files",
+ "channel_tts_name": "Page and Sand",
+ "language": "en",
+ "voice_id": "MKlLqCItoCkvdhrxgtLv",
+ "model_id": "eleven_multilingual_v2",
+ "speed": 1.15,
+ "voice_gap": 0.18,
+ "voice_settings": {
+  "stability": 0.35,
+  "style": 0.55
+ },
+ "speakers": {
+  "m": "Margin (Grampa Werthers)",
+  "k": "Kip (Odd Todd)"
+ },
+ "segments": [
+  {
+   "id": "k1",
+   "tts": "Margin! Somebody just dropped seventeen million lines of math at midnight!",
+   "voice_id": "SDARFhQygpPvpLh7Ad1B",
+   "voice_settings": {
+    "stability": 0.3,
+    "style": 0.65
+   }
+  },
+  {
+   "id": "m1",
+   "tts": "Not somebody, kid. Mathematician Levent Alpöge, working with the AI Claude."
+  },
+  {
+   "id": "m2",
+   "tts": "It's a proof of the Riemann Hypothesis: a puzzle from 1859 about where prime numbers hide."
+  },
+  {
+   "id": "k2",
+   "tts": "But nobody can read seventeen million lines!",
+   "voice_id": "SDARFhQygpPvpLh7Ad1B",
+   "voice_settings": {
+    "stability": 0.3,
+    "style": 0.65
+   }
+  },
+  {
+   "id": "m3",
+   "tts": "Exactly. Therefore, a computer checked it. On November twenty-first, the Lean team said the proof checks out."
+  },
+  {
+   "id": "k3",
+   "tts": "So it's... true?",
+   "voice_id": "SDARFhQygpPvpLh7Ad1B",
+   "voice_settings": {
+    "stability": 0.3,
+    "style": 0.65
+   }
+  },
+  {
+   "id": "m4",
+   "tts": "The machine says yes. Human mathematicians? Still reading."
+  },
+  {
+   "id": "k4",
+   "tts": "Wait! Primes guard my bank password!",
+   "voice_id": "SDARFhQygpPvpLh7Ad1B",
+   "voice_settings": {
+    "stability": 0.3,
+    "style": 0.65
+   }
+  },
+  {
+   "id": "m5",
+   "tts": "Primes guard most of the internet's locks. But knowing where they hide isn't a key."
+  },
+  {
+   "id": "k5",
+   "tts": "Phew. So we're safe?",
+   "voice_id": "SDARFhQygpPvpLh7Ad1B",
+   "voice_settings": {
+    "stability": 0.3,
+    "style": 0.65
+   }
+  },
+  {
+   "id": "m6",
+   "tts": "From this proof, yes. But if a machine can crack a puzzle this old... what's it cracking tonight?"
+  }
+ ],
+ "display_map": {},
+ "keywords": [
+  "seventeen",
+  "midnight",
+  "alpöge",
+  "claude",
+  "riemann",
+  "prime",
+  "computer",
+  "lean",
+  "checks",
+  "true",
+  "human",
+  "reading",
+  "password",
+  "locks",
+  "key",
+  "safe",
+  "tonight"
+ ],
+ "tail": 0.6
+}

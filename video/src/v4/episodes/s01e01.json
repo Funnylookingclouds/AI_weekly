@@ -1,0 +1,457 @@
+{
+  "id": "s01e01",
+  "series": "THE UNFOLDED FILES",
+  "episode": 1,
+  "title": "The Midnight Math Panic",
+  "vo": false,
+  "voiceover": "v4/s01e01/voiceover.mp3",
+  "music": "v4/noir_bed.wav",
+  "musicVolume": 0.9,
+  "tail": 0.6,
+  "sets": {
+    "book": {
+      "margin": {
+        "x": 400,
+        "y": 1560,
+        "size": 700
+      },
+      "kip": {
+        "x": 810,
+        "y": 1500,
+        "size": 320
+      }
+    },
+    "vault": {
+      "margin": {
+        "x": 260,
+        "y": 1470,
+        "size": 860
+      },
+      "kip": {
+        "x": 800,
+        "y": 1160,
+        "size": 320
+      }
+    }
+  },
+  "shots": [
+    {
+      "at": 0,
+      "set": "book",
+      "page": "title",
+      "cam": "BOOK_ESTABLISH",
+      "focus": [
+        540,
+        1250
+      ],
+      "z": 1.15,
+      "in": "slam",
+      "margin": {
+        "mood": "sceptical",
+        "pose": "write"
+      },
+      "kip": {
+        "mood": "panic",
+        "pose": "panic"
+      }
+    },
+    {
+      "at": "m1:^",
+      "set": "book",
+      "page": "title",
+      "cam": "TIGHT_PORTRAIT",
+      "target": "margin",
+      "margin": {
+        "mood": "smug",
+        "pose": "hip"
+      },
+      "kip": {
+        "mood": "curious",
+        "pose": "idle"
+      }
+    },
+    {
+      "at": "m2:^",
+      "set": "book",
+      "page": "title",
+      "cam": "BOOK_ESTABLISH",
+      "focus": [
+        600,
+        1250
+      ],
+      "z": 1.2,
+      "margin": {
+        "mood": "neutral",
+        "pose": "point"
+      },
+      "kip": {
+        "mood": "determined",
+        "pose": "cheer",
+        "leap": {
+          "at": "m2:proof",
+          "to": [
+            840,
+            1465
+          ],
+          "dur": 0.5
+        }
+      }
+    },
+    {
+      "at": "m2:Hypothesis",
+      "set": "vault",
+      "cam": "WORLD_25D_WIDE",
+      "in": "dive",
+      "portal": [
+        828,
+        1120
+      ],
+      "margin": {
+        "mood": "neutral",
+        "pose": "hip"
+      },
+      "kip": {
+        "mood": "happy",
+        "pose": "wave"
+      }
+    },
+    {
+      "at": "k2:^",
+      "set": "vault",
+      "cam": "WORLD_25D_MID",
+      "focus": [
+        700,
+        1000
+      ],
+      "z": 1.15,
+      "kip": {
+        "mood": "panic",
+        "pose": "panic",
+        "flatAt": "k2:lines"
+      },
+      "margin": {
+        "mood": "shocked",
+        "pose": "hip"
+      }
+    },
+    {
+      "at": "m3:^",
+      "set": "vault",
+      "cam": "WORLD_25D_WIDE",
+      "margin": {
+        "mood": "stern",
+        "pose": "point"
+      }
+    },
+    {
+      "at": "m3:computer",
+      "set": "vault",
+      "cam": "WORLD_25D_MID",
+      "focus": [
+        680,
+        900
+      ],
+      "z": 1.15,
+      "margin": {
+        "mood": "neutral",
+        "pose": "write"
+      }
+    },
+    {
+      "at": "k3:^",
+      "set": "vault",
+      "cam": "TIGHT_PORTRAIT",
+      "target": "kip",
+      "kip": {
+        "mood": "curious",
+        "pose": "point",
+        "flatAt": null
+      }
+    },
+    {
+      "at": "m4:^",
+      "set": "vault",
+      "cam": "TIGHT_PORTRAIT",
+      "target": "margin",
+      "margin": {
+        "mood": "sceptical",
+        "pose": "write"
+      }
+    },
+    {
+      "at": "k4:^",
+      "set": "vault",
+      "cam": "WORLD_25D_WIDE",
+      "margin": {
+        "mood": "neutral",
+        "pose": "hip"
+      },
+      "kip": {
+        "mood": "panic",
+        "pose": "panic"
+      }
+    },
+    {
+      "at": "m5:^",
+      "set": "vault",
+      "cam": "WORLD_25D_MID",
+      "focus": [
+        560,
+        1060
+      ],
+      "z": 1.2,
+      "margin": {
+        "mood": "sceptical",
+        "pose": "point"
+      },
+      "kip": {
+        "mood": "shocked",
+        "pose": "idle"
+      }
+    },
+    {
+      "at": "k5:^",
+      "set": "vault",
+      "cam": "TIGHT_PORTRAIT",
+      "target": "kip",
+      "kip": {
+        "mood": "happy",
+        "pose": "cheer"
+      }
+    },
+    {
+      "at": "m6:^",
+      "set": "vault",
+      "cam": "TIGHT_PORTRAIT",
+      "target": "margin",
+      "margin": {
+        "mood": "grim",
+        "pose": "hip"
+      },
+      "kip": {
+        "mood": "curious",
+        "pose": "idle"
+      }
+    }
+  ],
+  "cues": {
+    "primes": "m2:prime",
+    "zeros": "m2:puzzle",
+    "topple": "k2:lines",
+    "check": "m3:computer",
+    "ok": "m3:checks",
+    "lock": "k4:Primes",
+    "nokey": "m5:key"
+  },
+  "fx": [
+    {
+      "k": "stamp",
+      "plane": "screen",
+      "at": 0.12,
+      "until": "k1:midnight",
+      "text": "CASE FILE 01",
+      "sub": "THE UNFOLDED FILES",
+      "x": 540,
+      "y": 300,
+      "rot": -8,
+      "size": 76
+    },
+    {
+      "k": "label",
+      "plane": "screen",
+      "at": "k1:midnight",
+      "until": "m1:^",
+      "text": "12:00 AM · 17,000,000 lines",
+      "x": 150,
+      "y": 330,
+      "color": "#fde68a",
+      "size": 66,
+      "rot": -4
+    },
+    {
+      "k": "label",
+      "plane": "screen",
+      "at": "m1:Levent",
+      "until": "m2:^",
+      "text": "Levent Alpöge + Claude",
+      "x": 90,
+      "y": 230,
+      "color": "#fde68a",
+      "size": 70,
+      "rot": -4
+    },
+    {
+      "k": "label",
+      "plane": "screen",
+      "at": "m1:Claude",
+      "until": "m2:^",
+      "text": "released 20 Nov 2026",
+      "x": 470,
+      "y": 330,
+      "color": "#fca5a5",
+      "size": 54,
+      "rot": 3
+    },
+    {
+      "k": "label",
+      "plane": "stage",
+      "at": "m2:1859",
+      "until": "k2:^",
+      "text": "unsolved since 1859",
+      "x": 380,
+      "y": 330,
+      "color": "#fde68a",
+      "size": 66,
+      "rot": -4
+    },
+    {
+      "k": "arrow",
+      "plane": "stage",
+      "at": "m2:prime",
+      "until": "k2:^",
+      "x1": 520,
+      "y1": 420,
+      "x2": 640,
+      "y2": 760,
+      "color": "#5eead4",
+      "width": 8
+    },
+    {
+      "k": "label",
+      "plane": "stage",
+      "at": "m2:prime+0.2",
+      "until": "k2:^",
+      "text": "primes glow",
+      "x": 560,
+      "y": 830,
+      "color": "#5eead4",
+      "size": 54,
+      "rot": 4
+    },
+    {
+      "k": "label",
+      "plane": "stage",
+      "at": "k2:lines+0.15",
+      "until": "m3:^+0.3",
+      "text": "*flump*",
+      "x": 690,
+      "y": 980,
+      "color": "#fde68a",
+      "size": 80,
+      "rot": 8
+    },
+    {
+      "k": "stamp",
+      "plane": "screen",
+      "at": "m3:checks",
+      "until": "k3:^",
+      "text": "LEAN-VERIFIED",
+      "sub": "LEAN FRO + MATHLIB · 21 NOV 2026",
+      "x": 540,
+      "y": 300,
+      "rot": -6,
+      "size": 70,
+      "color": "#1d6b73"
+    },
+    {
+      "k": "stamp",
+      "plane": "screen",
+      "at": "m4:Human",
+      "until": "k4:^",
+      "text": "HUMAN REVIEW: ONGOING",
+      "x": 540,
+      "y": 300,
+      "rot": -7,
+      "size": 62
+    },
+    {
+      "k": "label",
+      "plane": "stage",
+      "at": "m5:locks",
+      "until": "k5:^",
+      "text": "the internet's locks",
+      "x": 320,
+      "y": 520,
+      "color": "#fde68a",
+      "size": 62,
+      "rot": -5
+    },
+    {
+      "k": "stamp",
+      "plane": "screen",
+      "at": "m5:key",
+      "until": "k5:^",
+      "text": "WHERE ≠ HOW",
+      "sub": "knowing where primes hide isn't a key",
+      "x": 540,
+      "y": 330,
+      "rot": -6,
+      "size": 72
+    },
+    {
+      "k": "stamp",
+      "plane": "screen",
+      "at": "m6:yes",
+      "until": "m6:But",
+      "text": "SAFE (FOR NOW)",
+      "x": 540,
+      "y": 300,
+      "rot": 6,
+      "size": 64,
+      "color": "#1d6b73"
+    }
+  ],
+  "props": [
+    {
+      "kind": "sticky",
+      "plane": "mid",
+      "at": 0,
+      "x": 30,
+      "y": 930,
+      "text": "Do NOT print the proof. (we ran out of paper)"
+    },
+    {
+      "kind": "tag",
+      "plane": "mid",
+      "at": 0,
+      "x": 860,
+      "y": 1010
+    },
+    {
+      "kind": "padlock",
+      "plane": "stage",
+      "behind": true,
+      "at": "k4:Primes",
+      "until": "k5:^",
+      "x": 500,
+      "y": 1440
+    },
+    {
+      "kind": "tower",
+      "plane": "stage",
+      "at": 0,
+      "x": 800,
+      "y": 1430
+    },
+    {
+      "kind": "mouse",
+      "plane": "stage",
+      "at": 0,
+      "x": 900,
+      "y": 1350
+    },
+    {
+      "kind": "lean",
+      "plane": "stage",
+      "at": "m3:computer",
+      "until": "k3:^",
+      "x": 730,
+      "y": 690
+    }
+  ],
+  "end": {
+    "at": "m6:tonight+0.1",
+    "kicker": "TO BE CONTINUED",
+    "next": "PART 2 → THE 2032 DOOMSDAY CLOCK"
+  }
+}
