@@ -1,0 +1,16 @@
+{
+ "id": "v4-proto-en",
+ "language": "en",
+ "voice_id": "nPczCjzI2devNBz1zQrb",
+ "model_id": "eleven_multilingual_v2",
+ "speed": 1.08,
+ "voice_gap": 0.25,
+ "voice_settings": {"stability": 0.4, "style": 0.45},
+ "segments": [
+  {"id": "n1", "tts": "This week, the AI Riemann proof passed its computer check.", "pause_after": 0.6},
+  {"id": "w1", "tts": "The computer said yes. The humans? Still checking.", "voice_id": "MKlLqCItoCkvdhrxgtLv", "voice_settings": {"stability": 0.3, "style": 0.6}}
+ ],
+ "display_map": {},
+ "keywords": ["Riemann", "computer", "check", "humans", "checking"],
+ "tail": 0.6
+}

@@ -17,9 +17,9 @@ import { Seventy, TitleCard, ChapterCard, Chalkboard, NamePlate, Timeline, Stamp
 
 const FPS = DFPS;
 const segs: string[] = []; WORDS.forEach((w) => { if (segs[segs.length - 1] !== w.segment) segs.push(w.segment); });
-const S0 = (id: string) => WORDS.find((w) => w.segment === id)!.start;
-const S1 = (id: string) => Math.max(...WORDS.filter((w) => w.segment === id).map((w) => w.end));
-const wordAt = (id: string, txt: string) => WORDS.find((w) => w.segment === id && w.word.toLowerCase().replace(/[^a-z0-9]/g, "") === txt)!.start;
+const S0 = (id: string) => WORDS.find((w) => w.segment === id)?.start ?? 0;
+const S1 = (id: string) => Math.max(0, ...WORDS.filter((w) => w.segment === id).map((w) => w.end));
+const wordAt = (id: string, txt: string) => WORDS.find((w) => w.segment === id && w.word.toLowerCase().replace(/[^a-z0-9]/g, "") === txt)?.start ?? 0;
 const castOf = (seg: string): CastId | "bouncy" | undefined => {
   const m = seg.match(/_(w|c|l|p|cl|b)\d?$/)?.[1];
   const rc: Record<string, CastId | "bouncy"> = { rc0: "bouncy", rc1: "lumi", rc2: "pixel", rc3: "cloudy", rc4: "wattson", rc5: "chip", rc6: "lumi", rc7: "pixel", rc8: "wattson", end_b: "bouncy", end_c: "chip", end_all: "lumi" };

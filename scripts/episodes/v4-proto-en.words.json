@@ -1,0 +1,146 @@
+[
+ {
+  "word": "This",
+  "display": "This",
+  "start": 0.046,
+  "end": 0.221,
+  "segment": "n1",
+  "keyword": false
+ },
+ {
+  "word": "week,",
+  "display": "week,",
+  "start": 0.29,
+  "end": 0.499,
+  "segment": "n1",
+  "keyword": false
+ },
+ {
+  "word": "the",
+  "display": "the",
+  "start": 0.522,
+  "end": 0.592,
+  "segment": "n1",
+  "keyword": false
+ },
+ {
+  "word": "AI",
+  "display": "AI",
+  "start": 0.65,
+  "end": 0.894,
+  "segment": "n1",
+  "keyword": false
+ },
+ {
+  "word": "Riemann",
+  "display": "Riemann",
+  "start": 0.964,
+  "end": 1.254,
+  "segment": "n1",
+  "keyword": true
+ },
+ {
+  "word": "proof",
+  "display": "proof",
+  "start": 1.312,
+  "end": 1.544,
+  "segment": "n1",
+  "keyword": false
+ },
+ {
+  "word": "passed",
+  "display": "passed",
+  "start": 1.614,
+  "end": 1.939,
+  "segment": "n1",
+  "keyword": false
+ },
+ {
+  "word": "its",
+  "display": "its",
+  "start": 1.985,
+  "end": 2.078,
+  "segment": "n1",
+  "keyword": false
+ },
+ {
+  "word": "computer",
+  "display": "computer",
+  "start": 2.125,
+  "end": 2.519,
+  "segment": "n1",
+  "keyword": true
+ },
+ {
+  "word": "check.",
+  "display": "check.",
+  "start": 2.566,
+  "end": 2.891,
+  "segment": "n1",
+  "keyword": true
+ },
+ {
+  "word": "The",
+  "display": "The",
+  "start": 3.757,
+  "end": 3.862,
+  "segment": "w1",
+  "keyword": false
+ },
+ {
+  "word": "computer",
+  "display": "computer",
+  "start": 3.92,
+  "end": 4.338,
+  "segment": "w1",
+  "keyword": true
+ },
+ {
+  "word": "said",
+  "display": "said",
+  "start": 4.396,
+  "end": 4.593,
+  "segment": "w1",
+  "keyword": false
+ },
+ {
+  "word": "yes.",
+  "display": "yes.",
+  "start": 4.663,
+  "end": 5.023,
+  "segment": "w1",
+  "keyword": false
+ },
+ {
+  "word": "The",
+  "display": "The",
+  "start": 5.058,
+  "end": 5.162,
+  "segment": "w1",
+  "keyword": false
+ },
+ {
+  "word": "humans?",
+  "display": "humans?",
+  "start": 5.22,
+  "end": 5.72,
+  "segment": "w1",
+  "keyword": true
+ },
+ {
+  "word": "Still",
+  "display": "Still",
+  "start": 5.94,
+  "end": 6.254,
+  "segment": "w1",
+  "keyword": false
+ },
+ {
+  "word": "checking.",
+  "display": "checking.",
+  "start": 6.323,
+  "end": 6.915,
+  "segment": "w1",
+  "keyword": true
+ }
+]
