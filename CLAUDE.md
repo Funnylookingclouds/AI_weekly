@@ -57,6 +57,12 @@ When I ask you to create this week's video (or give you a list of stories), alwa
 * **Render:** `scripts/render_doc_chunks.sh <id> <voice-dir> <Composition> <out.mp4>` (resumable 2000-frame chunks, PCM audio, joined + −14 LUFS; ~1 h 45 min for 8 min), then re-encode `-c:v libx264 -preset slow -crf 20` (~250 MB) and deliver via GitHub Releases (masters stay in `temp/`, never in git).
 * Doc #1 "The History of AI" → release `doc-1-history-of-ai`.
 
+## 4e. @pagesand – "The Unfolded Files" (Studio v4, pivot started 2026-11-29)
+* **Channel:** `@pagesand` – in every TTS script write it as **"Page and Sand"**. Serialized 5-part Shorts series (9:16, 60 fps, 50–58 s) + later 16:9 season supercuts. Hosts: **Margin** (noir ink-blot detective, Grampa Werthers `MKlLqCItoCkvdhrxgtLv`) and **Kip** (origami daredevil, Odd Todd `SDARFhQygpPvpLh7Ad1B`). AI Bounce cast/Studio v3 are not used here.
+* **Engine:** `video/src/v4/` – `PopUpBookHub`, `ParallaxWorld25D` (+ `PortalDive`), `RoughOverlay`, `DirectorCamera`, rigs in `rigs/`, data-driven `Episode.tsx`. Episode = `episodes/sNNeNN.json` (shots/cues/fx/props with word refs) + small scene module + `data/sNNeNN.words.json`. Full reference: `docs/PAGESAND_STUDIO_V4.md`.
+* **Rules:** cold open at frame 0 (book slams + red stamp, no logo intro); beats joined with BUT / THEREFORE, never "and then"; one absurd background detail per episode (comment magnet); eps 1–4 end on an open-loop cliffhanger card pointing to the next part; the finale/standalone ends with the book closing and the line *"Another chapter closed on Page and Sand. Subscribe, or not subscribe—that's the question. But please, at least like my effort. Thanks—much appreciated."*
+* Credibility rules from §1 still apply (claims stamped as CLAIM, dramatisations labelled ILLUSTRATION). The script approval pause in §2 still applies: draft timings (`scripts/v4_draft_words.py`) give a silent animatic; TTS + final render only after approval.
+
 ## 4b. Branding – intro, outro & logo (every video)
 * **Logo:** "AI" in a cyan→purple→pink gradient + "BOUNCE" in heavy italic on an exponentially rising baseline, with the glowing ball and speed trails. Files: `output/brand/AIBounce_logo.png`, channel avatar `output/brand/AIBounce_avatar.png`. Components in `video/src/brand/Brand.tsx`.
 * **Intro (2 s, never longer than 3 s; studio/club shows use the poster intro + jingle instead, see Studio v3):** "Warp Speed" (`IntroWarp`) – light-speed streaks, speed counter 1× → ∞, glitching "AI", BOUNCE letters ricochet in, "KEEP UP WITH AI". Riser + impact SFX.

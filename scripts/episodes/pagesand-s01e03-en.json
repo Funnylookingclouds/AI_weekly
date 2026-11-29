@@ -1,0 +1,113 @@
+{
+ "id": "pagesand-s01e03-en",
+ "series": "The Unfolded Files",
+ "channel_tts_name": "Page and Sand",
+ "language": "en",
+ "voice_id": "MKlLqCItoCkvdhrxgtLv",
+ "model_id": "eleven_multilingual_v2",
+ "speed": 1.15,
+ "voice_gap": 0.18,
+ "voice_settings": {
+  "stability": 0.35,
+  "style": 0.55
+ },
+ "speakers": {
+  "m": "Margin (Grampa Werthers)",
+  "k": "Kip (Odd Todd)"
+ },
+ "segments": [
+  {
+   "id": "k1",
+   "tts": "Margin! Every applicant in this lobby just blinked at the exact same time!",
+   "voice_id": "SDARFhQygpPvpLh7Ad1B",
+   "voice_settings": {
+    "stability": 0.3,
+    "style": 0.65
+   }
+  },
+  {
+   "id": "m1",
+   "tts": "Because they're not applicants, kid. They're masks."
+  },
+  {
+   "id": "m2",
+   "tts": "This July, eleven governments warned: North Korean operatives use real-time AI faces in live job interviews."
+  },
+  {
+   "id": "k2",
+   "tts": "So the fakes just... get hired?",
+   "voice_id": "SDARFhQygpPvpLh7Ad1B",
+   "voice_settings": {
+    "stability": 0.3,
+    "style": 0.65
+   }
+  },
+  {
+   "id": "m3",
+   "tts": "Some do. Therefore, Amazon fought back. AI screening, plus human checks."
+  },
+  {
+   "id": "m4",
+   "tts": "Over eighteen hundred suspected fakes, blocked since April 2024."
+  },
+  {
+   "id": "k3",
+   "tts": "But how do you catch a face that isn't even there?",
+   "voice_id": "SDARFhQygpPvpLh7Ad1B",
+   "voice_settings": {
+    "stability": 0.3,
+    "style": 0.65
+   }
+  },
+  {
+   "id": "m5",
+   "tts": "Follow the glitches. A phone number typed plus-one, not one. A degree from a school that never taught it."
+  },
+  {
+   "id": "k4",
+   "tts": "Okay... but why? Money?",
+   "voice_id": "SDARFhQygpPvpLh7Ad1B",
+   "voice_settings": {
+    "stability": 0.3,
+    "style": 0.65
+   }
+  },
+  {
+   "id": "m6",
+   "tts": "Paychecks. Wired home to fund weapons, says Amazon's security chief."
+  },
+  {
+   "id": "k5",
+   "tts": "Wait. If AI can fake a whole person...",
+   "voice_id": "SDARFhQygpPvpLh7Ad1B",
+   "voice_settings": {
+    "stability": 0.3,
+    "style": 0.65
+   }
+  },
+  {
+   "id": "m7",
+   "tts": "...then AI doesn't need to be evil to wreck a company. It just needs one bad page."
+  }
+ ],
+ "display_map": {},
+ "keywords": [
+  "blinked",
+  "masks",
+  "eleven",
+  "real-time",
+  "hired",
+  "amazon",
+  "screening",
+  "human",
+  "eighteen",
+  "glitches",
+  "plus-one,",
+  "degree",
+  "paychecks",
+  "weapons",
+  "evil",
+  "page"
+ ],
+ "tail": 0.5
+}

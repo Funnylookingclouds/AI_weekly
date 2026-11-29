@@ -1,0 +1,602 @@
+{
+  "id": "s01e03",
+  "series": "THE UNFOLDED FILES",
+  "episode": 3,
+  "title": "1,800 Fake Applicants vs. 1 AI Detective",
+  "vo": false,
+  "voiceover": "v4/s01e03/voiceover.mp3",
+  "tail": 0.6,
+  "sets": {
+    "book": {
+      "margin": {
+        "x": 400,
+        "y": 1560,
+        "size": 700
+      },
+      "kip": {
+        "x": 810,
+        "y": 1500,
+        "size": 320
+      }
+    },
+    "lobby": {
+      "margin": {
+        "x": 280,
+        "y": 1470,
+        "size": 860
+      },
+      "kip": {
+        "x": 810,
+        "y": 1135,
+        "size": 320
+      }
+    }
+  },
+  "shots": [
+    {
+      "at": 0,
+      "set": "book",
+      "page": "title",
+      "cam": "BOOK_ESTABLISH",
+      "focus": [
+        540,
+        1250
+      ],
+      "z": 1.15,
+      "in": "slam",
+      "margin": {
+        "mood": "sceptical",
+        "pose": "write"
+      },
+      "kip": {
+        "mood": "panic",
+        "pose": "panic"
+      }
+    },
+    {
+      "at": "k1:applicant",
+      "set": "lobby",
+      "cam": "WORLD_25D_WIDE",
+      "in": "dive",
+      "portal": [
+        920,
+        1200
+      ],
+      "margin": {
+        "mood": "neutral",
+        "pose": "hip"
+      },
+      "kip": {
+        "mood": "panic",
+        "pose": "point"
+      }
+    },
+    {
+      "at": "m1:^",
+      "set": "lobby",
+      "cam": "WORLD_25D_MID",
+      "focus": [
+        540,
+        700
+      ],
+      "z": 1.25,
+      "margin": {
+        "mood": "smug",
+        "pose": "hip"
+      },
+      "kip": {
+        "mood": "shocked",
+        "pose": "idle"
+      }
+    },
+    {
+      "at": "m1:masks-0.15",
+      "set": "lobby",
+      "cam": "TIGHT_PORTRAIT",
+      "target": "margin",
+      "margin": {
+        "mood": "sceptical",
+        "pose": "point"
+      }
+    },
+    {
+      "at": "m2:^",
+      "set": "book",
+      "page": "alert",
+      "cam": "BOOK_ESTABLISH",
+      "focus": [
+        540,
+        1250
+      ],
+      "z": 1.15,
+      "in": "whip",
+      "margin": {
+        "x": 680,
+        "y": 1560,
+        "mood": "stern",
+        "pose": "point"
+      },
+      "kip": {
+        "x": 915,
+        "y": 1520,
+        "size": 260,
+        "mood": "curious",
+        "pose": "idle"
+      }
+    },
+    {
+      "at": "m2:real-0.1",
+      "set": "book",
+      "page": "alert",
+      "cam": "TIGHT_PORTRAIT",
+      "target": "margin",
+      "margin": {
+        "mood": "stern",
+        "pose": "stamp"
+      }
+    },
+    {
+      "at": "k2:^",
+      "set": "lobby",
+      "cam": "TIGHT_PORTRAIT",
+      "target": "kip",
+      "in": "dive",
+      "portal": [
+        920,
+        1200
+      ],
+      "margin": {
+        "mood": "neutral",
+        "pose": "hip"
+      },
+      "kip": {
+        "mood": "curious",
+        "pose": "point"
+      }
+    },
+    {
+      "at": "m3:^",
+      "set": "lobby",
+      "cam": "WORLD_25D_WIDE",
+      "margin": {
+        "mood": "neutral",
+        "pose": "stamp"
+      },
+      "kip": {
+        "mood": "happy",
+        "pose": "cheer"
+      }
+    },
+    {
+      "at": "m3:human",
+      "set": "lobby",
+      "cam": "WORLD_25D_MID",
+      "focus": [
+        330,
+        900
+      ],
+      "z": 1.3,
+      "margin": {
+        "mood": "sceptical",
+        "pose": "write"
+      }
+    },
+    {
+      "at": "m4:^",
+      "set": "lobby",
+      "cam": "WORLD_25D_MID",
+      "focus": [
+        540,
+        640
+      ],
+      "z": 1.12,
+      "margin": {
+        "mood": "smug",
+        "pose": "hip"
+      },
+      "kip": {
+        "mood": "happy",
+        "pose": "wave"
+      }
+    },
+    {
+      "at": "k3:^",
+      "set": "lobby",
+      "cam": "TIGHT_PORTRAIT",
+      "target": "kip",
+      "kip": {
+        "mood": "panic",
+        "pose": "balance"
+      }
+    },
+    {
+      "at": "m5:^",
+      "set": "lobby",
+      "cam": "WORLD_25D_WIDE",
+      "margin": {
+        "mood": "sceptical",
+        "pose": "point"
+      },
+      "kip": {
+        "mood": "curious",
+        "pose": "balance"
+      }
+    },
+    {
+      "at": "m5:phone",
+      "set": "lobby",
+      "cam": "WORLD_25D_MID",
+      "focus": [
+        540,
+        820
+      ],
+      "z": 1.2,
+      "margin": {
+        "mood": "sceptical",
+        "pose": "write"
+      },
+      "kip": {
+        "mood": "curious",
+        "pose": "idle"
+      }
+    },
+    {
+      "at": "k4:^",
+      "set": "lobby",
+      "cam": "TIGHT_PORTRAIT",
+      "target": "kip",
+      "kip": {
+        "mood": "curious",
+        "pose": "idle"
+      }
+    },
+    {
+      "at": "m6:^",
+      "set": "lobby",
+      "cam": "WORLD_25D_WIDE",
+      "margin": {
+        "mood": "grim",
+        "pose": "hip"
+      },
+      "kip": {
+        "mood": "shocked",
+        "pose": "idle"
+      }
+    },
+    {
+      "at": "m6:says",
+      "set": "lobby",
+      "cam": "TIGHT_PORTRAIT",
+      "target": "margin",
+      "margin": {
+        "mood": "grim",
+        "pose": "write"
+      }
+    },
+    {
+      "at": "k5:^",
+      "set": "lobby",
+      "cam": "WORLD_25D_WIDE",
+      "focus": [
+        620,
+        960
+      ],
+      "z": 1.06,
+      "margin": {
+        "mood": "shocked",
+        "pose": "point"
+      },
+      "kip": {
+        "mood": "panic",
+        "pose": "panic",
+        "flatAt": "k5:person"
+      }
+    },
+    {
+      "at": "m7:^",
+      "set": "lobby",
+      "cam": "TIGHT_PORTRAIT",
+      "target": "margin",
+      "margin": {
+        "mood": "stern",
+        "pose": "hip"
+      }
+    }
+  ],
+  "cues": {
+    "syncBlink": [
+      "k1:blinked+0.1",
+      "k1:same",
+      "m1:^"
+    ],
+    "unmask": "m1:masks",
+    "scan": "m3:screening-0.2",
+    "human": "m3:human",
+    "blocked": "m4:blocked",
+    "glitch": "m5:glitches",
+    "bills": "m6:^",
+    "turn": "k5:fake",
+    "drop": "k5:person",
+    "wobble": "k3:^"
+  },
+  "fx": [
+    {
+      "k": "stamp",
+      "plane": "screen",
+      "at": 0.12,
+      "until": "k1:applicant-0.1",
+      "text": "CASE FILE 03",
+      "sub": "THE UNFOLDED FILES",
+      "x": 540,
+      "y": 300,
+      "rot": -8,
+      "size": 76
+    },
+    {
+      "k": "circle",
+      "plane": "mid",
+      "at": "k1:blinked",
+      "until": "m1:masks",
+      "cx": 540,
+      "cy": 560,
+      "rx": 500,
+      "ry": 330,
+      "color": "red",
+      "width": 9
+    },
+    {
+      "k": "label",
+      "plane": "stage",
+      "at": "k1:same",
+      "until": "m1:masks",
+      "text": "ALL at once?!",
+      "x": 600,
+      "y": 860,
+      "color": "#fde68a",
+      "size": 70,
+      "rot": -6
+    },
+    {
+      "k": "stamp",
+      "plane": "screen",
+      "at": "m1:masks",
+      "until": "m2:^",
+      "text": "DEEPFAKE",
+      "x": 560,
+      "y": 300,
+      "rot": -10,
+      "size": 96
+    },
+    {
+      "k": "stamp",
+      "plane": "screen",
+      "at": "m2:real",
+      "until": "k2:^-0.3",
+      "text": "REAL-TIME AI FACES",
+      "sub": "11-NATION ALERT · 31 JUL 2026",
+      "x": 540,
+      "y": 330,
+      "rot": -6,
+      "size": 62
+    },
+    {
+      "k": "stamp",
+      "plane": "screen",
+      "at": "m3:Therefore",
+      "until": "m3:screening",
+      "text": "THEREFORE",
+      "x": 330,
+      "y": 260,
+      "rot": -12,
+      "size": 58,
+      "color": "#1d6b73"
+    },
+    {
+      "k": "label",
+      "plane": "stage",
+      "at": "m3:Amazon",
+      "until": "m4:^",
+      "text": "Amazon fights back",
+      "x": 470,
+      "y": 1060,
+      "color": "#fde68a",
+      "size": 66,
+      "rot": -4
+    },
+    {
+      "k": "label",
+      "plane": "stage",
+      "at": "m3:screening",
+      "until": "m4:^",
+      "text": "AI screening ✓",
+      "x": 560,
+      "y": 930,
+      "color": "#7df9ff",
+      "size": 62,
+      "rot": 3
+    },
+    {
+      "k": "label",
+      "plane": "stage",
+      "at": "m3:human",
+      "until": "m4:^",
+      "text": "+ human check",
+      "x": 470,
+      "y": 640,
+      "color": "#fca5a5",
+      "size": 66,
+      "rot": -5
+    },
+    {
+      "k": "stamp",
+      "plane": "screen",
+      "at": "m4:blocked",
+      "until": "k3:^",
+      "text": "BLOCKED",
+      "x": 730,
+      "y": 1180,
+      "rot": 9,
+      "size": 84
+    },
+    {
+      "k": "thread",
+      "plane": "mid",
+      "at": "m5:glitches",
+      "until": "m5:phone-0.1",
+      "pts": [
+        [
+          150,
+          458
+        ],
+        [
+          500,
+          386
+        ],
+        [
+          840,
+          458
+        ],
+        [
+          830,
+          730
+        ],
+        [
+          500,
+          690
+        ],
+        [
+          160,
+          730
+        ]
+      ],
+      "color": "red",
+      "width": 6,
+      "dur": 40
+    },
+    {
+      "k": "label",
+      "plane": "stage",
+      "at": "m5:glitches+0.3",
+      "until": "m5:phone-0.1",
+      "text": "same glitch, every face",
+      "x": 330,
+      "y": 1000,
+      "color": "#fde68a",
+      "size": 60,
+      "rot": -3
+    },
+    {
+      "k": "arrow",
+      "plane": "stage",
+      "at": "m6:home",
+      "until": "k5:^",
+      "x1": 620,
+      "y1": 760,
+      "x2": 1000,
+      "y2": 470,
+      "color": "red",
+      "width": 9
+    },
+    {
+      "k": "label",
+      "plane": "stage",
+      "at": "m6:fund",
+      "until": "k5:^",
+      "text": "→ weapons programs",
+      "x": 470,
+      "y": 380,
+      "color": "#fca5a5",
+      "size": 62,
+      "rot": -6
+    },
+    {
+      "k": "stamp",
+      "plane": "screen",
+      "at": "m6:says",
+      "until": "k5:^",
+      "text": "CLAIM: AMAZON'S SECURITY CHIEF",
+      "x": 540,
+      "y": 300,
+      "rot": -5,
+      "size": 40
+    },
+    {
+      "k": "label",
+      "plane": "stage",
+      "at": "k5:person+0.15",
+      "until": "m7:^+0.4",
+      "text": "*crunch*",
+      "x": 700,
+      "y": 900,
+      "color": "#fde68a",
+      "size": 80,
+      "rot": 8
+    }
+  ],
+  "props": [
+    {
+      "kind": "sticky",
+      "plane": "mid",
+      "at": 0,
+      "x": 40,
+      "y": 930,
+      "text": "Applicant #1337 listed \"blinking\" as a skill"
+    },
+    {
+      "kind": "tag",
+      "plane": "mid",
+      "at": 0,
+      "x": 860,
+      "y": 1000
+    },
+    {
+      "kind": "stack",
+      "plane": "stage",
+      "at": 0,
+      "x": 810,
+      "y": 1430
+    },
+    {
+      "kind": "counter",
+      "plane": "stage",
+      "at": "m4:^",
+      "until": "k3:^",
+      "x": 540,
+      "y": 230
+    },
+    {
+      "kind": "phone",
+      "plane": "stage",
+      "at": "m5:phone",
+      "until": "k4:^",
+      "x": 330,
+      "y": 470
+    },
+    {
+      "kind": "diploma",
+      "plane": "stage",
+      "at": "m5:degree",
+      "until": "k4:^",
+      "x": 300,
+      "y": 760
+    },
+    {
+      "kind": "bills",
+      "plane": "stage",
+      "at": "m6:^",
+      "until": "k5:^"
+    },
+    {
+      "kind": "wikipage",
+      "plane": "stage",
+      "at": "m7:needs",
+      "x": 600,
+      "y": 300
+    }
+  ],
+  "end": {
+    "at": "m7:page+0.15",
+    "kicker": "TO BE CONTINUED",
+    "next": "PART 4 → THE $100M GHOST WIKI"
+  }
+}

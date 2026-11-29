@@ -12,11 +12,15 @@ import { DocPilotFull, DOC_DURATION } from "./doc/DocPilot";
 import { DocSketches, SKETCH_LEN } from "./doc/sketches";
 import { DocHistoryFull, HIST_DURATION } from "./doc/DocHistory";
 import { V4Proto, V4_LEN } from "./v4/Proto";
+import { RigSheet } from "./v4/RigSheet";
+import { PagesandEpisode, S01E03_LEN } from "./v4/compositions";
 
 const V = { fps: FPS, width: 1080, height: 1920 } as const;
 
 export const Root: React.FC = () => (
   <>
+    <Composition id="PagesandS01E03" component={PagesandEpisode} durationInFrames={S01E03_LEN} fps={60} width={1080} height={1920} />
+    <Still id="V4Rigs" component={RigSheet} width={2100} height={1500} />
     <Composition id="V4Proto" component={V4Proto} durationInFrames={V4_LEN} fps={60} width={1080} height={1920} />
     <Composition id="DocHistory" component={DocHistoryFull} durationInFrames={HIST_DURATION} fps={30} width={1920} height={1080} />
     <Composition id="DocSketches" component={DocSketches} durationInFrames={SKETCH_LEN} fps={30} width={1920} height={1080} />
