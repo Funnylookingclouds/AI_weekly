@@ -15,6 +15,7 @@ import { V4Proto, V4_LEN } from "./v4/Proto";
 import { InkProto, INK_LEN, INK_FPS } from "./ink/InkProto";
 import { PetRockInk, PR_LEN, PR_FPS } from "./ink/PetRockInk";
 import { VsPixelMountain, VS_LEN, VS_FPS } from "./ink/VsPixelMountain";
+import { ChannelAvatar, ChannelBanner, ChannelWatermark } from "./brand/ChannelArt";
 
 const V = { fps: FPS, width: 1080, height: 1920 } as const;
 
@@ -44,6 +45,9 @@ export const Root: React.FC = () => (
     <Composition id="CastDemo" component={CastDemo} durationInFrames={CAST_DEMO_LEN} {...V} />
     <Composition id="CastLoop" component={CastLoop} durationInFrames={450} {...V} />
     <Still id="LogoSquare" component={B.LogoSquare} width={1080} height={1080} />
+    <Still id="ChannelAvatar" component={ChannelAvatar} width={800} height={800} />
+    <Still id="ChannelBanner" component={ChannelBanner} width={2560} height={1440} />
+    <Still id="ChannelWatermark" component={ChannelWatermark} width={300} height={300} />
     <Still id="LogoAvatar" component={B.LogoAvatar} width={800} height={800} />
   </>
 );
