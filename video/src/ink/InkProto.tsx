@@ -155,7 +155,7 @@ const Inscription: React.FC<{ t: number }> = ({ t }) => {
   const lines: { seg: string; x: number; y: number; text: string[] }[] = [
     { seg: "l1", x: 150, y: 760, text: ["Seoul, 2016.", "A board of nineteen lines."] },
     { seg: "l2", x: 1220, y: 760, text: ["Then, move thirty-seven.", "A stone no master", "would have placed."] },
-    { seg: "l3", x: 150, y: 790, text: ["One move. And a very old game", "began to change."] },
+    { seg: "l3", x: 1200, y: 800, text: ["One move. And a very old game", "began to change."] },
   ];
   return (
     <>
@@ -243,7 +243,7 @@ export const InkProto: React.FC = () => {
   const SEAL2 = F(wEnd("l3") + 0.5);
   // camera on ones
   const pan = interpolate(f, [PAN0, PAN1], [SCROLL_W - W, 0], { ...clamp, easing: Easing.inOut(Easing.sin) });
-  const inBoard = f >= BOARD && f < PULL1;
+  const inBoard = f >= BOARD && f < PULL0;
   const pullK = interpolate(f, [PULL0, PULL1], [0, 1], { ...clamp, easing: Easing.inOut(Easing.cubic) });
   const boardPush = 1 + interpolate(f, [BOARD, M37], [0, 0.05], clamp) + interpolate(f, [M37, M37 + 3, M37 + 8], [0, 0.03, 0], clamp); // slow 5 % push, a jolt on the stone
   const bloomR = interpolate(f, [BLOOM_IN, BOARD + 4], [0, 1500], { ...clamp, easing: Easing.in(Easing.quad) });
