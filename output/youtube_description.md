@@ -1,30 +1,36 @@
-# Dumb Idea, Big Money #1 – The Pet Rock (ink-wash edition) · YouTube package
+# Dumb Idea vs. Life Changing #1 – A Dollar a Pixel vs. A Hammer and a Mountain (ink wash) · YouTube package
 
 ## Title options
-1. **He Sold ROCKS for $3.95 and Became a Millionaire 🪨💰** ← recommended
-2. The Pet Rock: The Dumbest Idea That Made Millions
-3. $3.95… For a Rock?! The Pet Rock Story
+1. **He Sold Pixels for $1… He Moved a Mountain 🪨⛰️** ← recommended
+2. $1 a Pixel vs. 22 Years With a Hammer
+3. The Million Dollar Homepage vs. The Mountain Man
 
 ## Description (copy everything between the lines)
 
 ---
-In 1975 a man sold ordinary rocks in a box for $3.95 – and became a millionaire. The Pet Rock story in 30 seconds, painted in Chinese ink. 🪨💰
+One man got rich selling pixels for $1 each. Another spent 22 years breaking a mountain with a hammer. Dumb idea vs. life changing – painted in Chinese ink. 💰⛰️
 
-Advertising man Gary Dahl joked with friends in a bar that the perfect pet was a rock: no food, no walks, no mess. He packed beach stones in little cardboard boxes with breathing holes, added a tongue-in-cheek training manual ("sit", "stay"…), and sold them for $3.95. Commonly cited sales are about 1.5 million rocks in a few months (some sources say "over a million") – and Dahl became a millionaire.
-🔗 https://en.wikipedia.org/wiki/Pet_Rock
-🔗 https://www.nbcnews.com/business/consumer/pet-rock-creator-gary-dahl-dies-n333931
+💰 THE DUMB IDEA: THE MILLION DOLLAR HOMEPAGE (2005)
+Student Alex Tew needed money for university, so he sold a web page one pixel at a time – $1 each, in 10×10 blocks. By New Year's Eve 2005, 999,000 of the million pixels were sold; the last 1,000 went on eBay for $38,100, bringing the total to $1,037,100.
+🔗 https://en.wikipedia.org/wiki/The_Million_Dollar_Homepage
+🔗 https://abcnews.go.com/Business/Technology/story?id=1498764
 
-The bar scene, people and props are illustrations.
+⛰️ THE LIFE-CHANGING STORY: DASHRATH MANJHI, "THE MOUNTAIN MAN"
+In 1959, Manjhi's wife Falguni Devi fell on the mountain path near their village in Bihar, India; the nearest doctor was far away around the hills (about 70 km in most accounts) and she died. From 1960 he spent about 22 years carving a path through the ridge alone with a hammer and chisel – about 110 m long and 9 m wide – so others could reach help faster.
+🔗 https://en.wikipedia.org/wiki/Dashrath_Manjhi
+🔗 https://mymodernmet.com/dashrath-manjhi-mountain-man-path-carved
 
-Every episode: one dumb idea that made big money.
+People and scenes in the video are illustrations.
+
+Every episode: one dumb idea that made money vs. one story that changed lives.
 
 🔔 Subscribe to @AIBounce for more: https://www.youtube.com/@AIBounce
 
-#Shorts #AIBounce #PetRock #DumbIdeaBigMoney #InkWash
+#Shorts #AIBounce #MillionDollarHomepage #DashrathManjhi #InkWash
 ---
 
 ## Tags (paste into the Tags field)
-pet rock, pet rock story, gary dahl, dumb idea big money, dumb ideas that made millions, 1975 fad, 70s fads, weird inventions, crazy business ideas, how he became a millionaire, million dollar idea, viral products, fad history, toy history, entrepreneur story, business shorts, ink wash animation, chinese ink painting, AI Bounce, petrock
+million dollar homepage, alex tew, dashrath manjhi, mountain man, manjhi the mountain man, dumb idea big money, life changing story, inspiring true story, pixel advertising, how he made a million, crazy business ideas, internet history, real life hero, true story shorts, ink wash animation, chinese ink painting, AI Bounce, dumb ideas vs life changing
 
 ## Pinned comment
-Crazy or genius? 🪨👇 (Bonus: did you spot what's in the tip jar?)
+Day 1 of racing my 4 kids to 100 followers 🏁 – pixels or mountain? Which one would YOU be? 👇

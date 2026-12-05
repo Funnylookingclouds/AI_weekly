@@ -33,3 +33,4 @@ Alla färdiga videor (Studio v3 / Comedy Club, poster-intro + outro med jingel).
 | # | Fil | Titel | Kort beskrivning | Längd |
 |---|---|---|---|---|
 | 1 | [dumb_1_pet-rock-ink.mp4](dumb_1_pet-rock-ink.mp4) | He Sold ROCKS for $3.95 and Became a Millionaire 🪨💰 | Pet Rock-historien (1975) i kinesisk tuschstil: Gary Dahls skämt i baren, stenar i kartong med andningshål, träningsmanual – ca 1,5 miljoner sålda. Bouncy: crazy or genius? | 36.6 s |
+| 2 | [dumb_2_pixel-vs-mountain-ink.mp4](dumb_2_pixel-vs-mountain-ink.mp4) | He Sold Pixels for $1… He Moved a Mountain 🪨⛰️ | Dumb idea vs. life changing: Alex Tews Million Dollar Homepage (2005, $1,037,100) mot Dashrath Manjhi som högg ett pass genom berget med hammare i 22 år. Tuschstil. | 52.5 s |
