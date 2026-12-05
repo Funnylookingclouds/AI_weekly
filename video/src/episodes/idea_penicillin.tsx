@@ -151,7 +151,7 @@ const Medicine: React.FC = () => {
         <div style={{ fontSize: 200 }}>💊</div>
         <div style={{ opacity: g >= anti ? 1 : 0.2 }}><InkHeart s={200} beat={g >= anti ? beat : 1} /></div>
       </div>
-      {g >= anti && <div style={{ position: "absolute", left: 30, top: 470 }}><Stamp at={anti} color={P.green} rot={-5} size={74}>THE FIRST ANTIBIOTIC</Stamp></div>}
+      {g >= anti && <div style={{ position: "absolute", left: 30, top: 470 }}><Stamp at={anti} color={P.green} rot={-5} size={58}>THE FIRST ANTIBIOTIC</Stamp></div>}
       <Source>{SRC}</Source>
     </PaperCard>
   );
