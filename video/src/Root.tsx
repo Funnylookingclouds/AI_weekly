@@ -13,11 +13,13 @@ import { DocSketches, SKETCH_LEN } from "./doc/sketches";
 import { DocHistoryFull, HIST_DURATION } from "./doc/DocHistory";
 import { V4Proto, V4_LEN } from "./v4/Proto";
 import { InkProto, INK_LEN, INK_FPS } from "./ink/InkProto";
+import { PetRockInk, PR_LEN, PR_FPS } from "./ink/PetRockInk";
 
 const V = { fps: FPS, width: 1080, height: 1920 } as const;
 
 export const Root: React.FC = () => (
   <>
+    <Composition id="PetRockInk" component={PetRockInk} durationInFrames={PR_LEN} fps={PR_FPS} width={1080} height={1920} />
     <Composition id="InkProto" component={InkProto} durationInFrames={INK_LEN} fps={INK_FPS} width={1920} height={1080} />
     <Composition id="V4Proto" component={V4Proto} durationInFrames={V4_LEN} fps={60} width={1080} height={1920} />
     <Composition id="DocHistory" component={DocHistoryFull} durationInFrames={HIST_DURATION} fps={30} width={1920} height={1080} />

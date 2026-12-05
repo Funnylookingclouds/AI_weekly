@@ -16,16 +16,16 @@ export const INK_LEN = Math.round(18.2 * INK_FPS);
 const W = 1920, H = 1080;
 const VO = 2.6;
 const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
-const PAPER = "#F2ECDE", INKC = "#13110f", VERM = "#B02E22";
-const TONE = { jiao: 0.96, nong: 0.82, zhong: 0.6, dan: 0.34, qing: 0.16 };
+export const PAPER = "#F2ECDE", INKC = "#13110f", VERM = "#B02E22";
+export const TONE = { jiao: 0.96, nong: 0.82, zhong: 0.6, dan: 0.34, qing: 0.16 };
 const wStart = (seg: string, w?: string) => VO + (WORDS.find((x) => x.segment === seg && (!w || x.word.toLowerCase().startsWith(w)))?.start ?? 0);
 const wEnd = (seg: string) => VO + Math.max(0, ...WORDS.filter((x) => x.segment === seg).map((x) => x.end));
 const F = (s: number) => Math.round(s * INK_FPS);
 
 // ---------------------------------------------------------------- noise + geometry
 const vnoise = (x: number, seed: string) => { const i = Math.floor(x), f = x - i, u = f * f * (3 - 2 * f); return random(`${seed}${i}`) * (1 - u) + random(`${seed}${i + 1}`) * u; };
-const fbm = (x: number, seed: string) => vnoise(x, seed) * 0.6 + vnoise(x * 2.3, seed + "b") * 0.3 + vnoise(x * 5.1, seed + "c") * 0.1;
-type Pt = [number, number];
+export const fbm = (x: number, seed: string) => vnoise(x, seed) * 0.6 + vnoise(x * 2.3, seed + "b") * 0.3 + vnoise(x * 5.1, seed + "c") * 0.1;
+export type Pt = [number, number];
 /** Catmull-Rom resample of control points into n points */
 const spline = (c: Pt[], n: number): Pt[] => {
   const out: Pt[] = [];
@@ -51,7 +51,7 @@ type StrokeP = { pts: Pt[]; w: number; tone: number; dry?: number; prog?: number
  * centreline × pressure profile × width noise + bristles whose ink load drops along the stroke and breaks
  * on long-scale noise (flying white). `loaded` (-1..1) darkens one side so the stroke carries its contour.
  */
-const Stroke: React.FC<StrokeP> = ({ pts, w, tone, dry = 0.2, prog = 1, seed, prof = "brush", bristles = 14, loaded = 0, wet = true }) => {
+export const Stroke: React.FC<StrokeP> = ({ pts, w, tone, dry = 0.2, prog = 1, seed, prof = "brush", bristles = 14, loaded = 0, wet = true }) => {
   if (prog <= 0) return null;
   const N = 64, P = spline(pts, N), Nn = normals(P), pr = PROFILES[prof];
   const len = P.reduce((a, p, i) => (i ? a + Math.hypot(p[0] - P[i - 1][0], p[1] - P[i - 1][1]) : 0), 0);
@@ -87,13 +87,13 @@ const Stroke: React.FC<StrokeP> = ({ pts, w, tone, dry = 0.2, prog = 1, seed, pr
 };
 
 /** soft ink mass with jittered edges and a vertical fade (mountains, robes, hats) */
-const Mass: React.FC<{ d: string; tone: number; fade?: [number, number]; id: string; wet?: boolean }> = ({ d, tone, fade = [0, 1], id, wet = true }) => (
+export const Mass: React.FC<{ d: string; tone: number; fade?: [number, number]; id: string; wet?: boolean }> = ({ d, tone, fade = [0, 1], id, wet = true }) => (
   <g>
     <defs><linearGradient id={`mg${id}`} x1="0" y1="0" x2="0" y2="1"><stop offset={fade[0]} stopColor={INKC} stopOpacity={tone} /><stop offset={fade[1]} stopColor={INKC} stopOpacity={0} /></linearGradient></defs>
     <path d={d} fill={`url(#mg${id})`} filter={wet ? "url(#bleed)" : "url(#edge)"} />
   </g>
 );
-const blot = (cx: number, cy: number, r: number, seed: string) => "M" + [...Array(28)].map((_, i) => { const a = (i / 28) * Math.PI * 2; const rr = r * (0.86 + 0.28 * fbm(i * 0.6, seed)); return `${(cx + Math.cos(a) * rr).toFixed(1)} ${(cy + Math.sin(a) * rr).toFixed(1)}`; }).join(" L") + " Z";
+export const blot = (cx: number, cy: number, r: number, seed: string) => "M" + [...Array(28)].map((_, i) => { const a = (i / 28) * Math.PI * 2; const rr = r * (0.86 + 0.28 * fbm(i * 0.6, seed)); return `${(cx + Math.cos(a) * rr).toFixed(1)} ${(cy + Math.sin(a) * rr).toFixed(1)}`; }).join(" L") + " Z";
 
 // ---------------------------------------------------------------- landscape pieces
 const ridge = (x0: number, x1: number, base: number, peaks: { x: number; h: number; w: number }[], seed: string, rough = 18) => {
@@ -106,7 +106,7 @@ const ridge = (x0: number, x1: number, base: number, peaks: { x: number; h: numb
   pts.push(`L${x1} ${base + 200} Z`);
   return pts.join(" ");
 };
-const Pine: React.FC<{ x: number; y: number; s?: number; prog?: number }> = ({ x, y, s = 1, prog = 1 }) => (
+export const Pine: React.FC<{ x: number; y: number; s?: number; prog?: number }> = ({ x, y, s = 1, prog = 1 }) => (
   <g transform={`translate(${x} ${y}) scale(${s})`}>
     <Stroke seed="trunk" pts={[[0, 0], [-14, -70], [10, -140], [-8, -210], [24, -260]]} w={20} tone={TONE.nong} dry={0.35} loaded={1} prog={prog} prof="nail" bristles={10} />
     {[[-6, -120, -1], [6, -190, 1], [20, -250, 1], [-10, -80, -1]].map(([bx, by, dir], k) => (
@@ -118,7 +118,7 @@ const Pine: React.FC<{ x: number; y: number; s?: number; prog?: number }> = ({ x
   </g>
 );
 /** xieyi figure seated at a small board: pale body mass + two loaded strokes + hat (wet mass + burnt brim) */
-const Figure: React.FC<{ x: number; y: number; s?: number; f2: number }> = ({ x, y, s = 1, f2 }) => {
+export const Figure: React.FC<{ x: number; y: number; s?: number; f2: number }> = ({ x, y, s = 1, f2 }) => {
   const br = Math.sin(f2 / 9) * 1.5; // breathing, on twos
   return (
     <g transform={`translate(${x} ${y + br}) scale(${s})`}>
@@ -136,7 +136,7 @@ const Figure: React.FC<{ x: number; y: number; s?: number; f2: number }> = ({ x,
 };
 
 // ---------------------------------------------------------------- seal (白文, drawn by code)
-const Seal: React.FC<{ x: number; y: number; s?: number; at: number; f: number }> = ({ x, y, s = 1, at, f }) => {
+export const Seal: React.FC<{ x: number; y: number; s?: number; at: number; f: number }> = ({ x, y, s = 1, at, f }) => {
   if (f < at) return null;
   const k = interpolate(f - at, [0, 3, 6], [1.25, 0.97, 1], clamp);
   const sq = "M" + [[0, 0], [100, 0], [100, 100], [0, 100]].flatMap(([a, b], i, arr) => { const [c, d] = arr[(i + 1) % 4]; return [...Array(8)].map((_, j) => { const u = j / 8; return `${a + (c - a) * u + (random(`se${i}${j}`) - 0.5) * 3} ${b + (d - b) * u + (random(`sf${i}${j}`) - 0.5) * 3}`; }); }).join(" L") + " Z";
