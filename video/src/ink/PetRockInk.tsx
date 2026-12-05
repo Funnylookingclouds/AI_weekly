@@ -24,7 +24,7 @@ export const PR_LEN = F(OUTRO_AT + 3.4);
 const on2 = (f: number) => Math.floor(f / 2) * 2;
 
 // ---------------------------------------------------------------- props in ink
-const Rock: React.FC<{ x: number; y: number; r?: number; seed?: string }> = ({ x, y, r = 46, seed = "rock" }) => (
+export const Rock: React.FC<{ x: number; y: number; r?: number; seed?: string }> = ({ x, y, r = 46, seed = "rock" }) => (
   <g>
     <path d={blot(x, y, r, seed)} transform={`translate(${x} ${y}) scale(1 0.72) translate(${-x} ${-y})`} fill={INKC} fillOpacity={TONE.dan} filter="url(#bleed)" />
     <Stroke seed={seed + "c"} pts={[[x - r * 0.95, y + r * 0.1], [x - r * 0.4, y - r * 0.62], [x + r * 0.5, y - r * 0.6], [x + r, y]]} w={r * 0.16} tone={TONE.nong} dry={0.35} loaded={1} prof="brush" bristles={7} wet={false} />
@@ -52,7 +52,7 @@ const Box: React.FC<{ x: number; y: number; w?: number; h?: number; prog?: numbe
   );
 };
 /** standing xieyi man (Gary): pale robe mass + two loaded strokes, burnt-ink limbs, arm pose */
-const Man: React.FC<{ x: number; y: number; s?: number; arm?: "down" | "lift" | "cheer"; f: number; hop?: number }> = ({ x, y, s = 1, arm = "down", f, hop = 0 }) => {
+export const Man: React.FC<{ x: number; y: number; s?: number; arm?: "down" | "lift" | "cheer"; f: number; hop?: number }> = ({ x, y, s = 1, arm = "down", f, hop = 0 }) => {
   const g = on2(f), br = Math.sin(g / 8) * 1.5;
   const armPts: Record<string, [Pt[], Pt[]]> = {
     down: [[[-18, -150], [-34, -100], [-30, -60]], [[18, -150], [34, -100], [30, -60]]],
@@ -78,7 +78,7 @@ const Man: React.FC<{ x: number; y: number; s?: number; arm?: "down" | "lift" | 
   );
 };
 /** Bouncy in ink: a round wet mass with a loaded contour, burnt-ink eyes, lip-synced mouth */
-const InkBouncy: React.FC<{ x: number; y: number; r: number; open: number; f: number; wink?: boolean }> = ({ x, y, r, open, f, wink }) => {
+export const InkBouncy: React.FC<{ x: number; y: number; r: number; open: number; f: number; wink?: boolean }> = ({ x, y, r, open, f, wink }) => {
   const g = on2(f), b = Math.abs(Math.sin(g / 6)), sq = 1 - b * 0.08;
   const yy = y - b * 60;
   const ring = [...Array(13)].map((_, i) => { const a = -Math.PI * 0.9 + (i / 12) * Math.PI * 1.85; return [x + Math.cos(a) * r, yy + Math.sin(a) * r * sq] as Pt; });
@@ -96,8 +96,8 @@ const InkBouncy: React.FC<{ x: number; y: number; r: number; open: number; f: nu
 };
 
 // ---------------------------------------------------------------- vermilion stamps, inscriptions, counters
-const stampShake = (f: number, ats: number[]) => ats.reduce((a, at) => a + (f >= at && f < at + 3 ? (random(`sh${f}`) - 0.5) * 14 : 0), 0);
-const Stamp: React.FC<{ at: number; text: string; x: number; y: number; rot?: number; size?: number; f: number; sub?: string }> = ({ at, text, x, y, rot = -8, size = 64, f, sub }) => {
+export const stampShake = (f: number, ats: number[]) => ats.reduce((a, at) => a + (f >= at && f < at + 3 ? (random(`sh${f}`) - 0.5) * 14 : 0), 0);
+export const Stamp: React.FC<{ at: number; text: string; x: number; y: number; rot?: number; size?: number; f: number; sub?: string }> = ({ at, text, x, y, rot = -8, size = 64, f, sub }) => {
   if (f < at) return null;
   const k = interpolate(f - at, [0, 3, 5], [2.2, 0.94, 1], clamp);
   const w = text.length * size * 0.66 + 70, h = size * (sub ? 1.9 : 1.45);
@@ -111,12 +111,12 @@ const Stamp: React.FC<{ at: number; text: string; x: number; y: number; rot?: nu
     </g>
   );
 };
-const Write: React.FC<{ x: number; y: number; at: number; f: number; size?: number; children: React.ReactNode; anchor?: "start" | "middle"; italic?: boolean; color?: string }> = ({ x, y, at, f, size = 54, children, anchor = "start", italic = true, color = INKC }) => {
+export const Write: React.FC<{ x: number; y: number; at: number; f: number; size?: number; children: React.ReactNode; anchor?: "start" | "middle"; italic?: boolean; color?: string }> = ({ x, y, at, f, size = 54, children, anchor = "start", italic = true, color = INKC }) => {
   if (f < at) return null;
   const k = interpolate(f - at, [0, 8], [0, 1], clamp);
   return <text x={x} y={y} textAnchor={anchor} fontFamily={italic ? "Cormorant Garamond" : "Cormorant SC"} fontStyle={italic ? "italic" : "normal"} fontWeight={italic ? 500 : 600} fontSize={size} fill={color} fillOpacity={0.9 * k} style={{ filter: `blur(${(1 - k) * 2.5}px)` }}>{children}</text>;
 };
-const Counter: React.FC<{ x: number; y: number; from: number; to: number; at: number; dur: number; f: number; fmt: (v: number) => string; size?: number }> = ({ x, y, from, to, at, dur, f, fmt, size = 120 }) => {
+export const Counter: React.FC<{ x: number; y: number; from: number; to: number; at: number; dur: number; f: number; fmt: (v: number) => string; size?: number }> = ({ x, y, from, to, at, dur, f, fmt, size = 120 }) => {
   if (f < at) return null;
   const v = interpolate(f, [at, at + dur], [from, to], { ...clamp, easing: Easing.out(Easing.cubic) });
   return <text x={x} y={y} textAnchor="middle" fontFamily="Cormorant SC" fontWeight={600} fontSize={size} fill={INKC} fillOpacity={0.9} filter="url(#edge)" style={{ fontVariantNumeric: "tabular-nums" }}>{fmt(v)}</text>;
@@ -135,7 +135,7 @@ const CHUNKS: Chunk[] = (() => {
   WORDS.forEach((w, i) => { cur.push(w); const len = cur.map((x) => x.display).join(" ").length; if (/[.?!–]$/.test(w.word) || /…$/.test(w.display) || len > 34 || i === WORDS.length - 1 || WORDS[i + 1]?.segment !== w.segment) { out.push({ words: cur, start: cur[0].start, end: cur[cur.length - 1].end }); cur = []; } });
   return out;
 })();
-const Inscriptions: React.FC<{ t: number }> = ({ t }) => {
+export const Inscriptions: React.FC<{ t: number }> = ({ t }) => {
   const i = CHUNKS.findIndex((c, k) => t >= c.start - 0.05 && t < (CHUNKS[k + 1]?.start ?? 1e9) - 0.05);
   const c = CHUNKS[i];
   if (!c || t > c.end + 0.6) return null;

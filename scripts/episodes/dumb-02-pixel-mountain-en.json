@@ -1,0 +1,22 @@
+{
+ "id": "dumb-02-pixel-mountain-en",
+ "series": "Dumb Idea vs. Life Changing",
+ "language": "en",
+ "voice_id": "nPczCjzI2devNBz1zQrb",
+ "model_id": "eleven_multilingual_v2",
+ "speed": 1.1,
+ "voice_gap": 0.2,
+ "voice_settings": {"stability": 0.4, "style": 0.45},
+ "segments": [
+  {"id": "n1", "tts": "Two men. One got rich from a dumb idea. One changed lives with a hammer."},
+  {"id": "n2", "tts": "2005. Student Alex Tew needs money for university. His idea? Sell a web page – one pixel at a time. One dollar each."},
+  {"id": "n3", "tts": "People laughed. Then they bought. In about four months, nearly a million pixels were gone. The last thousand sold on eBay – and he'd made over a million dollars.", "pause_after": 0.5},
+  {"id": "n4", "tts": "Now, India, 1959. Dashrath Manjhi's wife falls on the mountain path. The nearest doctor is about seventy kilometres away – around the mountain. She doesn't make it."},
+  {"id": "n5", "tts": "So he starts breaking the mountain. Alone. A hammer and a chisel. For twenty-two years."},
+  {"id": "n6", "tts": "His path cut straight through the rock.", "pause_after": 0.3},
+  {"id": "b1", "tts": "One sold pixels. One moved a mountain. Which one would YOU be?", "voice_id": "fBD19tfE58bkETeiwUoC", "voice_settings": {"stability": 0.3, "style": 0.65}}
+ ],
+ "display_map": {},
+ "keywords": [],
+ "tail": 0.6
+}
