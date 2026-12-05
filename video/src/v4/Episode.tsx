@@ -31,7 +31,7 @@ export type EpData = {
   id: string; series: string; episode: number; title: string; vo: boolean; voiceover?: string; music?: string; musicVolume?: number; tail: number;
   sets: Record<string, { margin: { x: number; y: number; size: number }; kip: { x: number; y: number; size: number } }>;
   shots: ShotSpec[]; cues: Record<string, TRef | TRef[]>; fx: FxSpec[]; props: PropSpec[];
-  end: { at: TRef; kicker: string; next: string };
+  end?: { at: TRef; kicker: string; next: string };
 };
 export type ActorState = { margin: Required<Pick<ActorSpec<MarginMood, MarginPose>, "x" | "y" | "size" | "mood" | "pose">> & ActorSpec<MarginMood, MarginPose>; kip: Required<Pick<ActorSpec<KipMood, KipPose>, "x" | "y" | "size" | "mood" | "pose">> & ActorSpec<KipMood, KipPose> };
 export type SceneProps = {
@@ -59,14 +59,14 @@ export const makeResolver = (words: Word4[]) => (r: TRef): number => {
 export const episodeLength = (ep: EpisodeDef) => Math.ceil((ep.words[ep.words.length - 1].end + ep.data.tail) * FPS4);
 
 // ------------------------------------------------------------------ captions (lower third, 2–3 words)
-const ACCENT = { m: PAL.red, k: "#1fb5ad" };
+const ACCENT: Record<string, string> = { m: PAL.red, k: "#1fb5ad", n: "#f2c14e", b: "#22d3ee" };
 const Captions: React.FC<{ words: Word4[]; t: number }> = ({ words, t }) => {
   const chunks: Word4[][] = []; let cur: Word4[] = [];
   words.forEach((w, i) => { cur.push(w); const nx = words[i + 1]; if (/[.,?!:]$/.test(w.word) || cur.length >= 3 || !nx || nx.segment !== w.segment) { chunks.push(cur); cur = []; } });
   const i = chunks.findIndex((c, j) => t >= c[0].start - 0.06 && t < (chunks[j + 1]?.[0].start ?? 999) - 0.06);
   const c = chunks[i];
   if (!c || t > c[c.length - 1].end + 0.35) return null;
-  const acc = ACCENT[c[0].segment[0] as "m" | "k"] ?? PAL.mustard;
+  const acc = ACCENT[c[0].segment[0]] ?? PAL.mustard;
   const pop = interpolate(t - c[0].start, [-0.06, 0.04, 0.12], [0.7, 1.08, 1], clamp4);
   return (
     <div style={{ position: "absolute", top: 1500, left: 60, right: 170, display: "flex", justifyContent: "center", flexWrap: "wrap", gap: "0 22px", transform: `scale(${pop})` }}>
@@ -155,7 +155,7 @@ export const EpisodePlayer: React.FC<{ ep: EpisodeDef }> = ({ ep }) => {
   if (cur.in === "whip") { const k = (f - cur.start) / WHIP; if (k < 1) { whipBlur = (1 - k) * 40; whipX = (1 - Easing.out(Easing.cubic)(k)) * -260; } }
   if (next && next.in === "whip" && f >= next.start - 6) { const k = (f - (next.start - 6)) / 6; whipBlur = k * 40; whipX = k * 260; }
   const slam = cur.in === "slam" ? interpolate(f - cur.start, [0, 3, 10], [1.25, 0.97, 1], clamp4) : 1;
-  const endAt = R(data.end.at);
+  const endAt = data.end ? R(data.end.at) : 1e9;
   const endK = f >= endAt ? spring({ frame: f - endAt, fps: FPS4, config: { damping: 11, stiffness: 160 } }) : 0;
   const sfx = shots.filter((s, i) => i > 0 && s.set !== shots[i - 1].set || s.in === "slam").map((s) => (s.in === "dive" ? s.start - DIVE : s.start));
   return (
@@ -169,8 +169,8 @@ export const EpisodePlayer: React.FC<{ ep: EpisodeDef }> = ({ ep }) => {
       {endK > 0 && (
         <AbsoluteFill style={{ background: `rgba(120,20,12,${0.35 * Math.min(1, endK)})` }}>
           <div style={{ position: "absolute", left: W4 / 2, top: 720, transform: `translate(-50%,-50%) rotate(-7deg) scale(${interpolate(endK, [0, 1], [2.6, 1])})`, border: `12px double ${PAL.red}`, borderRadius: 18, padding: "14px 40px", background: "#fbf6eaee", color: PAL.red, fontFamily: FONT, fontWeight: 900, fontSize: 92, letterSpacing: 4, textAlign: "center", lineHeight: 1, whiteSpace: "nowrap", filter: "url(#v4inkrough)" }}>
-            {data.end.kicker}
-            <div style={{ fontSize: 40, letterSpacing: 2, marginTop: 10 }}>{data.end.next}</div>
+            {data.end?.kicker}
+            <div style={{ fontSize: 40, letterSpacing: 2, marginTop: 10 }}>{data.end?.next}</div>
           </div>
         </AbsoluteFill>
       )}
@@ -180,7 +180,7 @@ export const EpisodePlayer: React.FC<{ ep: EpisodeDef }> = ({ ep }) => {
       <Audio src={staticFile(data.music ?? "music.wav")} volume={data.musicVolume ?? 0.16} />
       {sfx.map((s, i) => <Sequence key={`w${i}`} from={Math.max(0, s)} durationInFrames={60}><Audio src={staticFile("whoosh.wav")} volume={0.5} /></Sequence>)}
       {stampAts.map((s, i) => <Sequence key={`p${i}`} from={s} durationInFrames={40}><Audio src={staticFile("pop.wav")} volume={0.55} /></Sequence>)}
-      <Sequence from={endAt} durationInFrames={60}><Audio src={staticFile("pop.wav")} volume={0.8} /></Sequence>
+      {data.end && <Sequence from={endAt} durationInFrames={60}><Audio src={staticFile("pop.wav")} volume={0.8} /></Sequence>}
     </AbsoluteFill>
   );
 };

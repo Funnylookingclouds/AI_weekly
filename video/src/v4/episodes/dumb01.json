@@ -1,0 +1,424 @@
+{
+ "id": "dumb01",
+ "series": "DUMB IDEA, BIG MONEY",
+ "episode": 1,
+ "title": "The Pet Rock",
+ "vo": true,
+ "voiceover": "v4/dumb01/voiceover.mp3",
+ "music": "v4/noir_bed.wav",
+ "musicVolume": 0.8,
+ "tail": 1.2,
+ "sets": {
+  "book": {
+   "margin": {
+    "x": 400,
+    "y": 1560,
+    "size": 700
+   },
+   "kip": {
+    "x": 810,
+    "y": 1500,
+    "size": 320
+   }
+  },
+  "bar": {
+   "margin": {
+    "x": 280,
+    "y": 1470,
+    "size": 860
+   },
+   "kip": {
+    "x": 810,
+    "y": 1135,
+    "size": 320
+   }
+  },
+  "pack": {
+   "margin": {
+    "x": 280,
+    "y": 1470,
+    "size": 860
+   },
+   "kip": {
+    "x": 810,
+    "y": 1135,
+    "size": 320
+   }
+  }
+ },
+ "shots": [
+  {
+   "at": 0,
+   "set": "book",
+   "cam": "BOOK_ESTABLISH",
+   "focus": [
+    560,
+    1240
+   ],
+   "z": 1.0,
+   "in": "slam",
+   "margin": {
+    "hide": true
+   },
+   "kip": {
+    "hide": true
+   }
+  },
+  {
+   "at": "n1:In#1",
+   "set": "book",
+   "cam": "BOOK_ESTABLISH",
+   "focus": [
+    790,
+    1300
+   ],
+   "z": 1.55
+  },
+  {
+   "at": "n2:^",
+   "set": "bar",
+   "cam": "WORLD_25D_WIDE",
+   "in": "whip",
+   "margin": {
+    "hide": true
+   },
+   "kip": {
+    "hide": true
+   }
+  },
+  {
+   "at": "n3:^",
+   "set": "bar",
+   "cam": "WORLD_25D_MID",
+   "focus": [
+    560,
+    860
+   ],
+   "z": 1.4
+  },
+  {
+   "at": "n3:food",
+   "set": "bar",
+   "cam": "WORLD_25D_WIDE",
+   "focus": [
+    540,
+    900
+   ],
+   "z": 1.08
+  },
+  {
+   "at": "n4:^",
+   "set": "pack",
+   "cam": "WORLD_25D_WIDE",
+   "in": "whip",
+   "margin": {
+    "hide": true
+   },
+   "kip": {
+    "hide": true
+   }
+  },
+  {
+   "at": "n4:breathing",
+   "set": "pack",
+   "cam": "WORLD_25D_MID",
+   "focus": [
+    540,
+    1020
+   ],
+   "z": 1.4
+  },
+  {
+   "at": "n5:^",
+   "set": "pack",
+   "cam": "WORLD_25D_MID",
+   "focus": [
+    540,
+    960
+   ],
+   "z": 1.55
+  },
+  {
+   "at": "n6:^",
+   "set": "pack",
+   "cam": "WORLD_25D_WIDE",
+   "focus": [
+    540,
+    960
+   ],
+   "z": 1.0
+  },
+  {
+   "at": "b1:^",
+   "set": "book",
+   "cam": "BOOK_ESTABLISH",
+   "focus": [
+    560,
+    1220
+   ],
+   "z": 1.1,
+   "in": "whip",
+   "margin": {
+    "hide": true
+   },
+   "kip": {
+    "hide": true
+   }
+  }
+ ],
+ "cues": {
+  "boxOpen": "n5:Sit",
+  "stack": "n6:few",
+  "rich": "n6:Gary",
+  "rockUp": "n3:rock"
+ },
+ "fx": [
+  {
+   "k": "stamp",
+   "plane": "screen",
+   "at": 0.05,
+   "until": "n1:In#1",
+   "text": "$3.95… FOR A ROCK?!",
+   "x": 540,
+   "y": 560,
+   "rot": -7,
+   "size": 72
+  },
+  {
+   "k": "arrow",
+   "plane": "screen",
+   "at": 0.25,
+   "until": "n1:In#1",
+   "x1": 560,
+   "y1": 660,
+   "x2": 760,
+   "y2": 1060,
+   "color": "red",
+   "width": 11
+  },
+  {
+   "k": "label",
+   "plane": "screen",
+   "at": "n2:Gary+0.1",
+   "until": "n3:^",
+   "text": "California · April 1975",
+   "x": 120,
+   "y": 360,
+   "color": "#fde68a",
+   "size": 64,
+   "rot": -4
+  },
+  {
+   "k": "stamp",
+   "plane": "screen",
+   "at": "n3:food",
+   "until": "n4:^",
+   "text": "NO FOOD ✓",
+   "x": 300,
+   "y": 430,
+   "rot": -8,
+   "size": 58,
+   "color": "#1d6b73"
+  },
+  {
+   "k": "stamp",
+   "plane": "screen",
+   "at": "n3:walks",
+   "until": "n4:^",
+   "text": "NO WALKS ✓",
+   "x": 720,
+   "y": 560,
+   "rot": 6,
+   "size": 58,
+   "color": "#1d6b73"
+  },
+  {
+   "k": "stamp",
+   "plane": "screen",
+   "at": "n3:mess",
+   "until": "n4:^",
+   "text": "NO MESS ✓",
+   "x": 380,
+   "y": 700,
+   "rot": -4,
+   "size": 58,
+   "color": "#1d6b73"
+  },
+  {
+   "k": "circle",
+   "plane": "stage",
+   "at": "n4:breathing",
+   "until": "n5:^",
+   "cx": 540,
+   "cy": 922,
+   "rx": 225,
+   "ry": 46,
+   "color": "red",
+   "width": 8
+  },
+  {
+   "k": "label",
+   "plane": "screen",
+   "at": "n4:holes",
+   "until": "n5:^",
+   "text": "breathing holes!",
+   "x": 330,
+   "y": 1330,
+   "color": "#fde68a",
+   "size": 64,
+   "rot": 3
+  },
+  {
+   "k": "stamp",
+   "plane": "screen",
+   "at": "n5:Sit",
+   "until": "n6:^",
+   "text": "SIT ✓",
+   "x": 270,
+   "y": 420,
+   "rot": -10,
+   "size": 70,
+   "color": "#1d6b73"
+  },
+  {
+   "k": "stamp",
+   "plane": "screen",
+   "at": "n5:Stay",
+   "until": "n6:^",
+   "text": "STAY ✓",
+   "x": 800,
+   "y": 520,
+   "rot": 8,
+   "size": 70,
+   "color": "#1d6b73"
+  },
+  {
+   "k": "label",
+   "plane": "screen",
+   "at": "n5:Instantly+0.2",
+   "until": "n6:^",
+   "text": "(it never moved)",
+   "x": 300,
+   "y": 1300,
+   "color": "#fde68a",
+   "size": 60,
+   "rot": -3
+  },
+  {
+   "k": "stamp",
+   "plane": "screen",
+   "at": "n6:millionaire",
+   "until": "b1:^",
+   "text": "MILLIONAIRE",
+   "x": 540,
+   "y": 1160,
+   "rot": -6,
+   "size": 84
+  },
+  {
+   "k": "stamp",
+   "plane": "screen",
+   "at": "b1:Crazy",
+   "text": "CRAZY?",
+   "x": 280,
+   "y": 330,
+   "rot": -12,
+   "size": 90
+  },
+  {
+   "k": "stamp",
+   "plane": "screen",
+   "at": "b1:genius",
+   "text": "GENIUS?",
+   "x": 790,
+   "y": 520,
+   "rot": 9,
+   "size": 90,
+   "color": "#1d6b73"
+  }
+ ],
+ "props": [
+  {
+   "kind": "meter",
+   "plane": "screen",
+   "at": "n1:For-0.4",
+   "until": "n2:^",
+   "price": "n1:ninety",
+   "sold": "n6:million"
+  },
+  {
+   "kind": "meter",
+   "plane": "screen",
+   "at": "n6:about",
+   "until": "b1:^",
+   "price": 0,
+   "sold": "n6:million"
+  },
+  {
+   "kind": "gary",
+   "plane": "stage",
+   "at": 0,
+   "x": 560,
+   "y": 1360,
+   "size": 820
+  },
+  {
+   "kind": "friend",
+   "plane": "stage",
+   "at": "n2:complain",
+   "x": 160,
+   "y": 1380,
+   "size": 520,
+   "trouble": "dog",
+   "tint": "#7a6f62"
+  },
+  {
+   "kind": "friend",
+   "plane": "stage",
+   "at": "n2:about",
+   "x": 880,
+   "y": 1360,
+   "size": 500,
+   "trouble": "cat",
+   "tint": "#6b5a7a"
+  },
+  {
+   "kind": "tipjar",
+   "plane": "stage",
+   "at": 0,
+   "x": 760,
+   "y": 980
+  },
+  {
+   "kind": "bigbox",
+   "plane": "stage",
+   "at": 0,
+   "x": 540,
+   "y": 1180,
+   "w": 520
+  },
+  {
+   "kind": "manual",
+   "plane": "stage",
+   "at": "n4:manual",
+   "x": 60,
+   "y": 640
+  },
+  {
+   "kind": "richgary",
+   "plane": "stage",
+   "at": "n6:Gary",
+   "x": 820,
+   "y": 1500,
+   "size": 640
+  },
+  {
+   "kind": "bouncy",
+   "plane": "stage",
+   "at": "b1:^",
+   "x": 330,
+   "y": 1330,
+   "size": 360
+  }
+ ]
+}
