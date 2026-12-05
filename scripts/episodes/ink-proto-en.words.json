@@ -1,0 +1,218 @@
+[
+ {
+  "word": "Seoul,",
+  "display": "Seoul,",
+  "start": 0.035,
+  "end": 0.464,
+  "segment": "l1",
+  "keyword": false
+ },
+ {
+  "word": "2016.",
+  "display": "2016.",
+  "start": 0.499,
+  "end": 1.37,
+  "segment": "l1",
+  "keyword": false
+ },
+ {
+  "word": "A",
+  "display": "A",
+  "start": 1.463,
+  "end": 1.533,
+  "segment": "l1",
+  "keyword": false
+ },
+ {
+  "word": "board",
+  "display": "board",
+  "start": 1.602,
+  "end": 1.8,
+  "segment": "l1",
+  "keyword": false
+ },
+ {
+  "word": "of",
+  "display": "of",
+  "start": 1.834,
+  "end": 1.881,
+  "segment": "l1",
+  "keyword": false
+ },
+ {
+  "word": "nineteen",
+  "display": "nineteen",
+  "start": 1.916,
+  "end": 2.276,
+  "segment": "l1",
+  "keyword": false
+ },
+ {
+  "word": "lines.",
+  "display": "lines.",
+  "start": 2.345,
+  "end": 2.81,
+  "segment": "l1",
+  "keyword": false
+ },
+ {
+  "word": "Then,",
+  "display": "Then,",
+  "start": 4.665,
+  "end": 4.898,
+  "segment": "l2",
+  "keyword": false
+ },
+ {
+  "word": "move",
+  "display": "move",
+  "start": 4.932,
+  "end": 5.141,
+  "segment": "l2",
+  "keyword": false
+ },
+ {
+  "word": "thirty-seven.",
+  "display": "thirty-seven.",
+  "start": 5.176,
+  "end": 5.931,
+  "segment": "l2",
+  "keyword": false
+ },
+ {
+  "word": "A",
+  "display": "A",
+  "start": 6.291,
+  "end": 6.372,
+  "segment": "l2",
+  "keyword": false
+ },
+ {
+  "word": "stone",
+  "display": "stone",
+  "start": 6.465,
+  "end": 6.778,
+  "segment": "l2",
+  "keyword": false
+ },
+ {
+  "word": "no",
+  "display": "no",
+  "start": 6.825,
+  "end": 6.941,
+  "segment": "l2",
+  "keyword": false
+ },
+ {
+  "word": "master",
+  "display": "master",
+  "start": 7.022,
+  "end": 7.44,
+  "segment": "l2",
+  "keyword": false
+ },
+ {
+  "word": "would",
+  "display": "would",
+  "start": 7.487,
+  "end": 7.626,
+  "segment": "l2",
+  "keyword": false
+ },
+ {
+  "word": "have",
+  "display": "have",
+  "start": 7.649,
+  "end": 7.754,
+  "segment": "l2",
+  "keyword": false
+ },
+ {
+  "word": "placed.",
+  "display": "placed.",
+  "start": 7.777,
+  "end": 8.276,
+  "segment": "l2",
+  "keyword": false
+ },
+ {
+  "word": "One",
+  "display": "One",
+  "start": 9.908,
+  "end": 10.07,
+  "segment": "l3",
+  "keyword": false
+ },
+ {
+  "word": "move.",
+  "display": "move.",
+  "start": 10.117,
+  "end": 10.546,
+  "segment": "l3",
+  "keyword": false
+ },
+ {
+  "word": "And",
+  "display": "And",
+  "start": 10.976,
+  "end": 11.138,
+  "segment": "l3",
+  "keyword": false
+ },
+ {
+  "word": "a",
+  "display": "a",
+  "start": 11.185,
+  "end": 11.208,
+  "segment": "l3",
+  "keyword": false
+ },
+ {
+  "word": "very",
+  "display": "very",
+  "start": 11.289,
+  "end": 11.545,
+  "segment": "l3",
+  "keyword": false
+ },
+ {
+  "word": "old",
+  "display": "old",
+  "start": 11.614,
+  "end": 11.765,
+  "segment": "l3",
+  "keyword": false
+ },
+ {
+  "word": "game",
+  "display": "game",
+  "start": 11.835,
+  "end": 12.091,
+  "segment": "l3",
+  "keyword": false
+ },
+ {
+  "word": "began",
+  "display": "began",
+  "start": 12.125,
+  "end": 12.381,
+  "segment": "l3",
+  "keyword": false
+ },
+ {
+  "word": "to",
+  "display": "to",
+  "start": 12.427,
+  "end": 12.474,
+  "segment": "l3",
+  "keyword": false
+ },
+ {
+  "word": "change.",
+  "display": "change.",
+  "start": 12.543,
+  "end": 13.089,
+  "segment": "l3",
+  "keyword": false
+ }
+]

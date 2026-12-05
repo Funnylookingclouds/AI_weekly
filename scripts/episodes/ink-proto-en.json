@@ -1,0 +1,17 @@
+{
+ "id": "ink-proto-en",
+ "language": "en",
+ "voice_id": "nPczCjzI2devNBz1zQrb",
+ "model_id": "eleven_multilingual_v2",
+ "speed": 0.9,
+ "voice_gap": 0.4,
+ "voice_settings": {"stability": 0.65, "style": 0.15},
+ "segments": [
+  {"id": "l1", "tts": "Seoul, 2016. A board of nineteen lines.", "pause_after": 1.6},
+  {"id": "l2", "tts": "Then, move thirty-seven. A stone no master would have placed.", "pause_after": 1.4},
+  {"id": "l3", "tts": "One move. And a very old game began to change."}
+ ],
+ "display_map": {},
+ "keywords": [],
+ "tail": 1.0
+}
