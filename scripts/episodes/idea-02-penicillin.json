@@ -1,0 +1,18 @@
+{
+  "id": "idea-02-penicillin",
+  "language": "en",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "model_id": "eleven_multilingual_v2",
+  "speed": 1.1,
+  "voice_gap": 0.25,
+  "segments": [
+    {"id": "hook", "tts": "A messy desk saved millions of lives."},
+    {"id": "london", "tts": "London, 1928. Alexander Fleming goes on holiday and leaves dishes of bacteria on his lab bench."},
+    {"id": "back", "tts": "He comes back – and one dish is covered in mould. Most people would throw it away. Fleming looked closer. Around the mould, the bacteria were gone."},
+    {"id": "killer", "tts": "The mould was making a germ killer. He called it penicillin."},
+    {"id": "nobel", "tts": "About twelve years later, other scientists turned it into a medicine – the first antibiotic. In 1945, they shared the Nobel Prize."},
+    {"id": "bouncy", "tts": "All because of a messy desk! Would you have noticed it?", "voice_id": "fBD19tfE58bkETeiwUoC", "voice_settings": {"stability": 0.3, "style": 0.6}}
+  ],
+  "display_map": {"twelve": "12"},
+  "keywords": ["messy", "desk", "millions", "lives", "1928", "holiday", "bacteria", "mould", "throw", "closer", "gone", "killer", "penicillin", "twelve", "medicine", "antibiotic", "1945", "nobel", "prize", "noticed"]
+}

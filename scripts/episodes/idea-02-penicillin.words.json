@@ -1,0 +1,738 @@
+[
+ {
+  "word": "A",
+  "display": "A",
+  "start": 0.035,
+  "end": 0.081,
+  "segment": "hook",
+  "keyword": false
+ },
+ {
+  "word": "messy",
+  "display": "messy",
+  "start": 0.186,
+  "end": 0.476,
+  "segment": "hook",
+  "keyword": true
+ },
+ {
+  "word": "desk",
+  "display": "desk",
+  "start": 0.534,
+  "end": 0.848,
+  "segment": "hook",
+  "keyword": true
+ },
+ {
+  "word": "saved",
+  "display": "saved",
+  "start": 1.033,
+  "end": 1.324,
+  "segment": "hook",
+  "keyword": false
+ },
+ {
+  "word": "millions",
+  "display": "millions",
+  "start": 1.393,
+  "end": 1.811,
+  "segment": "hook",
+  "keyword": true
+ },
+ {
+  "word": "of",
+  "display": "of",
+  "start": 1.846,
+  "end": 1.904,
+  "segment": "hook",
+  "keyword": false
+ },
+ {
+  "word": "lives.",
+  "display": "lives.",
+  "start": 1.974,
+  "end": 2.426,
+  "segment": "hook",
+  "keyword": true
+ },
+ {
+  "word": "London,",
+  "display": "London,",
+  "start": 2.566,
+  "end": 2.995,
+  "segment": "london",
+  "keyword": false
+ },
+ {
+  "word": "1928.",
+  "display": "1928.",
+  "start": 3.03,
+  "end": 4.075,
+  "segment": "london",
+  "keyword": true
+ },
+ {
+  "word": "Alexander",
+  "display": "Alexander",
+  "start": 4.621,
+  "end": 5.166,
+  "segment": "london",
+  "keyword": false
+ },
+ {
+  "word": "Fleming",
+  "display": "Fleming",
+  "start": 5.224,
+  "end": 5.55,
+  "segment": "london",
+  "keyword": false
+ },
+ {
+  "word": "goes",
+  "display": "goes",
+  "start": 5.608,
+  "end": 5.793,
+  "segment": "london",
+  "keyword": false
+ },
+ {
+  "word": "on",
+  "display": "on",
+  "start": 5.84,
+  "end": 5.909,
+  "segment": "london",
+  "keyword": false
+ },
+ {
+  "word": "holiday",
+  "display": "holiday",
+  "start": 5.968,
+  "end": 6.385,
+  "segment": "london",
+  "keyword": true
+ },
+ {
+  "word": "and",
+  "display": "and",
+  "start": 6.571,
+  "end": 6.722,
+  "segment": "london",
+  "keyword": false
+ },
+ {
+  "word": "leaves",
+  "display": "leaves",
+  "start": 6.78,
+  "end": 7.036,
+  "segment": "london",
+  "keyword": false
+ },
+ {
+  "word": "dishes",
+  "display": "dishes",
+  "start": 7.105,
+  "end": 7.407,
+  "segment": "london",
+  "keyword": false
+ },
+ {
+  "word": "of",
+  "display": "of",
+  "start": 7.465,
+  "end": 7.535,
+  "segment": "london",
+  "keyword": false
+ },
+ {
+  "word": "bacteria",
+  "display": "bacteria",
+  "start": 7.593,
+  "end": 8.208,
+  "segment": "london",
+  "keyword": true
+ },
+ {
+  "word": "on",
+  "display": "on",
+  "start": 8.266,
+  "end": 8.417,
+  "segment": "london",
+  "keyword": false
+ },
+ {
+  "word": "his",
+  "display": "his",
+  "start": 8.452,
+  "end": 8.545,
+  "segment": "london",
+  "keyword": false
+ },
+ {
+  "word": "lab",
+  "display": "lab",
+  "start": 8.603,
+  "end": 8.812,
+  "segment": "london",
+  "keyword": false
+ },
+ {
+  "word": "bench.",
+  "display": "bench.",
+  "start": 8.87,
+  "end": 9.288,
+  "segment": "london",
+  "keyword": false
+ },
+ {
+  "word": "He",
+  "display": "He",
+  "start": 9.543,
+  "end": 9.648,
+  "segment": "back",
+  "keyword": false
+ },
+ {
+  "word": "comes",
+  "display": "comes",
+  "start": 9.706,
+  "end": 9.95,
+  "segment": "back",
+  "keyword": false
+ },
+ {
+  "word": "back",
+  "display": "back",
+  "start": 10.008,
+  "end": 10.298,
+  "segment": "back",
+  "keyword": false
+ },
+ {
+  "word": "and",
+  "display": "and",
+  "start": 10.681,
+  "end": 10.82,
+  "segment": "back",
+  "keyword": false
+ },
+ {
+  "word": "one",
+  "display": "one",
+  "start": 10.89,
+  "end": 11.064,
+  "segment": "back",
+  "keyword": false
+ },
+ {
+  "word": "dish",
+  "display": "dish",
+  "start": 11.111,
+  "end": 11.331,
+  "segment": "back",
+  "keyword": false
+ },
+ {
+  "word": "is",
+  "display": "is",
+  "start": 11.401,
+  "end": 11.494,
+  "segment": "back",
+  "keyword": false
+ },
+ {
+  "word": "covered",
+  "display": "covered",
+  "start": 11.598,
+  "end": 11.947,
+  "segment": "back",
+  "keyword": false
+ },
+ {
+  "word": "in",
+  "display": "in",
+  "start": 11.981,
+  "end": 12.051,
+  "segment": "back",
+  "keyword": false
+ },
+ {
+  "word": "mould.",
+  "display": "mould.",
+  "start": 12.109,
+  "end": 12.55,
+  "segment": "back",
+  "keyword": true
+ },
+ {
+  "word": "Most",
+  "display": "Most",
+  "start": 13.096,
+  "end": 13.317,
+  "segment": "back",
+  "keyword": false
+ },
+ {
+  "word": "people",
+  "display": "people",
+  "start": 13.363,
+  "end": 13.653,
+  "segment": "back",
+  "keyword": false
+ },
+ {
+  "word": "would",
+  "display": "would",
+  "start": 13.688,
+  "end": 13.851,
+  "segment": "back",
+  "keyword": false
+ },
+ {
+  "word": "throw",
+  "display": "throw",
+  "start": 13.886,
+  "end": 14.106,
+  "segment": "back",
+  "keyword": true
+ },
+ {
+  "word": "it",
+  "display": "it",
+  "start": 14.164,
+  "end": 14.222,
+  "segment": "back",
+  "keyword": false
+ },
+ {
+  "word": "away.",
+  "display": "away.",
+  "start": 14.257,
+  "end": 14.687,
+  "segment": "back",
+  "keyword": false
+ },
+ {
+  "word": "Fleming",
+  "display": "Fleming",
+  "start": 15.151,
+  "end": 15.511,
+  "segment": "back",
+  "keyword": false
+ },
+ {
+  "word": "looked",
+  "display": "looked",
+  "start": 15.557,
+  "end": 15.766,
+  "segment": "back",
+  "keyword": false
+ },
+ {
+  "word": "closer.",
+  "display": "closer.",
+  "start": 15.824,
+  "end": 16.37,
+  "segment": "back",
+  "keyword": true
+ },
+ {
+  "word": "Around",
+  "display": "Around",
+  "start": 16.718,
+  "end": 17.067,
+  "segment": "back",
+  "keyword": false
+ },
+ {
+  "word": "the",
+  "display": "the",
+  "start": 17.125,
+  "end": 17.194,
+  "segment": "back",
+  "keyword": false
+ },
+ {
+  "word": "mould,",
+  "display": "mould,",
+  "start": 17.252,
+  "end": 17.717,
+  "segment": "back",
+  "keyword": true
+ },
+ {
+  "word": "the",
+  "display": "the",
+  "start": 17.763,
+  "end": 17.856,
+  "segment": "back",
+  "keyword": false
+ },
+ {
+  "word": "bacteria",
+  "display": "bacteria",
+  "start": 17.903,
+  "end": 18.437,
+  "segment": "back",
+  "keyword": true
+ },
+ {
+  "word": "were",
+  "display": "were",
+  "start": 18.483,
+  "end": 18.611,
+  "segment": "back",
+  "keyword": false
+ },
+ {
+  "word": "gone.",
+  "display": "gone.",
+  "start": 18.646,
+  "end": 19.075,
+  "segment": "back",
+  "keyword": true
+ },
+ {
+  "word": "The",
+  "display": "The",
+  "start": 19.482,
+  "end": 19.598,
+  "segment": "killer",
+  "keyword": false
+ },
+ {
+  "word": "mould",
+  "display": "mould",
+  "start": 19.656,
+  "end": 19.911,
+  "segment": "killer",
+  "keyword": true
+ },
+ {
+  "word": "was",
+  "display": "was",
+  "start": 19.934,
+  "end": 20.039,
+  "segment": "killer",
+  "keyword": false
+ },
+ {
+  "word": "making",
+  "display": "making",
+  "start": 20.097,
+  "end": 20.364,
+  "segment": "killer",
+  "keyword": false
+ },
+ {
+  "word": "a",
+  "display": "a",
+  "start": 20.422,
+  "end": 20.445,
+  "segment": "killer",
+  "keyword": false
+ },
+ {
+  "word": "germ",
+  "display": "germ",
+  "start": 20.515,
+  "end": 20.759,
+  "segment": "killer",
+  "keyword": false
+ },
+ {
+  "word": "killer.",
+  "display": "killer.",
+  "start": 20.817,
+  "end": 21.281,
+  "segment": "killer",
+  "keyword": true
+ },
+ {
+  "word": "He",
+  "display": "He",
+  "start": 21.571,
+  "end": 21.688,
+  "segment": "killer",
+  "keyword": false
+ },
+ {
+  "word": "called",
+  "display": "called",
+  "start": 21.746,
+  "end": 21.966,
+  "segment": "killer",
+  "keyword": false
+ },
+ {
+  "word": "it",
+  "display": "it",
+  "start": 22.001,
+  "end": 22.082,
+  "segment": "killer",
+  "keyword": false
+ },
+ {
+  "word": "penicillin.",
+  "display": "penicillin.",
+  "start": 22.187,
+  "end": 22.941,
+  "segment": "killer",
+  "keyword": true
+ },
+ {
+  "word": "About",
+  "display": "About",
+  "start": 23.29,
+  "end": 23.545,
+  "segment": "nobel",
+  "keyword": false
+ },
+ {
+  "word": "twelve",
+  "display": "12",
+  "start": 23.58,
+  "end": 23.847,
+  "segment": "nobel",
+  "keyword": true
+ },
+ {
+  "word": "years",
+  "display": "years",
+  "start": 23.882,
+  "end": 24.044,
+  "segment": "nobel",
+  "keyword": false
+ },
+ {
+  "word": "later,",
+  "display": "later,",
+  "start": 24.102,
+  "end": 24.404,
+  "segment": "nobel",
+  "keyword": false
+ },
+ {
+  "word": "other",
+  "display": "other",
+  "start": 24.439,
+  "end": 24.636,
+  "segment": "nobel",
+  "keyword": false
+ },
+ {
+  "word": "scientists",
+  "display": "scientists",
+  "start": 24.694,
+  "end": 25.194,
+  "segment": "nobel",
+  "keyword": false
+ },
+ {
+  "word": "turned",
+  "display": "turned",
+  "start": 25.217,
+  "end": 25.438,
+  "segment": "nobel",
+  "keyword": false
+ },
+ {
+  "word": "it",
+  "display": "it",
+  "start": 25.472,
+  "end": 25.53,
+  "segment": "nobel",
+  "keyword": false
+ },
+ {
+  "word": "into",
+  "display": "into",
+  "start": 25.565,
+  "end": 25.728,
+  "segment": "nobel",
+  "keyword": false
+ },
+ {
+  "word": "a",
+  "display": "a",
+  "start": 25.786,
+  "end": 25.809,
+  "segment": "nobel",
+  "keyword": false
+ },
+ {
+  "word": "medicine",
+  "display": "medicine",
+  "start": 25.855,
+  "end": 26.285,
+  "segment": "nobel",
+  "keyword": true
+ },
+ {
+  "word": "the",
+  "display": "the",
+  "start": 26.517,
+  "end": 26.622,
+  "segment": "nobel",
+  "keyword": false
+ },
+ {
+  "word": "first",
+  "display": "first",
+  "start": 26.68,
+  "end": 26.935,
+  "segment": "nobel",
+  "keyword": false
+ },
+ {
+  "word": "antibiotic.",
+  "display": "antibiotic.",
+  "start": 26.993,
+  "end": 27.76,
+  "segment": "nobel",
+  "keyword": true
+ },
+ {
+  "word": "In",
+  "display": "In",
+  "start": 28.166,
+  "end": 28.282,
+  "segment": "nobel",
+  "keyword": false
+ },
+ {
+  "word": "1945,",
+  "display": "1945,",
+  "start": 28.328,
+  "end": 29.176,
+  "segment": "nobel",
+  "keyword": true
+ },
+ {
+  "word": "they",
+  "display": "they",
+  "start": 29.199,
+  "end": 29.315,
+  "segment": "nobel",
+  "keyword": false
+ },
+ {
+  "word": "shared",
+  "display": "shared",
+  "start": 29.362,
+  "end": 29.582,
+  "segment": "nobel",
+  "keyword": false
+ },
+ {
+  "word": "the",
+  "display": "the",
+  "start": 29.605,
+  "end": 29.675,
+  "segment": "nobel",
+  "keyword": false
+ },
+ {
+  "word": "Nobel",
+  "display": "Nobel",
+  "start": 29.71,
+  "end": 30.047,
+  "segment": "nobel",
+  "keyword": true
+ },
+ {
+  "word": "Prize.",
+  "display": "Prize.",
+  "start": 30.116,
+  "end": 30.685,
+  "segment": "nobel",
+  "keyword": true
+ },
+ {
+  "word": "All",
+  "display": "All",
+  "start": 31.075,
+  "end": 31.226,
+  "segment": "bouncy",
+  "keyword": false
+ },
+ {
+  "word": "because",
+  "display": "because",
+  "start": 31.284,
+  "end": 31.62,
+  "segment": "bouncy",
+  "keyword": false
+ },
+ {
+  "word": "of",
+  "display": "of",
+  "start": 31.644,
+  "end": 31.702,
+  "segment": "bouncy",
+  "keyword": false
+ },
+ {
+  "word": "a",
+  "display": "a",
+  "start": 31.737,
+  "end": 31.76,
+  "segment": "bouncy",
+  "keyword": false
+ },
+ {
+  "word": "messy",
+  "display": "messy",
+  "start": 31.818,
+  "end": 32.073,
+  "segment": "bouncy",
+  "keyword": true
+ },
+ {
+  "word": "desk!",
+  "display": "desk!",
+  "start": 32.131,
+  "end": 32.573,
+  "segment": "bouncy",
+  "keyword": true
+ },
+ {
+  "word": "Would",
+  "display": "Would",
+  "start": 33.037,
+  "end": 33.234,
+  "segment": "bouncy",
+  "keyword": false
+ },
+ {
+  "word": "you",
+  "display": "you",
+  "start": 33.258,
+  "end": 33.327,
+  "segment": "bouncy",
+  "keyword": false
+ },
+ {
+  "word": "have",
+  "display": "have",
+  "start": 33.362,
+  "end": 33.478,
+  "segment": "bouncy",
+  "keyword": false
+ },
+ {
+  "word": "noticed",
+  "display": "noticed",
+  "start": 33.536,
+  "end": 33.896,
+  "segment": "bouncy",
+  "keyword": true
+ },
+ {
+  "word": "it?",
+  "display": "it?",
+  "start": 33.954,
+  "end": 34.151,
+  "segment": "bouncy",
+  "keyword": false
+ }
+]

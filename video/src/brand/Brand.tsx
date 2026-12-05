@@ -333,7 +333,7 @@ export const OutroSmash: React.FC = () => {
 };
 
 /** Outro 2 – "next week's AI is loading…" progress bar that maxes out. */
-export const OutroLoading: React.FC = () => {
+export const OutroLoading: React.FC<{ line?: string }> = ({ line = "NEXT WEEK'S AI NEWS LOADING…" }) => {
   const f = useCurrentFrame();
   const p = interpolate(f, [8, 120], [0, 1], { ...clamp, easing: Easing.inOut(Easing.cubic) });
   const glitch = f > 120;
@@ -343,7 +343,7 @@ export const OutroLoading: React.FC = () => {
         <div style={{ transform: "translateY(-260px)" }}><LogoLockup scale={0.62} tagline={false} /></div>
       </AbsoluteFill>
       <div style={{ position: "absolute", top: 1010, left: 110, right: 110 }}>
-        <div style={{ fontSize: 44, fontWeight: 800, color: C.muted, letterSpacing: 3, marginBottom: 20 }}>NEXT WEEK'S AI NEWS LOADING…</div>
+        <div style={{ fontSize: 44, fontWeight: 800, color: C.muted, letterSpacing: 3, marginBottom: 20 }}>{line}</div>
         <div style={{ height: 50, borderRadius: 25, background: "#ffffff14", overflow: "hidden" }}>
           <div style={{ width: `${p * 100}%`, height: 50, borderRadius: 25, background: GRAD, boxShadow: `0 0 30px ${C.cyan}` }} />
         </div>

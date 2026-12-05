@@ -9,6 +9,8 @@ import type { Beat } from "./types";
 const BEATS: Beat[] = (EP as { BEATS?: Beat[] }).BEATS ?? [];
 const SHOW: Show | undefined = (EP as { SHOW?: Show }).SHOW;
 const { WEEK_LABEL, SEG_COLOR } = EP;
+const NO_INTRO = !!(EP as { NO_INTRO?: boolean }).NO_INTRO;
+const OUTRO_LINE = (EP as { OUTRO_LINE?: string }).OUTRO_LINE;
 import { SceneTransition, TRANSITIONS, GlitchDefs, Shockwave, LightSweep, Particles, Overlay, useBeatPulse } from "./Effects";
 
 const segOf = (t: number) => [...WORDS].reverse().find((w) => w.start <= t + 0.01)?.segment ?? "hook";
@@ -136,18 +138,18 @@ const FadeIn: React.FC<{ frames: number; children: React.ReactNode }> = ({ frame
   return <AbsoluteFill style={{ opacity: interpolate(f, [0, frames], [0, 1], { extrapolateRight: "clamp" }) }}>{children}</AbsoluteFill>;
 };
 
-export const INTRO_FRAMES = INTRO_SEG; // 2 s – Intro B "Warp Speed"
+export const INTRO_FRAMES = NO_INTRO ? 0 : INTRO_SEG; // 2 s – Intro B "Warp Speed"
 export const OUTRO_FRAMES = BRAND_SEG; // 3 s – Outro 2 "Loading next week"
 const XFADE = 12;
 export const MAIN_FRAMES = Math.ceil(TOTAL_SEC * FPS);
 
 export const WeeklyShort: React.FC = () => (
   <AbsoluteFill style={{ background: C.bg }}>
-    <Sequence durationInFrames={INTRO_FRAMES} name="Intro"><IntroWarp /></Sequence>
+    {INTRO_FRAMES > 0 && <Sequence durationInFrames={INTRO_FRAMES} name="Intro"><IntroWarp /></Sequence>}
     <Sequence from={INTRO_FRAMES} durationInFrames={MAIN_FRAMES} name="Main">{SHOW ? <PresenterMain show={SHOW} /> : <Main />}</Sequence>
-    <Sequence from={INTRO_FRAMES + MAIN_FRAMES - XFADE} durationInFrames={OUTRO_FRAMES} name="Outro"><FadeIn frames={XFADE}><OutroLoading /></FadeIn></Sequence>
+    <Sequence from={INTRO_FRAMES + MAIN_FRAMES - XFADE} durationInFrames={OUTRO_FRAMES} name="Outro"><FadeIn frames={XFADE}><OutroLoading line={OUTRO_LINE} /></FadeIn></Sequence>
     {/* music runs under the news part and the outro */}
-    <Sequence from={INTRO_FRAMES - 12}><Audio src={staticFile("music.wav")} /></Sequence>
+    <Sequence from={Math.max(0, INTRO_FRAMES - 12)}><Audio src={staticFile("music.wav")} /></Sequence>
   </AbsoluteFill>
 );
 

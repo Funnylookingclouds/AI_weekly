@@ -1,0 +1,17 @@
+{
+  "id": "idea-01-petrock",
+  "language": "en",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "model_id": "eleven_multilingual_v2",
+  "speed": 1.1,
+  "voice_gap": 0.25,
+  "segments": [
+    {"id": "hook", "tts": "In 1975, a man sold ordinary rocks. In a box. For three ninety-five."},
+    {"id": "bar", "tts": "Gary Dahl was in a bar, listening to friends complain about their pets. His joke? The perfect pet is a rock. No food. No walks. No mess."},
+    {"id": "box", "tts": "So he packed beach stones in little boxes – with breathing holes – and wrote a training manual. Sit? Stay? Instantly."},
+    {"id": "sales", "tts": "In just a few months, about 1.5 million rocks were sold. Gary Dahl became a millionaire."},
+    {"id": "bouncy", "tts": "A rock made a millionaire! Crazy… or genius?", "voice_id": "fBD19tfE58bkETeiwUoC", "voice_settings": {"stability": 0.3, "style": 0.6}}
+  ],
+  "display_map": {"three": "", "ninetyfive": "$3.95"},
+  "keywords": ["1975", "rocks", "box", "ninetyfive", "bar", "pets", "perfect", "rock", "food", "walks", "mess", "breathing", "manual", "sit", "stay", "instantly", "1.5", "million", "millionaire", "crazy", "genius"]
+}
