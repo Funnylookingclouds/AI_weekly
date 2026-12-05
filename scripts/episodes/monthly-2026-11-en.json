@@ -1,0 +1,20 @@
+{
+ "id": "monthly-2026-11-en",
+ "language": "en",
+ "voice_id": "FGY2WhTYpPnrIDTdsKH5",
+ "model_id": "eleven_multilingual_v2",
+ "speed": 1.12,
+ "voice_gap": 0.25,
+ "voice_settings": {"stability": 0.32, "style": 0.6},
+ "segments": [
+  {"id": "hook", "voice_id": "FGY2WhTYpPnrIDTdsKH5", "tts": "November's biggest AI breakthroughs – counted down in under a minute."},
+  {"id": "n3", "voice_id": "TX3LPaxmHKxFdv7VOQHJ", "tts": "Number three: an AI read brain-tumor tissue slides and beat all eight specialists it was tested against – ninety-seven percent correct. A small conference test, not peer-reviewed yet."},
+  {"id": "n2", "voice_id": "wGkprrTXgBM5EC3Znt6U", "tts": "Number two: hidden heart failure. AI reading a single routine heart ultrasound found seventy-eight percent of cases. The standard clinical score? Forty-eight."},
+  {"id": "n1", "voice_id": "MKlLqCItoCkvdhrxgtLv", "tts": "Number one: the Riemann Hypothesis – a hundred-and-sixty-seven-year-old math mystery. A proof made with the AI Claude passed a full computer check, every single step. Human experts are still reading it."},
+  {"id": "n1", "voice_id": "MKlLqCItoCkvdhrxgtLv", "tts": "Computers agree. Humans? Still squinting."},
+  {"id": "loop", "voice_id": "SDARFhQygpPvpLh7Ad1B", "tts": "Tumors, hearts and prime numbers – all in one month."}
+ ],
+ "display_map": {"ninety-seven": "97", "seventy-eight": "78", "Forty-eight.": "48.", "hundred-and-sixty-seven-year-old": "167-year-old"},
+ "keywords": ["breakthroughs", "brain-tumor", "eight", "ninety-seven", "heart", "seventy-eight", "Forty-eight.", "Riemann", "Claude", "computer", "check", "reading", "Tumors", "hearts", "prime"],
+ "tail": 0.6
+}

@@ -1,0 +1,826 @@
+[
+ {
+  "word": "November's",
+  "display": "November's",
+  "start": 0.058,
+  "end": 0.511,
+  "segment": "hook",
+  "keyword": false
+ },
+ {
+  "word": "biggest",
+  "display": "biggest",
+  "start": 0.557,
+  "end": 0.859,
+  "segment": "hook",
+  "keyword": false
+ },
+ {
+  "word": "AI",
+  "display": "AI",
+  "start": 0.906,
+  "end": 1.126,
+  "segment": "hook",
+  "keyword": false
+ },
+ {
+  "word": "breakthroughs",
+  "display": "breakthroughs",
+  "start": 1.173,
+  "end": 1.672,
+  "segment": "hook",
+  "keyword": true
+ },
+ {
+  "word": "counted",
+  "display": "counted",
+  "start": 1.904,
+  "end": 2.194,
+  "segment": "hook",
+  "keyword": false
+ },
+ {
+  "word": "down",
+  "display": "down",
+  "start": 2.218,
+  "end": 2.415,
+  "segment": "hook",
+  "keyword": false
+ },
+ {
+  "word": "in",
+  "display": "in",
+  "start": 2.473,
+  "end": 2.566,
+  "segment": "hook",
+  "keyword": false
+ },
+ {
+  "word": "under",
+  "display": "under",
+  "start": 2.624,
+  "end": 2.821,
+  "segment": "hook",
+  "keyword": false
+ },
+ {
+  "word": "a",
+  "display": "a",
+  "start": 2.868,
+  "end": 2.891,
+  "segment": "hook",
+  "keyword": false
+ },
+ {
+  "word": "minute.",
+  "display": "minute.",
+  "start": 2.937,
+  "end": 3.228,
+  "segment": "hook",
+  "keyword": false
+ },
+ {
+  "word": "Number",
+  "display": "Number",
+  "start": 3.686,
+  "end": 3.907,
+  "segment": "n3",
+  "keyword": false
+ },
+ {
+  "word": "three:",
+  "display": "three:",
+  "start": 3.965,
+  "end": 4.406,
+  "segment": "n3",
+  "keyword": false
+ },
+ {
+  "word": "an",
+  "display": "an",
+  "start": 4.65,
+  "end": 4.743,
+  "segment": "n3",
+  "keyword": false
+ },
+ {
+  "word": "AI",
+  "display": "AI",
+  "start": 4.813,
+  "end": 5.103,
+  "segment": "n3",
+  "keyword": false
+ },
+ {
+  "word": "read",
+  "display": "read",
+  "start": 5.184,
+  "end": 5.347,
+  "segment": "n3",
+  "keyword": false
+ },
+ {
+  "word": "brain-tumor",
+  "display": "brain-tumor",
+  "start": 5.393,
+  "end": 5.939,
+  "segment": "n3",
+  "keyword": false
+ },
+ {
+  "word": "tissue",
+  "display": "tissue",
+  "start": 5.985,
+  "end": 6.264,
+  "segment": "n3",
+  "keyword": false
+ },
+ {
+  "word": "slides",
+  "display": "slides",
+  "start": 6.287,
+  "end": 6.659,
+  "segment": "n3",
+  "keyword": false
+ },
+ {
+  "word": "and",
+  "display": "and",
+  "start": 6.693,
+  "end": 6.798,
+  "segment": "n3",
+  "keyword": false
+ },
+ {
+  "word": "beat",
+  "display": "beat",
+  "start": 6.879,
+  "end": 7.053,
+  "segment": "n3",
+  "keyword": false
+ },
+ {
+  "word": "all",
+  "display": "all",
+  "start": 7.123,
+  "end": 7.32,
+  "segment": "n3",
+  "keyword": false
+ },
+ {
+  "word": "eight",
+  "display": "eight",
+  "start": 7.378,
+  "end": 7.553,
+  "segment": "n3",
+  "keyword": true
+ },
+ {
+  "word": "specialists",
+  "display": "specialists",
+  "start": 7.599,
+  "end": 8.121,
+  "segment": "n3",
+  "keyword": true
+ },
+ {
+  "word": "it",
+  "display": "it",
+  "start": 8.156,
+  "end": 8.203,
+  "segment": "n3",
+  "keyword": false
+ },
+ {
+  "word": "was",
+  "display": "was",
+  "start": 8.238,
+  "end": 8.319,
+  "segment": "n3",
+  "keyword": false
+ },
+ {
+  "word": "tested",
+  "display": "tested",
+  "start": 8.377,
+  "end": 8.656,
+  "segment": "n3",
+  "keyword": false
+ },
+ {
+  "word": "against",
+  "display": "against",
+  "start": 8.679,
+  "end": 8.969,
+  "segment": "n3",
+  "keyword": false
+ },
+ {
+  "word": "ninety-seven",
+  "display": "97",
+  "start": 9.538,
+  "end": 9.991,
+  "segment": "n3",
+  "keyword": true
+ },
+ {
+  "word": "percent",
+  "display": "percent",
+  "start": 10.037,
+  "end": 10.304,
+  "segment": "n3",
+  "keyword": true
+ },
+ {
+  "word": "correct.",
+  "display": "correct.",
+  "start": 10.351,
+  "end": 10.803,
+  "segment": "n3",
+  "keyword": false
+ },
+ {
+  "word": "A",
+  "display": "A",
+  "start": 11.337,
+  "end": 11.395,
+  "segment": "n3",
+  "keyword": false
+ },
+ {
+  "word": "small",
+  "display": "small",
+  "start": 11.465,
+  "end": 11.697,
+  "segment": "n3",
+  "keyword": false
+ },
+ {
+  "word": "conference",
+  "display": "conference",
+  "start": 11.755,
+  "end": 12.139,
+  "segment": "n3",
+  "keyword": false
+ },
+ {
+  "word": "test,",
+  "display": "test,",
+  "start": 12.162,
+  "end": 12.475,
+  "segment": "n3",
+  "keyword": false
+ },
+ {
+  "word": "not",
+  "display": "not",
+  "start": 12.522,
+  "end": 12.673,
+  "segment": "n3",
+  "keyword": false
+ },
+ {
+  "word": "peer-reviewed",
+  "display": "peer-reviewed",
+  "start": 12.719,
+  "end": 13.276,
+  "segment": "n3",
+  "keyword": false
+ },
+ {
+  "word": "yet.",
+  "display": "yet.",
+  "start": 13.311,
+  "end": 13.567,
+  "segment": "n3",
+  "keyword": false
+ },
+ {
+  "word": "Number",
+  "display": "Number",
+  "start": 14.014,
+  "end": 14.223,
+  "segment": "n2",
+  "keyword": false
+ },
+ {
+  "word": "two:",
+  "display": "two:",
+  "start": 14.27,
+  "end": 14.548,
+  "segment": "n2",
+  "keyword": false
+ },
+ {
+  "word": "hidden",
+  "display": "hidden",
+  "start": 14.595,
+  "end": 14.85,
+  "segment": "n2",
+  "keyword": false
+ },
+ {
+  "word": "heart",
+  "display": "heart",
+  "start": 14.908,
+  "end": 15.117,
+  "segment": "n2",
+  "keyword": true
+ },
+ {
+  "word": "failure.",
+  "display": "failure.",
+  "start": 15.303,
+  "end": 15.826,
+  "segment": "n2",
+  "keyword": false
+ },
+ {
+  "word": "AI",
+  "display": "AI",
+  "start": 16.162,
+  "end": 16.429,
+  "segment": "n2",
+  "keyword": false
+ },
+ {
+  "word": "reading",
+  "display": "reading",
+  "start": 16.487,
+  "end": 16.72,
+  "segment": "n2",
+  "keyword": true
+ },
+ {
+  "word": "a",
+  "display": "a",
+  "start": 16.766,
+  "end": 16.789,
+  "segment": "n2",
+  "keyword": false
+ },
+ {
+  "word": "single",
+  "display": "single",
+  "start": 16.836,
+  "end": 17.103,
+  "segment": "n2",
+  "keyword": false
+ },
+ {
+  "word": "routine",
+  "display": "routine",
+  "start": 17.149,
+  "end": 17.486,
+  "segment": "n2",
+  "keyword": false
+ },
+ {
+  "word": "heart",
+  "display": "heart",
+  "start": 17.544,
+  "end": 17.73,
+  "segment": "n2",
+  "keyword": true
+ },
+ {
+  "word": "ultrasound",
+  "display": "ultrasound",
+  "start": 17.788,
+  "end": 18.496,
+  "segment": "n2",
+  "keyword": true
+ },
+ {
+  "word": "found",
+  "display": "found",
+  "start": 18.786,
+  "end": 19.053,
+  "segment": "n2",
+  "keyword": false
+ },
+ {
+  "word": "seventy-eight",
+  "display": "78",
+  "start": 19.239,
+  "end": 19.796,
+  "segment": "n2",
+  "keyword": true
+ },
+ {
+  "word": "percent",
+  "display": "percent",
+  "start": 19.831,
+  "end": 20.11,
+  "segment": "n2",
+  "keyword": true
+ },
+ {
+  "word": "of",
+  "display": "of",
+  "start": 20.145,
+  "end": 20.191,
+  "segment": "n2",
+  "keyword": false
+ },
+ {
+  "word": "cases.",
+  "display": "cases.",
+  "start": 20.237,
+  "end": 20.934,
+  "segment": "n2",
+  "keyword": false
+ },
+ {
+  "word": "The",
+  "display": "The",
+  "start": 21.468,
+  "end": 21.596,
+  "segment": "n2",
+  "keyword": false
+ },
+ {
+  "word": "standard",
+  "display": "standard",
+  "start": 21.654,
+  "end": 22.06,
+  "segment": "n2",
+  "keyword": false
+ },
+ {
+  "word": "clinical",
+  "display": "clinical",
+  "start": 22.118,
+  "end": 22.478,
+  "segment": "n2",
+  "keyword": false
+ },
+ {
+  "word": "score?",
+  "display": "score?",
+  "start": 22.525,
+  "end": 23.001,
+  "segment": "n2",
+  "keyword": false
+ },
+ {
+  "word": "Forty-eight.",
+  "display": "48.",
+  "start": 23.535,
+  "end": 24.289,
+  "segment": "n2",
+  "keyword": true
+ },
+ {
+  "word": "Number",
+  "display": "Number",
+  "start": 24.666,
+  "end": 24.91,
+  "segment": "n1",
+  "keyword": false
+ },
+ {
+  "word": "one:",
+  "display": "one:",
+  "start": 24.992,
+  "end": 25.456,
+  "segment": "n1",
+  "keyword": false
+ },
+ {
+  "word": "the",
+  "display": "the",
+  "start": 25.479,
+  "end": 25.584,
+  "segment": "n1",
+  "keyword": false
+ },
+ {
+  "word": "Riemann",
+  "display": "Riemann",
+  "start": 25.653,
+  "end": 26.048,
+  "segment": "n1",
+  "keyword": true
+ },
+ {
+  "word": "Hypothesis",
+  "display": "Hypothesis",
+  "start": 26.118,
+  "end": 26.942,
+  "segment": "n1",
+  "keyword": false
+ },
+ {
+  "word": "a",
+  "display": "a",
+  "start": 27.395,
+  "end": 27.453,
+  "segment": "n1",
+  "keyword": false
+ },
+ {
+  "word": "hundred-and-sixty-seven-year-old",
+  "display": "167-year-old",
+  "start": 27.557,
+  "end": 29.183,
+  "segment": "n1",
+  "keyword": false
+ },
+ {
+  "word": "math",
+  "display": "math",
+  "start": 29.264,
+  "end": 29.577,
+  "segment": "n1",
+  "keyword": false
+ },
+ {
+  "word": "mystery.",
+  "display": "mystery.",
+  "start": 29.636,
+  "end": 30.239,
+  "segment": "n1",
+  "keyword": false
+ },
+ {
+  "word": "A",
+  "display": "A",
+  "start": 30.529,
+  "end": 30.588,
+  "segment": "n1",
+  "keyword": false
+ },
+ {
+  "word": "proof",
+  "display": "proof",
+  "start": 30.669,
+  "end": 30.959,
+  "segment": "n1",
+  "keyword": false
+ },
+ {
+  "word": "made",
+  "display": "made",
+  "start": 31.064,
+  "end": 31.307,
+  "segment": "n1",
+  "keyword": false
+ },
+ {
+  "word": "with",
+  "display": "with",
+  "start": 31.342,
+  "end": 31.481,
+  "segment": "n1",
+  "keyword": false
+ },
+ {
+  "word": "the",
+  "display": "the",
+  "start": 31.516,
+  "end": 31.598,
+  "segment": "n1",
+  "keyword": false
+ },
+ {
+  "word": "AI",
+  "display": "AI",
+  "start": 31.667,
+  "end": 32.016,
+  "segment": "n1",
+  "keyword": false
+ },
+ {
+  "word": "Claude",
+  "display": "Claude",
+  "start": 32.074,
+  "end": 32.445,
+  "segment": "n1",
+  "keyword": true
+ },
+ {
+  "word": "passed",
+  "display": "passed",
+  "start": 32.492,
+  "end": 32.793,
+  "segment": "n1",
+  "keyword": false
+ },
+ {
+  "word": "a",
+  "display": "a",
+  "start": 32.84,
+  "end": 32.863,
+  "segment": "n1",
+  "keyword": false
+ },
+ {
+  "word": "full",
+  "display": "full",
+  "start": 32.921,
+  "end": 33.153,
+  "segment": "n1",
+  "keyword": false
+ },
+ {
+  "word": "computer",
+  "display": "computer",
+  "start": 33.235,
+  "end": 33.757,
+  "segment": "n1",
+  "keyword": true
+ },
+ {
+  "word": "check,",
+  "display": "check,",
+  "start": 33.815,
+  "end": 34.233,
+  "segment": "n1",
+  "keyword": true
+ },
+ {
+  "word": "every",
+  "display": "every",
+  "start": 34.454,
+  "end": 34.779,
+  "segment": "n1",
+  "keyword": false
+ },
+ {
+  "word": "single",
+  "display": "single",
+  "start": 34.883,
+  "end": 35.313,
+  "segment": "n1",
+  "keyword": false
+ },
+ {
+  "word": "step.",
+  "display": "step.",
+  "start": 35.359,
+  "end": 35.928,
+  "segment": "n1",
+  "keyword": false
+ },
+ {
+  "word": "Human",
+  "display": "Human",
+  "start": 36.265,
+  "end": 36.613,
+  "segment": "n1",
+  "keyword": false
+ },
+ {
+  "word": "experts",
+  "display": "experts",
+  "start": 36.671,
+  "end": 37.089,
+  "segment": "n1",
+  "keyword": false
+ },
+ {
+  "word": "are",
+  "display": "are",
+  "start": 37.136,
+  "end": 37.263,
+  "segment": "n1",
+  "keyword": false
+ },
+ {
+  "word": "still",
+  "display": "still",
+  "start": 37.298,
+  "end": 37.53,
+  "segment": "n1",
+  "keyword": false
+ },
+ {
+  "word": "reading",
+  "display": "reading",
+  "start": 37.612,
+  "end": 37.89,
+  "segment": "n1",
+  "keyword": true
+ },
+ {
+  "word": "it.",
+  "display": "it.",
+  "start": 37.937,
+  "end": 38.192,
+  "segment": "n1",
+  "keyword": false
+ },
+ {
+  "word": "Computers",
+  "display": "Computers",
+  "start": 38.436,
+  "end": 38.912,
+  "segment": "n1",
+  "keyword": false
+ },
+ {
+  "word": "agree.",
+  "display": "agree.",
+  "start": 38.958,
+  "end": 39.585,
+  "segment": "n1",
+  "keyword": false
+ },
+ {
+  "word": "Humans?",
+  "display": "Humans?",
+  "start": 39.806,
+  "end": 40.526,
+  "segment": "n1",
+  "keyword": false
+ },
+ {
+  "word": "Still",
+  "display": "Still",
+  "start": 40.816,
+  "end": 41.153,
+  "segment": "n1",
+  "keyword": false
+ },
+ {
+  "word": "squinting.",
+  "display": "squinting.",
+  "start": 41.257,
+  "end": 41.965,
+  "segment": "n1",
+  "keyword": true
+ },
+ {
+  "word": "Tumors,",
+  "display": "Tumors,",
+  "start": 42.367,
+  "end": 42.959,
+  "segment": "loop",
+  "keyword": true
+ },
+ {
+  "word": "hearts",
+  "display": "hearts",
+  "start": 43.017,
+  "end": 43.423,
+  "segment": "loop",
+  "keyword": true
+ },
+ {
+  "word": "and",
+  "display": "and",
+  "start": 43.539,
+  "end": 43.725,
+  "segment": "loop",
+  "keyword": false
+ },
+ {
+  "word": "prime",
+  "display": "prime",
+  "start": 43.783,
+  "end": 44.143,
+  "segment": "loop",
+  "keyword": true
+ },
+ {
+  "word": "numbers",
+  "display": "numbers",
+  "start": 44.19,
+  "end": 44.573,
+  "segment": "loop",
+  "keyword": false
+ },
+ {
+  "word": "all",
+  "display": "all",
+  "start": 44.642,
+  "end": 44.921,
+  "segment": "loop",
+  "keyword": false
+ },
+ {
+  "word": "in",
+  "display": "in",
+  "start": 44.979,
+  "end": 45.049,
+  "segment": "loop",
+  "keyword": false
+ },
+ {
+  "word": "one",
+  "display": "one",
+  "start": 45.153,
+  "end": 45.443,
+  "segment": "loop",
+  "keyword": false
+ },
+ {
+  "word": "month.",
+  "display": "month.",
+  "start": 45.548,
+  "end": 45.989,
+  "segment": "loop",
+  "keyword": false
+ }
+]
