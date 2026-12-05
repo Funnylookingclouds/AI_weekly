@@ -27,3 +27,9 @@ Alla färdiga videor (Studio v3 / Comedy Club, poster-intro + outro med jingel).
 | # | Fil | Titel | Kort beskrivning | Längd |
 |---|---|---|---|---|
 | D1 | [AI_Bounce_Docs_1_The_History_of_AI.mp4](https://github.com/Funnylookingclouds/AI_weekly/releases/tag/doc-1-history-of-ai) | The History of AI… Explained by AI 🤖 | Rolig animerad dokumentär: 70 år av AI i 9 kapitel (Turing → ChatGPT) med gänget i nya 2.5D-loungen. | 8:07 |
+
+## Dumb Idea, Big Money (ink-wash Shorts)
+
+| # | Fil | Titel | Kort beskrivning | Längd |
+|---|---|---|---|---|
+| 1 | [dumb_1_pet-rock-ink.mp4](dumb_1_pet-rock-ink.mp4) | He Sold ROCKS for $3.95 and Became a Millionaire 🪨💰 | Pet Rock-historien (1975) i kinesisk tuschstil: Gary Dahls skämt i baren, stenar i kartong med andningshål, träningsmanual – ca 1,5 miljoner sålda. Bouncy: crazy or genius? | 36.6 s |
