@@ -5,7 +5,7 @@ import { C as T } from "../theme";
 import { CHARACTERS } from "../presenter/characters";
 import { word, seg, type Show } from "../presenter/Show";
 import { P, HAND, PaperCard, Title, Source, Hand, Stamp, InkHeart, useTwos, clamp } from "../presenter/kit";
-import { ComicBurst, VersusCard, ReplayOverlay } from "../presenter/banana";
+import { ComicBurst, VersusCard } from "../presenter/banana";
 import { Confetti } from "../presenter/Bouncy";
 import { FPS, BigText, Mark, Arrow, Dish, Rewind } from "./idea_kit";
 
@@ -75,8 +75,8 @@ const Back: React.FC = () => {
         <div style={{ fontSize: 120, fontWeight: 900 }}>1928</div>
       </div>
       <div style={{ position: "absolute", left: 340, top: 140 }}><Dish s={480} mould={interpolate(g, [m - 30, m + 10], [0, 1.4], clamp)} seed="b" /></div>
-      {g >= m && <Hand size={56} color={P.green} rot={-8} style={{ position: "absolute", left: 60, top: 470 }}>mould! 🤢</Hand>}
-      <ComicBurst text="EWW!" at={m + 4} x={180} y={600} size={0.6} color={P.green} />
+      {g >= m && <Hand size={56} color={P.green} rot={-8} style={{ position: "absolute", left: 40, top: 560 }}>mould! 🤢</Hand>}
+      <ComicBurst text="EWW!" at={m + 4} x={170} y={460} size={0.6} color={P.green} />
       <Source>{SRC}</Source>
     </PaperCard>
   );
@@ -106,13 +106,13 @@ const Z0 = word("back", "Around");
 const Zone: React.FC = () => {
   const g = useTwos();
   const gone = rel("back", "gone", Z0);
-  const clear = interpolate(g, [rel("back", "bacteria", Z0), gone + 10], [0, 1], clamp);
+  const clear = interpolate(g, [rel("back", "bacteria", Z0), gone + 10], [0, 0.9], clamp);
   return (
     <PaperCard seed="pn5" rot={1.2} tag={TAG}>
       <Title sub="around the mould…">The bacteria were GONE</Title>
-      <div style={{ position: "absolute", left: 180, top: 120 }}><Dish s={560} mould={1.4} clear={clear} dots={90} seed="z" /></div>
-      <div style={{ position: "absolute", left: 0, top: 0, width: 892, height: 692 }}><ReplayOverlay cx={480} cy={400} at={gone} /></div>
-      <Hand size={46} color={P.teal} style={{ position: "absolute", left: 20, top: 590 }}>clear zone = no germs</Hand>
+      <div style={{ position: "absolute", left: 340, top: 130 }}><Dish s={520} mould={1.4} clear={clear} dots={90} seed="z" /></div>
+      <ComicBurst text="POOF!" at={gone} x={180} y={520} size={0.55} color={P.teal} />
+      <Hand size={54} color={P.teal} rot={-4} style={{ position: "absolute", left: 20, top: 300, width: 300 }}>clear zone =<br />no germs!</Hand>
       <Source>{SRC}</Source>
     </PaperCard>
   );
@@ -127,7 +127,7 @@ const Killer: React.FC = () => {
     <PaperCard seed="pn6" rot={-1} tag={TAG}>
       <Title sub="the mould made a…">Germ killer!</Title>
       <div style={{ display: "flex", justifyContent: "center", marginTop: 26 }}>
-        <VersusCard w={840} h={360} left={<div style={{ fontSize: 120 }}>🍄</div>} right={<div style={{ fontSize: 120 }}>🦠</div>} leftLabel="mould" rightLabel="germs" />
+        <VersusCard w={840} h={360} left={<Dish s={220} mould={1.3} dots={0} seed="k" />} right={<div style={{ fontSize: 120 }}>🦠</div>} leftLabel="mould" rightLabel="germs" />
       </div>
       {g >= pen && <div style={{ position: "absolute", left: 0, right: 0, top: 470, display: "flex", justifyContent: "center" }}><Stamp at={pen} color={P.teal} rot={-4} size={96}>PENICILLIN</Stamp></div>}
       <ComicBurst text="ZAP!" at={rel("killer", "killer", G0)} x={640} y={170} size={0.65} />

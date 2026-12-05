@@ -29,7 +29,7 @@ const Hook: React.FC = () => {
       <BigText size={104}><Mark>$3.95…</Mark><br />FOR A ROCK?!</BigText>
       <div style={{ position: "absolute", left: 420, top: 300 }}>
         <div style={{ position: "absolute", left: 30, top: 60, opacity: g < box ? 1 : 0 }}><Rock s={300} eyes={false} /></div>
-        <div style={{ position: "absolute", left: 0, top: drop }}><PetBox s={340} label="PET ROCK" /></div>
+        <div style={{ position: "absolute", left: 0, top: drop, opacity: g >= box ? 1 : 0 }}><PetBox s={340} label="PET ROCK" /></div>
       </div>
       <div style={{ position: "absolute", left: 0, top: 0, width: 892, height: 692 }}>
         <Arrow d="M150 330 C170 470 280 540 410 470" w={892} h={692} at={4} head={[410, 470, -28]} />
@@ -37,7 +37,6 @@ const Hook: React.FC = () => {
       <div style={{ position: "absolute", left: 30, top: 470, transform: `rotate(-8deg) scale(${g >= price ? 1 : 0})` }}>
         <div style={{ padding: "12px 24px", background: P.mustard, border: `5px solid ${P.ink}`, borderRadius: 12, fontSize: 70, fontWeight: 900 }}>$3.95</div>
       </div>
-      <ComicBurst text="WHAT?!" at={price + 6} x={690} y={260} size={0.8} color={P.red} />
       <Hand size={46} style={{ position: "absolute", left: 30, top: 610 }}>1975 · ordinary rocks</Hand>
     </PaperCard>
   );
@@ -69,8 +68,8 @@ const Perfect: React.FC = () => {
   return (
     <PaperCard seed="pr2" rot={-1.5} tag={TAG}>
       <Title sub="the perfect pet?">The perfect pet</Title>
-      <div style={{ display: "flex", alignItems: "center", gap: 30, marginTop: 40 }}>
-        <div style={{ display: "flex", flexDirection: "column", gap: 34 }}>
+      <div style={{ display: "flex", alignItems: "center", gap: 30, marginTop: 90 }}>
+        <div style={{ display: "flex", flexDirection: "column", gap: 50 }}>
           <Tick at={rel("bar", "food", PP0)}>No food</Tick>
           <Tick at={rel("bar", "walks", PP0)}>No walks</Tick>
           <Tick at={rel("bar", "mess", PP0)}>No mess</Tick>
@@ -116,7 +115,7 @@ const Train: React.FC = () => {
       </div>
       <div style={{ position: "absolute", right: 30, top: 220 }}><Rock s={340} /></div>
       {g >= inst && <div style={{ position: "absolute", left: 40, bottom: 70 }}><Stamp at={inst} color={P.green} rot={-6} size={70}>OBEYS INSTANTLY</Stamp></div>}
-      <ComicBurst text="GOOD BOY!" at={inst + 8} x={640} y={170} size={0.75} />
+      <ComicBurst text="GOOD BOY!" at={inst + 8} x={690} y={110} size={0.6} />
       <Source>{SRC}</Source>
     </PaperCard>
   );
@@ -149,9 +148,9 @@ const Millionaire: React.FC = () => {
     <PaperCard seed="pr6" rot={-1.2} tag={TAG}>
       {g >= mil && <Audio src={staticFile("brand/ding.wav")} volume={0.5} />}
       <Title sub="the guy with the bar joke">Gary Dahl became…</Title>
-      <div style={{ display: "flex", justifyContent: "center", marginTop: 110 }}><Stamp at={mil} color={P.green} rot={-7} size={110}>A MILLIONAIRE</Stamp></div>
+      <div style={{ display: "flex", justifyContent: "center", marginTop: 110 }}><Stamp at={mil} color={P.green} rot={-7} size={84}>A MILLIONAIRE</Stamp></div>
       <MoneyRain at={mil} />
-      <ComicBurst text="KA-CHING!" at={mil + 4} x={660} y={520} size={0.8} />
+      <ComicBurst text="KA-CHING!" at={mil + 4} x={660} y={540} size={0.65} />
       <Source>{SRC}</Source>
     </PaperCard>
   );
@@ -167,8 +166,8 @@ const Verdict: React.FC = () => {
       <Title sub="you decide 👇">A rock made a millionaire</Title>
       <div style={{ display: "flex", justifyContent: "center", marginTop: 30 }}>
         <VersusCard w={840} h={440}
-          left={<div style={{ fontSize: 90, fontWeight: 900, color: P.red, transform: `scale(${g >= cr ? 1 : 0.3})`, opacity: g >= cr ? 1 : 0.3 }}>CRAZY?</div>}
-          right={<div style={{ fontSize: 86, fontWeight: 900, color: P.teal, transform: `scale(${g >= ge ? 1 : 0.3})`, opacity: g >= ge ? 1 : 0.3 }}>GENIUS?</div>}
+          left={<div style={{ fontSize: 66, fontWeight: 900, color: P.red, transform: `scale(${g >= cr ? 1 : 0.3})`, opacity: g >= cr ? 1 : 0.3 }}>CRAZY?</div>}
+          right={<div style={{ fontSize: 62, fontWeight: 900, color: P.teal, transform: `scale(${g >= ge ? 1 : 0.3})`, opacity: g >= ge ? 1 : 0.3 }}>GENIUS?</div>}
           leftLabel="🤪" rightLabel="🧠" />
       </div>
       <Confetti at={ge} n={40} />
