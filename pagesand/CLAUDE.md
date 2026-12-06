@@ -105,3 +105,10 @@ Write `pagesand/output/videos/<archive-name>.youtube.md` and paste it in the cha
 * **Series/playlists:** "Firsts", "Brands", "Moments", "Rise & Fall". Every end screen points to the next video in the same playlist.
 * **Track weekly** in `pagesand/docs/growth_log.md`: views, CTR (target > 6%), average view duration (target > 45% ≈ 3:40 on 8 min; Shorts > 80%), subscribers, top-3 videos and the lesson learned. Propose the next week's topics from this data.
 * **Topic backlog:** keep `pagesand/docs/topics.md` with ≥ 30 validated topics (demand/competition score, angle, hook line).
+
+## 9. Pipeline files (built for #1, reuse every week)
+* `pagesand/scripts/kokoro_tts.py <script.md> <voice-dir> <id> --speed 1.05` → voiceover + `scripts/episodes/<id>.words.json`/`.json` (chapters, segments). Years are spoken as years; German names get respellings (`SAY` map), so add new ones there.
+* `pagesand/scripts/make_audio.py video/public/pagesand <seconds>` → code-made music (-28 LUFS) + whoosh/flip/ding.
+* Remotion: `video/src/pagesand/` – `kit.tsx` (look, camera, tags, stamps, cards), `chars.tsx` (cast incl. `Riders`), `props.tsx` (sets/props), `scenes*.tsx` (scenes keyed to words via `useT().w(seg, word)`), `<Episode>.tsx` (scene list + captions + chapter cards + end screen), `Thumbs.tsx`.
+* Render: `pagesand/scripts/render.sh <Composition> temp/pagesand/<slug>_master.mp4` (≈ 12 min per 2000 frames). Check a contact sheet of stills (one per segment) before the full render.
+* Shorts: `pagesand/scripts/make_short.sh <master> <start> <end> "<TITLE>" "<line 2>" <out>`.
