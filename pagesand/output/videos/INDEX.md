@@ -18,3 +18,6 @@ Numbered per category in release order. Long episodes (> 100 MB) live in GitHub 
 | # | File | Notes |
 |---|---|---|
 | special 1 | `special_1_car-evolution-pilot.mp4` | Pilot v2, 3:47: "The Car – 250 years of mishaps". 9 styles: ink-wash → silent film → 50s cartoon → 70s psychedelic → 80s synthwave → 90s dance & glitter → Y2K desktop → Swiss motion → cinematic. 8 mishaps, 8 Kokoro voices, code-made era soundtracks. |
+| short 4 | `short_4_moose-test.mp4` | From the car-evolution pilot: 90s moose test + 2000s EV1/Tesla (0:51) |
+| short 5 | `short_5_free-seatbelt-oil-crisis.mp4` | From the pilot: 50s free seatbelt + 70s oil crisis (0:48) |
+| short 6 | `short_6_first-car-crash-1769.mp4` | From the pilot: cold open + ink-wash Cugnot & Bertha (0:45) |
