@@ -17,4 +17,4 @@ Numbered per category in release order. Long episodes (> 100 MB) live in GitHub 
 ## Specials
 | # | File | Notes |
 |---|---|---|
-| special 1 | `special_1_car-evolution-pilot.mp4` | Pilot 2:33: "The Car – 250 years of mishaps". Style ladder: ink-wash → silent film → 50s cartoon → 80s synthwave → Swiss motion → cinematic. 6 Kokoro narrators, code-made era soundtracks. |
+| special 1 | `special_1_car-evolution-pilot.mp4` | Pilot v2, 3:47: "The Car – 250 years of mishaps". 9 styles: ink-wash → silent film → 50s cartoon → 70s psychedelic → 80s synthwave → 90s dance & glitter → Y2K desktop → Swiss motion → cinematic. 8 mishaps, 8 Kokoro voices, code-made era soundtracks. |
