@@ -19,6 +19,7 @@ import { FirstCar, FC_DURATION } from "./pagesand/FirstCar";
 import { ThumbA, ThumbB } from "./pagesand/Thumbs";
 import { CarPilot, PILOT_DURATION } from "./pagesand/pilot/CarPilot";
 import { CarFull, PILOT_DURATION as CAR_FULL_DURATION } from "./pagesand/car/CarPilot";
+import { ThumbCarA, ThumbCarB } from "./pagesand/car/Thumbs";
 import { ChannelAvatar, ChannelBanner, ChannelWatermark } from "./brand/ChannelArt";
 
 const V = { fps: FPS, width: 1080, height: 1920 } as const;
@@ -31,6 +32,8 @@ export const Root: React.FC = () => (
     <Composition id="V4Proto" component={V4Proto} durationInFrames={V4_LEN} fps={60} width={1080} height={1920} />
     <Still id="PagesandThumbA" component={ThumbA} width={1280} height={720} />
     <Still id="PagesandThumbB" component={ThumbB} width={1280} height={720} />
+    <Still id="PagesandCarThumbA" component={ThumbCarA} width={1280} height={720} />
+    <Still id="PagesandCarThumbB" component={ThumbCarB} width={1280} height={720} />
     <Composition id="PagesandCarFull" component={CarFull} durationInFrames={CAR_FULL_DURATION} fps={30} width={1920} height={1080} />
       <Composition id="PagesandCarPilot" component={CarPilot} durationInFrames={PILOT_DURATION} fps={30} width={1920} height={1080} />
     <Composition id="PagesandFirstCar" component={FirstCar} durationInFrames={FC_DURATION} fps={30} width={1920} height={1080} />
