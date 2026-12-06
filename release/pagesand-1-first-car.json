@@ -1,0 +1,16 @@
+{
+ "tag": "pagesand-1-first-car",
+ "title": "Pagesand #1 \u2013 The First Car",
+ "target": "eff59d77c9274657f218db99e52c1da82bc03ade",
+ "notes": "**Pagesand #1 \u2013 The First Car** (story_1_first-car)\n\nFull 9-minute episode, 1920\u00d71080 \u00b7 30 fps \u00b7 H.264 + AAC, \u221214 LUFS.\nRecommended title: *The First Car Was a Disaster \u2013 Then His Wife Stole It*\n\n- Narrator: Kokoro `bm_george` (free, Apache-2.0)\n- Music and SFX made in code (no third-party audio)\n- Upload package (titles, description, chapters, tags, pinned comment): `pagesand/output/videos/story_1_first-car.youtube.md`\n- Captions: `story_1_first-car.srt` (attached here and in `pagesand/output/videos/`)\n- Thumbnails A/B: `pagesand/output/thumbs/`\n",
+ "files": [
+  "pagesand/output/videos/story_1_first-car.srt"
+ ],
+ "parts": {
+  "story_1_first-car.mp4": [
+   "release/parts/pagesand-1-first-car/story_1_first-car.mp4.part00",
+   "release/parts/pagesand-1-first-car/story_1_first-car.mp4.part01",
+   "release/parts/pagesand-1-first-car/story_1_first-car.mp4.part02"
+  ]
+ }
+}
