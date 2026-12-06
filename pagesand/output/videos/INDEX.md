@@ -13,3 +13,8 @@ Numbered per category in release order. Long episodes (> 100 MB) live in GitHub 
 | 1 | short_1_first-car-getaway.mp4 | story 1 | cold open 0:00–0:35 |
 | 2 | short_2_first-car-great-escape.mp4 | story 1 | ch 4, 5:45–6:40 |
 | 3 | short_3_red-flag-law.mp4 | story 1 | ch 1, 0:56–1:50 |
+
+## Specials
+| # | File | Notes |
+|---|---|---|
+| special 1 | `special_1_car-evolution-pilot.mp4` | Pilot 2:33: "The Car – 250 years of mishaps". Style ladder: ink-wash → silent film → 50s cartoon → 80s synthwave → Swiss motion → cinematic. 6 Kokoro narrators, code-made era soundtracks. |
