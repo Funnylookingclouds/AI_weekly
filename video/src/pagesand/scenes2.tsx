@@ -24,14 +24,13 @@ export const C3Specs: React.FC = () => {
   return (
     <Studio c1="#f6e7c4" c2="#dcc08a" seed={20}>
       <div style={{ position: "absolute", left: 600, top: 380, transform: `scale(1.1)` }}><Motorwagen a={f * 1.5} f={f} /></div>
-      <Pop at={w("ch3_01", "meet")} x={560} y={110}><div style={{ fontFamily: TITLE, fontSize: 70, color: C.ink }}>BENZ PATENT-MOTORWAGEN</div></Pop>
+      <Pop at={w("ch3_01", "meet")} x={960} y={90}><div style={{ transform: "translate(-50%,0)", whiteSpace: "nowrap", fontFamily: TITLE, fontSize: 62, color: C.ink }}>BENZ PATENT-MOTORWAGEN</div></Pop>
       <Tag at={w("ch3_01", "three")} x={1400} y={860} text="3 wheels" arrow={[-120, -100]} />
       <Tag at={w("ch3_01", "singlecylinder")} x={1620} y={360} text="1 cylinder" arrow={[-120, 60]} rot={4} />
       <Tag at={w("ch3_01", "quarters")} x={560} y={330} text="≈ 0.75 horsepower" arrow={[150, 110]} bg="#f7d6cf" />
       {horse && <SlideIn at={s("ch3_02")} x={40} y={560} dx={-500} dy={0}><Horse f={f} laugh={f > w("ch3_02", "replace") - 10} /></SlideIn>}
-      {horse && <Pop at={w("ch3_02", "less")} x={150} y={420}><div style={{ background: C.cream, border: `5px solid ${C.ink}`, padding: "6px 16px", fontFamily: HANDF, fontSize: 40, transform: "rotate(-6deg)" }}>spec sheet: 0.75 HP</div></Pop>}
       {horse && <Doodle at={w("ch3_02", "replace")} x={300} y={500} text="HA HA!" size={90} />}
-      {horse && <Stamp at={w("ch3_02", "replace") + 6} text="< 1 HORSE" x={1450} y={240} />}
+      {horse && <Stamp at={w("ch3_02", "replace") + 6} text="< 1 HORSE" x={1230} y={262} />}
     </Studio>
   );
 };
@@ -318,8 +317,8 @@ export const C4Brakes: React.FC = () => {
         <Pop at={w("ch4_09", "wooden")} x={250} y={110}><div style={{ background: C.cream, border: `5px solid ${C.ink}`, borderRadius: 12, padding: 12 }}><svg width={300} height={180}><rect x={40} y={60} width={220} height={60} rx={8} fill={C.brown2} stroke={C.ink} strokeWidth={5} /><path d="M60 120 l 30 -20 l 40 25 l 40 -30 l 40 22" stroke={C.ink} strokeWidth={4} fill="none" />{f > cob + 20 && <rect x={40} y={110} width={220} height={18} fill="#5b3d22" stroke={C.ink} strokeWidth={4} />}<text x={150} y={40} fontFamily={HANDF} fontSize={32} textAnchor="middle">{f > cob + 20 ? "wood + leather" : "wooden brake block"}</text></svg></div></Pop>
         {f > cob - 10 && <At x={1250} y={1000} s={0.95}><Person L={COBBLER} e="happy" arms="hammer" f={f} flip /></At>}
         <Doodle at={cob + 20} x={1050} y={520} text="tap tap" size={56} color={C.teal} />
-        <Pop at={w("ch4_09", "fifth")} x={960} y={140}><div style={{ transform: "translate(-50%,0)", fontFamily: TITLE, fontSize: 64, whiteSpace: "nowrap", color: C.ink }}>PROBLEM 5: BRAKES</div></Pop>
-        <Stamp at={w("ch4_09", "story")} text="THE STORY GOES…" x={760} y={330} size={50} color={C.teal} rot={-5} />
+        <Pop at={w("ch4_09", "fifth")} x={1040} y={140}><div style={{ transform: "translate(-50%,0)", fontFamily: TITLE, fontSize: 64, whiteSpace: "nowrap", color: C.ink }}>PROBLEM 5: BRAKES</div></Pop>
+        <Stamp at={w("ch4_09", "story")} text="THE STORY GOES…" x={700} y={390} size={50} color={C.teal} rot={-5} />
         <Tag at={w("ch4_09", "first")} x={1500} y={190} text="the first brake pads?" size={50} />
       </Layer>
     </Std>

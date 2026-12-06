@@ -80,7 +80,7 @@ export const C5Ford: React.FC = () => {
         <div style={{ position: "absolute", left: -100, top: 760, width: 2200, height: 70, background: "#555", border: `6px solid ${C.ink}`, backgroundImage: `repeating-linear-gradient(90deg, transparent 0 60px, #333 60px 66px)`, backgroundPositionX: f > line ? -(f * 6) % 66 : 0 }} />
         {[0, 1, 2, 3].map((i) => <div key={i} style={{ position: "absolute", left: (((f > line ? f * 3 : 0) + i * 560) % 2300) - 400, top: 450, transform: "scale(0.75)" }}><ModelT a={0} col={["#1f1b16", "#2f3a4a", "#1f1b16", "#3a2f2f"][i]} /></div>)}
         <At x={1720} y={1070} s={1.0}><Person L={FORD} e="happy" arms="point" f={f} flip /></At>
-        <Pop at={w("ch5_05", "ford")} x={1450} y={170}><div style={{ background: C.teal, color: C.cream, fontFamily: TITLE, fontSize: 50, padding: "4px 20px", border: `5px solid ${C.ink}` }}>HENRY FORD · 1913</div></Pop>
+        <Pop at={w("ch5_05", "ford")} x={1280} y={170}><div style={{ background: C.teal, color: C.cream, fontFamily: TITLE, fontSize: 50, padding: "4px 20px", border: `5px solid ${C.ink}` }}>HENRY FORD · 1913</div></Pop>
         <Pop at={w("ch5_05", "twelve")} x={160} y={120}><div style={{ background: C.cream, border: `6px solid ${C.ink}`, borderRadius: 16, padding: "10px 30px", boxShadow: `8px 8px 0 ${C.ink}` }}><div style={{ fontFamily: HANDF, fontSize: 44 }}>one chassis</div><div style={{ fontFamily: TITLE, fontSize: 110, color: t > 0.99 ? C.teal : C.red }}>{Math.floor(mins / 60)}h {String(mins % 60).padStart(2, "0")}m</div></div></Pop>
         <Tag at={w("ch5_05", "supercharged")} x={700} y={180} text="America: supercharged" size={50} />
       </Layer>

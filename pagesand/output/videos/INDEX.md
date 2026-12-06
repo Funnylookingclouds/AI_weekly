@@ -1,0 +1,15 @@
+# Pagesand – video archive
+
+Numbered per category in release order. Long episodes (> 100 MB) live in GitHub Releases; Shorts are committed here.
+
+## Stories (long-form, 16:9, ~9 min)
+| # | File | Topic | Release | Publish |
+|---|------|-------|---------|---------|
+| 1 | story_1_first-car.mp4 | The First Car (Bertha Benz, 1888) | [pagesand-1-first-car](https://github.com/Funnylookingclouds/AI_weekly/releases/tag/pagesand-1-first-car) | Sat 12 Dec 2026 |
+
+## Shorts (9:16, ≤ 60 s, cut from the stories)
+| # | File | From | Clip |
+|---|------|------|------|
+| 1 | short_1_first-car-getaway.mp4 | story 1 | cold open 0:00–0:35 |
+| 2 | short_2_first-car-great-escape.mp4 | story 1 | ch 4, 5:45–6:40 |
+| 3 | short_3_red-flag-law.mp4 | story 1 | ch 1, 0:56–1:50 |
