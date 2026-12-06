@@ -19,12 +19,18 @@ import "@fontsource/cinzel/700.css";
 import "@fontsource/caveat-brush/400.css";
 import "@fontsource/vt323/400.css";
 import "@fontsource/alfa-slab-one/400.css";
+import "@fontsource/shrikhand/400.css";
+import "@fontsource/bungee/400.css";
+import "@fontsource/nunito/700.css";
+import "@fontsource/nunito/900.css";
+import "@fontsource/press-start-2p/400.css";
 
 export const FPS = 30, W = 1920, H = 1080;
 export const F = {
   brush: "'Caveat Brush', cursive", fell: "'IM Fell English', serif", lime: "Limelight, serif", fred: "Fredoka, sans-serif",
   paci: "Pacifico, cursive", mono: "Monoton, sans-serif", orb: "Orbitron, sans-serif", grot: "'Space Grotesk', sans-serif",
   cin: "Cinzel, serif", vt: "VT323, monospace", slab: "'Alfa Slab One', serif",
+  groovy: "Shrikhand, cursive", bungee: "Bungee, sans-serif", aero: "Nunito, sans-serif", pixel: "'Press Start 2P', monospace",
 };
 export { Easing };
 export const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
@@ -46,7 +52,7 @@ export const wf = (seg: string, prefix: string, nth = 0) => {
   return Math.round(hits[nth].start * FPS);
 };
 export const sf = (seg: string) => Math.round(META.segments.find((s) => s.id === seg)!.start * FPS);
-export const ERA_IDS = ["cold", "ink", "silent", "fifties", "eighties", "today", "end"] as const;
+export const ERA_IDS = ["cold", "ink", "silent", "fifties", "seventies", "eighties", "nineties", "y2k", "today", "end"] as const;
 export type EraId = typeof ERA_IDS[number];
 export const TRANS = 27; // transition frames before an era's first word
 export const chap = (id: EraId) => META.chapters.find((c) => c.id === id)!;
@@ -94,5 +100,8 @@ export const MISHAPS = () => [
   { n: 2, at: wf("silent_01", "speeding"), what: "SPEEDING", era: "silent" as EraId },
   { n: 3, at: wf("silent_02", "break"), what: "THE CRANK", era: "silent" as EraId },
   { n: 4, at: wf("fifties_01", "seatbelt"), what: "NO BELTS", era: "fifties" as EraId },
-  { n: 5, at: wf("eighties_01", "mishap"), what: "BANKRUPT", era: "eighties" as EraId },
+  { n: 5, at: wf("seventies_01", "mishap"), what: "NO FUEL", era: "seventies" as EraId },
+  { n: 6, at: wf("eighties_01", "mishap"), what: "BANKRUPT", era: "eighties" as EraId },
+  { n: 7, at: wf("nineties_01", "mishap"), what: "THE MOOSE", era: "nineties" as EraId },
+  { n: 8, at: wf("y2k_01", "mishap"), what: "CRUSHED", era: "y2k" as EraId },
 ];

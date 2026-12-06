@@ -1,9 +1,9 @@
 # PILOT – "From 4 km/h to 412: The Car's Wild Evolution" (style-shift format test)
 
 Format test for the new Pagesand look: the visual style, light, narrator and music change with every era.
-Ink wash → silent film → 1950s cartoon → 80s anime/VHS → modern motion graphics → cinematic.
+Ink wash → silent film → 1950s cartoon → 70s psychedelic → 80s synthwave/VHS → 90s dance & glitter → Y2K internet → modern motion graphics → cinematic.
 
-Keywords: cugnot, wall, bertha, pharmacy, speeding, ticket, crank, arm, starter, ford, minutes, seatbelt, bohlin, free, million, delorean, bankrupt, mishap, horsepower, billion, crash, brake
+Keywords: cugnot, wall, bertha, pharmacy, speeding, ticket, crank, arm, starter, ford, minutes, seatbelt, bohlin, free, million, oil, fuel, queued, delorean, bankrupt, moose, sweden, tips, stability, crushed, tesla, roadster, mishap, horsepower, billion, crash, brake
 
 ---
 
@@ -31,9 +31,21 @@ By the nineteen fifties, cars had tail fins, chrome and enormous engines. What t
 
 In 1959, Volvo engineer Nils Bohlin introduced the three-point belt. And Volvo let every carmaker use the design, for free. Volvo estimates it has saved more than a million lives.
 
+## SEVENTIES – PEACE, LOVE AND NO FUEL {id=seventies voice=am_puck speed=1.05 gap=1.2}
+
+Then came the seventies. Flower power. Peace signs. Vans painted like rainbows. And in 1973… the oil ran out. Well, almost. Oil prices quadrupled in months. Drivers queued for hours just to buy fuel. Mishap number five. Suddenly, big thirsty cars looked silly, and small, efficient cars took over the roads.
+
 ## EIGHTIES – THE FUTURE ARRIVES {id=eighties voice=af_bella speed=1.08 gap=1.2}
 
-1981. The future arrives with gull-wing doors and a stainless steel body. The DeLorean! About a hundred and thirty horsepower. Then the company went bankrupt after roughly nine thousand cars. Mishap number five.
+1981. The future arrives with gull-wing doors and a stainless steel body. The DeLorean! About a hundred and thirty horsepower. Then the company went bankrupt after roughly nine thousand cars. Mishap number six.
+
+## NINETIES – THE MOOSE TEST {id=nineties voice=bf_emma speed=1.08 gap=1.2}
+
+Nineties! Airbags, CD players… and one very embarrassing day in Sweden. October 1997. A Swedish car magazine swerves a brand-new Mercedes A-Class around an imaginary moose. And it tips over. Mishap number seven. Mercedes recalled the cars and added electronic stability control. Today, that system is required on new cars in Europe and the US.
+
+## TWO-THOUSANDS – ELECTRIC, TAKE TWO {id=y2k voice=af_sarah speed=1.05 gap=1.2}
+
+Then, the two-thousands. Everything went online. Electric cars should have, too. But GM had already taken its electric EV1 back from drivers… and crushed almost all of them. Mishap number eight. Then, in 2008, a small startup called Tesla launched the Roadster, an electric sports car powered by laptop-style batteries. Electric was back.
 
 ## TODAY – THEN VERSUS NOW {id=today voice=am_fenrir speed=1.14 gap=1.4}
 
@@ -45,4 +57,4 @@ Two hundred and fifty years ago, a car crashed into a wall at walking pace. Toda
 
 ---
 
-Notes: ⚠ Cugnot wall crash = legend (labelled). Arnold: policeman on a bicycle (Guinness / Historic UK). Byron Carter crank story not told (dates disputed). Seatbelt lives = Volvo's estimate (said as such). DeLorean ≈ 9,000 built (8,500–9,000), 130 hp, bankrupt Oct 1982. Hypercar = Rimac Nevera, 1,914 hp, 412 km/h (2022).
+Notes: ⚠ Cugnot wall crash = legend (labelled). Arnold: policeman on a bicycle (Guinness / Historic UK). Byron Carter crank story not told (dates disputed). Seatbelt lives = Volvo's estimate (said as such). DeLorean ≈ 9,000 built (8,500–9,000), 130 hp, bankrupt Oct 1982. Oil 1973: ~$3 → ~$12/barrel (History.com, Fortune). Elk test: Teknikens Värld 21 Oct 1997, recall + ESP standard on A-Class (Mercedes, Fleet News); ESC mandatory new cars US (2012) / EU (2014). EV1: leased from 1996, recalled & crushed, ~40 survive (NPR, Smithsonian). Tesla Roadster deliveries 2008, 18650 Li-ion cells. Hypercar = Rimac Nevera, 1,914 hp, 412 km/h (2022).

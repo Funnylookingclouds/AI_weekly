@@ -171,8 +171,66 @@ def era_end(d):  # cinematic: low string pad swell + sparse piano + final hit
     add(out, boom, max(0, d - 4.2), 0.9)
     return reverb(out, ((0.07, .4), (0.13, .3), (0.21, .25), (0.34, .18), (0.55, .1)))
 
+def rhodes(f, d=1.2, v=1.0):
+    t = T(d); return (np.sin(2 * np.pi * f * t + 1.2 * np.sin(2 * np.pi * f * 14 * t) * np.exp(-t * 8)) * env_ad(t, 0.003, 2.2)) * v
+def clap(v=1.0): return sum(np.roll(noise_hit(0.2, 900, 6000, 22, v), int(SR * k)) for k in (0, 0.008, 0.017)) / 2
+def era_seventies(d):  # funk 100 bpm: wah guitar, clavinet-ish stabs, rhodes, syncopated drums, slap bass
+    out = np.zeros(int(SR * d)); b = 60 / 100; prog = [(40, [52, 55, 59, 62]), (45, [57, 60, 64, 67])]
+    t, i = 0, 0
+    while t < d:
+        root, ch = prog[(i // 2) % 2]
+        for k in range(16):
+            tb = t + k * b / 4
+            if k in (0, 6, 10): add(out, kick(0.3, 0.9), tb)
+            if k in (4, 12): add(out, snare(0.55), tb)
+            add(out, hat(0.1 + 0.08 * (k % 2 == 0), 0.04), tb)
+            if k in (0, 3, 6, 8, 11, 14):
+                bn = root - 12 + (12 if k in (3, 11) else 0) + (7 if k == 14 else 0)
+                add(out, bass_pluck(mtof(bn), 0.22, 0.75), tb)
+            if k % 2 == 1:  # wah guitar: muted saw chord through a moving bandpass
+                tt = T(b / 4 * 0.8); x = sum(saw(mtof(c), tt, 0.003) for c in ch[1:]) / 3
+                lo = 500 + 1400 * (0.5 + 0.5 * np.sin(2 * np.pi * (tb / (2 * b))))
+                add(out, bp(x, lo, lo * 2.2) * env_ad(tt, 0.002, 18), tb, 0.55)
+        for c in ch: add(out, rhodes(mtof(c), 2 * b, 0.12), t)
+        if i % 2: [add(out, rhodes(mtof(c + 12), 0.5, 0.1), t + 2.5 * b) for c in ch[:2]]
+        t += 4 * b; i += 1
+    return reverb(out)
+def era_nineties(d):  # eurodance 140: 4-on-floor, offbeat octave bass, piano house stabs, claps, sparkle arps
+    out = np.zeros(int(SR * d)); b = 60 / 140; prog = [(45, [57, 60, 64]), (41, [57, 60, 65]), (43, [55, 59, 62]), (40, [56, 59, 64])]
+    t, i = 0, 0
+    while t < d:
+        root, ch = prog[i % 4]
+        add(out, pad_saw([mtof(c + 12) for c in ch], 4 * b, 2600, 0.01, 0.1), t, 0.18)
+        for k in range(4):
+            tb = t + k * b; add(out, kick(0.28, 1.0), tb)
+            if k % 2: add(out, clap(0.6), tb)
+            tt = T(b * 0.45); add(out, lp(saw(mtof(root - 12), tt, 0.006) + saw(mtof(root), tt), 1400) * env_ad(tt, 0.002, 7), tb + b / 2, 0.4)
+            add(out, hat(0.22, 0.05), tb + b / 2)
+        for k in (0, 1.5, 3, 3.5 if i % 2 else 2.5):
+            [add(out, piano(mtof(c + 12), 0.35, 0.33), t + k * b) for c in ch]
+        for k in range(8):
+            add(out, vibes(mtof(ch[k % 3] + 24 + (12 if k == 7 else 0)), 0.3, 0.08), t + k * b / 2 + b / 4)
+        t += 4 * b; i += 1
+    return reverb(out, ((0.05, .25), (0.11, .18), (0.19, .1)))
+def era_y2k(d):  # chill electronic 92 bpm: glassy bells, warm pad, soft beat, bubbly bass
+    out = np.zeros(int(SR * d)); b = 60 / 92; prog = [(48, [60, 64, 67, 71]), (45, [57, 60, 64, 67]), (41, [57, 60, 65, 69]), (43, [55, 59, 62, 67])]
+    t, i = 0, 0
+    while t < d:
+        root, ch = prog[i % 4]
+        add(out, pad_saw([mtof(c) for c in ch], 4 * b + 0.3, 1500, 0.006, 0.5), t, 0.3)
+        for k in range(4):
+            tb = t + k * b
+            if k in (0, 2): add(out, kick(0.3, 0.7), tb)
+            if k in (1, 3): add(out, snare(0.3), tb)
+            add(out, hat(0.08), tb + b / 2)
+            add(out, bass_pluck(mtof(root - 12 + (7 if k == 3 else 0)), 0.5, 0.6), tb)
+        for k, n in enumerate([ch[3] + 12, ch[1] + 12, ch[2] + 12, ch[0] + 24, ch[2] + 12, ch[1] + 12]):
+            add(out, vibes(mtof(n), 1.4, 0.16), t + k * b * 0.66)
+        t += 4 * b; i += 1
+    return reverb(out, ((0.09, .3), (0.17, .22), (0.29, .15), (0.43, .08)))
+
 ERAS = {"cold": (era_cold, -24), "ink": (era_ink, -27), "silent": (era_silent, -27), "fifties": (era_fifties, -27),
-        "eighties": (era_eighties, -25.5), "today": (era_today, -25.5), "end": (era_end, -26)}
+        "seventies": (era_seventies, -26), "eighties": (era_eighties, -25.5), "nineties": (era_nineties, -25.5), "y2k": (era_y2k, -26), "today": (era_today, -25.5), "end": (era_end, -26)}
 
 # ---------------------------------------------------------------- sfx
 def sfx():
@@ -193,6 +251,16 @@ def sfx():
     S["tick"] = noise_hit(0.04, 2500, 9000, 120, 0.8)
     t = T(2.5); S["riser"] = bp(rng.standard_normal(len(t)), 800, 6000) * (t / t[-1]) ** 2 * 0.6 + saw(110 * 2 ** (t / t[-1] * 2), t) * (t / t[-1]) ** 2 * 0.15
     t = T(1.5); S["ding"] = (np.sin(2 * np.pi * mtof(84) * t) + 0.5 * np.sin(2 * np.pi * mtof(84) * 2.76 * t)) * np.exp(-t * 3) * 0.6
+    t = T(0.9); S["bloop"] = np.sin(2 * np.pi * (300 + 500 * np.sin(np.pi * t / t[-1])) * t) * np.sin(np.pi * t / t[-1]) * 0.7
+    S["sparkle"] = np.zeros(int(SR * 1.4))
+    for k in range(14): add(S["sparkle"], vibes(mtof(96 + [0, 4, 7, 12, 16][k % 5] - (k % 3) * 2), 0.5, 0.5), k * 0.06)
+    S["startup"] = np.zeros(int(SR * 3.0))
+    for k, (ch, at) in enumerate([([63, 70, 75], 0), ([66, 70, 73, 78], 0.45), ([68, 75, 80, 84], 1.0)]):
+        add(S["startup"], pad_saw([mtof(c) for c in ch], 2.2 - at, 2400, 0.005, 0.05), at, 0.6); [add(S["startup"], vibes(mtof(c + 12), 1.5, 0.3), at) for c in ch]
+    t = T(1.6); S["dialup"] = (np.sin(2 * np.pi * (1200 + 900 * (t * 7 % 1)) * t) * (t < 0.6) * 0.4 + bp(rng.standard_normal(len(t)), 1500, 4000) * (t >= 0.6) * 0.5
+                              + np.sin(2 * np.pi * 2100 * t) * ((t * 9 % 1) > 0.5) * (t >= 0.9) * 0.3)
+    t = T(1.0); S["crunch"] = lp(rng.standard_normal(len(t)), 1800) * (rng.random(len(t)) > 0.7) * np.exp(-t * 3) + np.sin(2 * np.pi * (50 + 30 * np.exp(-t * 6)) * t) * np.exp(-t * 3) * 0.8
+    t = T(0.6); S["tipover"] = np.sin(2 * np.pi * (80 + 40 * np.exp(-t * 9)) * t) * np.exp(-t * 6) + noise_hit(0.6, 300, 5000, 9, 0.8)
     return S
 
 def main():

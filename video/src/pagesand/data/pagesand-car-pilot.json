@@ -29,25 +29,46 @@
    "end": 101.925
   },
   {
+   "id": "seventies",
+   "title": "SEVENTIES \u2013 PEACE, LOVE AND NO FUEL",
+   "start": 103.325,
+   "voice": "am_puck",
+   "end": 125.699
+  },
+  {
    "id": "eighties",
    "title": "EIGHTIES \u2013 THE FUTURE ARRIVES",
-   "start": 103.325,
+   "start": 126.899,
    "voice": "af_bella",
-   "end": 117.976
+   "end": 141.55
+  },
+  {
+   "id": "nineties",
+   "title": "NINETIES \u2013 THE MOOSE TEST",
+   "start": 142.75,
+   "voice": "bf_emma",
+   "end": 166.959
+  },
+  {
+   "id": "y2k",
+   "title": "TWO-THOUSANDS \u2013 ELECTRIC, TAKE TWO",
+   "start": 168.159,
+   "voice": "af_sarah",
+   "end": 191.855
   },
   {
    "id": "today",
    "title": "TODAY \u2013 THEN VERSUS NOW",
-   "start": 119.176,
+   "start": 193.055,
    "voice": "am_fenrir",
-   "end": 133.699
+   "end": 207.579
   },
   {
    "id": "end",
    "title": "ENDING",
-   "start": 135.099,
+   "start": 208.979,
    "voice": "bm_george",
-   "end": 147.98
+   "end": 221.859
   }
  ],
  "segments": [
@@ -100,25 +121,43 @@
    "text": "In 1959, Volvo engineer Nils Bohlin introduced the three-point belt. And Volvo let every carmaker use the design, for free. Volvo estimates it has saved more than a million lives."
   },
   {
-   "id": "eighties_01",
+   "id": "seventies_01",
    "start": 103.325,
-   "end": 117.426,
-   "text": "1981. The future arrives with gull-wing doors and a stainless steel body. The DeLorean! About a hundred and thirty horsepower. Then the company went bankrupt after roughly nine thousand cars. Mishap number five."
+   "end": 125.149,
+   "text": "Then came the seventies. Flower power. Peace signs. Vans painted like rainbows. And in 1973\u2026 the oil ran out. Well, almost. Oil prices quadrupled in months. Drivers queued for hours just to buy fuel. Mishap number five. Suddenly, big thirsty cars looked silly, and small, efficient cars took over the roads."
+  },
+  {
+   "id": "eighties_01",
+   "start": 126.899,
+   "end": 141.0,
+   "text": "1981. The future arrives with gull-wing doors and a stainless steel body. The DeLorean! About a hundred and thirty horsepower. Then the company went bankrupt after roughly nine thousand cars. Mishap number six."
+  },
+  {
+   "id": "nineties_01",
+   "start": 142.75,
+   "end": 166.409,
+   "text": "Nineties! Airbags, CD players\u2026 and one very embarrassing day in Sweden. October 1997. A Swedish car magazine swerves a brand-new Mercedes A-Class around an imaginary moose. And it tips over. Mishap number seven. Mercedes recalled the cars and added electronic stability control. Today, that system is required on new cars in Europe and the US."
+  },
+  {
+   "id": "y2k_01",
+   "start": 168.159,
+   "end": 191.305,
+   "text": "Then, the two-thousands. Everything went online. Electric cars should have, too. But GM had already taken its electric EV1 back from drivers\u2026 and crushed almost all of them. Mishap number eight. Then, in 2008, a small startup called Tesla launched the Roadster, an electric sports car powered by laptop-style batteries. Electric was back."
   },
   {
    "id": "today_01",
-   "start": 119.176,
-   "end": 133.149,
+   "start": 193.055,
+   "end": 207.029,
    "text": "Now, then versus now. Bertha's car: less than one horsepower. A modern electric hypercar: about nineteen hundred. Top speed: sixteen kilometres an hour, versus four hundred and twelve. Cars on Earth today: about one point five billion."
   },
   {
    "id": "end_01",
-   "start": 135.099,
-   "end": 147.43,
+   "start": 208.979,
+   "end": 221.309,
    "text": "Two hundred and fifty years ago, a car crashed into a wall at walking pace. Today, many cars brake on their own before you even see the wall. Every mishap taught us something."
   }
  ],
- "total": 148.58,
+ "total": 222.459,
  "voice": "bm_george",
  "tts": "kokoro-v1.0 (Apache-2.0)",
  "tail": 0.6

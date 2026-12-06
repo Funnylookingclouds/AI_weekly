@@ -37,7 +37,7 @@ def year(m) -> str:
 # pronunciation respellings (spoken text only; captions keep the real spelling)
 SAY = {"Cugnot": "Coon-yo", "Nicolas-Joseph": "Nicola Joseph", "Pforzheim": "Fortz-hime", "Wiesloch": "Veess-lock",
        "Patent-Motorwagen": "Patent Motor-vahgen", "Motorwagen": "Motor-vahgen", "Eugen": "Oy-gain", "Daimler": "Dime-ler",
-       "Maybach": "My-bahk", "Mannheim": "Mann-hime", "ligroin": "lig-roh-in", "Velo": "Vay-lo", "Bohlin": "Boo-leen", "DeLorean": "Deh-Lorian", "Paddock": "Paddock"}
+       "Maybach": "My-bahk", "Mannheim": "Mann-hime", "ligroin": "lig-roh-in", "Velo": "Vay-lo", "Bohlin": "Boo-leen", "DeLorean": "Deh-Lorian", "EV1": "E V one", "GM": "G M", "A-Class": "A Class", "Paddock": "Paddock"}
 def say(s: str) -> str:
     s = re.sub(r"\b1[0-9]{3}\b", year, s)
     for a, b in SAY.items(): s = re.sub(rf"\b{re.escape(a)}\b", b, s)

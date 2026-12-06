@@ -637,7 +637,7 @@
   "start": 39.161,
   "end": 39.634,
   "segment": "ink_02",
-  "keyword": false
+  "keyword": true
  },
  {
   "word": "She",
@@ -1752,826 +1752,2098 @@
   "keyword": false
  },
  {
+  "word": "Then",
+  "display": "Then",
+  "start": 103.359,
+  "end": 103.556,
+  "segment": "seventies_01",
+  "keyword": false
+ },
+ {
+  "word": "came",
+  "display": "came",
+  "start": 103.556,
+  "end": 103.817,
+  "segment": "seventies_01",
+  "keyword": false
+ },
+ {
+  "word": "the",
+  "display": "the",
+  "start": 103.817,
+  "end": 103.948,
+  "segment": "seventies_01",
+  "keyword": false
+ },
+ {
+  "word": "seventies",
+  "display": "seventies.",
+  "start": 103.948,
+  "end": 104.472,
+  "segment": "seventies_01",
+  "keyword": false
+ },
+ {
+  "word": "Flower",
+  "display": "Flower",
+  "start": 105.054,
+  "end": 105.421,
+  "segment": "seventies_01",
+  "keyword": false
+ },
+ {
+  "word": "power",
+  "display": "power.",
+  "start": 105.421,
+  "end": 105.714,
+  "segment": "seventies_01",
+  "keyword": false
+ },
+ {
+  "word": "Peace",
+  "display": "Peace",
+  "start": 106.242,
+  "end": 106.461,
+  "segment": "seventies_01",
+  "keyword": false
+ },
+ {
+  "word": "signs",
+  "display": "signs.",
+  "start": 106.461,
+  "end": 106.827,
+  "segment": "seventies_01",
+  "keyword": false
+ },
+ {
+  "word": "Vans",
+  "display": "Vans",
+  "start": 107.413,
+  "end": 107.64,
+  "segment": "seventies_01",
+  "keyword": false
+ },
+ {
+  "word": "painted",
+  "display": "painted",
+  "start": 107.64,
+  "end": 108.039,
+  "segment": "seventies_01",
+  "keyword": false
+ },
+ {
+  "word": "like",
+  "display": "like",
+  "start": 108.039,
+  "end": 108.267,
+  "segment": "seventies_01",
+  "keyword": false
+ },
+ {
+  "word": "rainbows",
+  "display": "rainbows.",
+  "start": 108.267,
+  "end": 108.722,
+  "segment": "seventies_01",
+  "keyword": false
+ },
+ {
+  "word": "And",
+  "display": "And",
+  "start": 109.27,
+  "end": 109.503,
+  "segment": "seventies_01",
+  "keyword": false
+ },
+ {
+  "word": "in",
+  "display": "in",
+  "start": 109.503,
+  "end": 109.659,
+  "segment": "seventies_01",
+  "keyword": false
+ },
+ {
+  "word": "1973",
+  "display": "1973\u2026",
+  "start": 109.659,
+  "end": 110.591,
+  "segment": "seventies_01",
+  "keyword": true
+ },
+ {
+  "word": "the",
+  "display": "the",
+  "start": 110.707,
+  "end": 110.859,
+  "segment": "seventies_01",
+  "keyword": false
+ },
+ {
+  "word": "oil",
+  "display": "oil",
+  "start": 110.859,
+  "end": 111.086,
+  "segment": "seventies_01",
+  "keyword": true
+ },
+ {
+  "word": "ran",
+  "display": "ran",
+  "start": 111.086,
+  "end": 111.313,
+  "segment": "seventies_01",
+  "keyword": false
+ },
+ {
+  "word": "out",
+  "display": "out.",
+  "start": 111.313,
+  "end": 111.54,
+  "segment": "seventies_01",
+  "keyword": false
+ },
+ {
+  "word": "Well",
+  "display": "Well,",
+  "start": 112.232,
+  "end": 112.413,
+  "segment": "seventies_01",
+  "keyword": false
+ },
+ {
+  "word": "almost",
+  "display": "almost.",
+  "start": 112.413,
+  "end": 112.837,
+  "segment": "seventies_01",
+  "keyword": false
+ },
+ {
+  "word": "Oil",
+  "display": "Oil",
+  "start": 113.448,
+  "end": 113.64,
+  "segment": "seventies_01",
+  "keyword": true
+ },
+ {
+  "word": "prices",
+  "display": "prices",
+  "start": 113.64,
+  "end": 114.086,
+  "segment": "seventies_01",
+  "keyword": false
+ },
+ {
+  "word": "quadrupled",
+  "display": "quadrupled",
+  "start": 114.086,
+  "end": 114.66,
+  "segment": "seventies_01",
+  "keyword": false
+ },
+ {
+  "word": "in",
+  "display": "in",
+  "start": 114.66,
+  "end": 114.788,
+  "segment": "seventies_01",
+  "keyword": false
+ },
+ {
+  "word": "months",
+  "display": "months.",
+  "start": 114.788,
+  "end": 115.107,
+  "segment": "seventies_01",
+  "keyword": false
+ },
+ {
+  "word": "Drivers",
+  "display": "Drivers",
+  "start": 115.693,
+  "end": 116.132,
+  "segment": "seventies_01",
+  "keyword": false
+ },
+ {
+  "word": "queued",
+  "display": "queued",
+  "start": 116.132,
+  "end": 116.382,
+  "segment": "seventies_01",
+  "keyword": true
+ },
+ {
+  "word": "for",
+  "display": "for",
+  "start": 116.382,
+  "end": 116.57,
+  "segment": "seventies_01",
+  "keyword": false
+ },
+ {
+  "word": "hours",
+  "display": "hours",
+  "start": 116.57,
+  "end": 116.821,
+  "segment": "seventies_01",
+  "keyword": false
+ },
+ {
+  "word": "just",
+  "display": "just",
+  "start": 116.821,
+  "end": 117.135,
+  "segment": "seventies_01",
+  "keyword": false
+ },
+ {
+  "word": "to",
+  "display": "to",
+  "start": 117.135,
+  "end": 117.26,
+  "segment": "seventies_01",
+  "keyword": false
+ },
+ {
+  "word": "buy",
+  "display": "buy",
+  "start": 117.26,
+  "end": 117.448,
+  "segment": "seventies_01",
+  "keyword": false
+ },
+ {
+  "word": "fuel",
+  "display": "fuel.",
+  "start": 117.448,
+  "end": 117.762,
+  "segment": "seventies_01",
+  "keyword": true
+ },
+ {
+  "word": "Mishap",
+  "display": "Mishap",
+  "start": 118.398,
+  "end": 118.74,
+  "segment": "seventies_01",
+  "keyword": true
+ },
+ {
+  "word": "number",
+  "display": "number",
+  "start": 118.74,
+  "end": 119.026,
+  "segment": "seventies_01",
+  "keyword": false
+ },
+ {
+  "word": "five",
+  "display": "five.",
+  "start": 119.026,
+  "end": 119.254,
+  "segment": "seventies_01",
+  "keyword": false
+ },
+ {
+  "word": "Suddenly",
+  "display": "Suddenly,",
+  "start": 119.889,
+  "end": 120.424,
+  "segment": "seventies_01",
+  "keyword": false
+ },
+ {
+  "word": "big",
+  "display": "big",
+  "start": 120.424,
+  "end": 120.653,
+  "segment": "seventies_01",
+  "keyword": false
+ },
+ {
+  "word": "thirsty",
+  "display": "thirsty",
+  "start": 120.653,
+  "end": 121.036,
+  "segment": "seventies_01",
+  "keyword": false
+ },
+ {
+  "word": "cars",
+  "display": "cars",
+  "start": 121.036,
+  "end": 121.341,
+  "segment": "seventies_01",
+  "keyword": false
+ },
+ {
+  "word": "looked",
+  "display": "looked",
+  "start": 121.341,
+  "end": 121.647,
+  "segment": "seventies_01",
+  "keyword": false
+ },
+ {
+  "word": "silly",
+  "display": "silly,",
+  "start": 121.647,
+  "end": 121.953,
+  "segment": "seventies_01",
+  "keyword": false
+ },
+ {
+  "word": "and",
+  "display": "and",
+  "start": 121.953,
+  "end": 122.183,
+  "segment": "seventies_01",
+  "keyword": false
+ },
+ {
+  "word": "small",
+  "display": "small,",
+  "start": 122.183,
+  "end": 122.489,
+  "segment": "seventies_01",
+  "keyword": false
+ },
+ {
+  "word": "efficient",
+  "display": "efficient",
+  "start": 122.489,
+  "end": 123.024,
+  "segment": "seventies_01",
+  "keyword": false
+ },
+ {
+  "word": "cars",
+  "display": "cars",
+  "start": 123.024,
+  "end": 123.33,
+  "segment": "seventies_01",
+  "keyword": false
+ },
+ {
+  "word": "took",
+  "display": "took",
+  "start": 123.33,
+  "end": 123.559,
+  "segment": "seventies_01",
+  "keyword": false
+ },
+ {
+  "word": "over",
+  "display": "over",
+  "start": 123.559,
+  "end": 123.865,
+  "segment": "seventies_01",
+  "keyword": false
+ },
+ {
+  "word": "the",
+  "display": "the",
+  "start": 123.865,
+  "end": 124.018,
+  "segment": "seventies_01",
+  "keyword": false
+ },
+ {
+  "word": "roads",
+  "display": "roads.",
+  "start": 124.018,
+  "end": 124.4,
+  "segment": "seventies_01",
+  "keyword": false
+ },
+ {
   "word": "1981",
   "display": "1981.",
-  "start": 103.348,
-  "end": 104.22,
+  "start": 126.922,
+  "end": 127.794,
   "segment": "eighties_01",
   "keyword": true
  },
  {
   "word": "The",
   "display": "The",
-  "start": 104.653,
-  "end": 104.804,
+  "start": 128.227,
+  "end": 128.378,
   "segment": "eighties_01",
   "keyword": false
  },
  {
   "word": "future",
   "display": "future",
-  "start": 104.804,
-  "end": 105.254,
+  "start": 128.378,
+  "end": 128.828,
   "segment": "eighties_01",
   "keyword": false
  },
  {
   "word": "arrives",
   "display": "arrives",
-  "start": 105.254,
-  "end": 105.705,
+  "start": 128.828,
+  "end": 129.279,
   "segment": "eighties_01",
   "keyword": false
  },
  {
   "word": "with",
   "display": "with",
-  "start": 105.705,
-  "end": 105.93,
+  "start": 129.279,
+  "end": 129.504,
   "segment": "eighties_01",
   "keyword": false
  },
  {
   "word": "gull-wing",
   "display": "gull-wing",
-  "start": 105.93,
-  "end": 106.381,
+  "start": 129.504,
+  "end": 129.955,
   "segment": "eighties_01",
   "keyword": false
  },
  {
   "word": "doors",
   "display": "doors",
-  "start": 106.381,
-  "end": 106.681,
+  "start": 129.955,
+  "end": 130.255,
   "segment": "eighties_01",
   "keyword": false
  },
  {
   "word": "and",
   "display": "and",
-  "start": 106.681,
-  "end": 106.906,
+  "start": 130.255,
+  "end": 130.48,
   "segment": "eighties_01",
   "keyword": false
  },
  {
   "word": "a",
   "display": "a",
-  "start": 106.906,
-  "end": 107.056,
+  "start": 130.48,
+  "end": 130.63,
   "segment": "eighties_01",
   "keyword": false
  },
  {
   "word": "stainless",
   "display": "stainless",
-  "start": 107.056,
-  "end": 107.657,
+  "start": 130.63,
+  "end": 131.231,
   "segment": "eighties_01",
   "keyword": false
  },
  {
   "word": "steel",
   "display": "steel",
-  "start": 107.657,
-  "end": 107.958,
+  "start": 131.231,
+  "end": 131.532,
   "segment": "eighties_01",
   "keyword": false
  },
  {
   "word": "body",
   "display": "body.",
-  "start": 107.958,
-  "end": 108.183,
+  "start": 131.532,
+  "end": 131.757,
   "segment": "eighties_01",
   "keyword": false
  },
  {
   "word": "The",
   "display": "The",
-  "start": 108.703,
-  "end": 108.839,
+  "start": 132.277,
+  "end": 132.413,
   "segment": "eighties_01",
   "keyword": false
  },
  {
   "word": "DeLorean",
   "display": "DeLorean!",
-  "start": 108.839,
-  "end": 109.45,
+  "start": 132.413,
+  "end": 133.024,
   "segment": "eighties_01",
   "keyword": true
  },
  {
   "word": "About",
   "display": "About",
-  "start": 110.0,
-  "end": 110.281,
+  "start": 133.574,
+  "end": 133.855,
   "segment": "eighties_01",
   "keyword": false
  },
  {
   "word": "a",
   "display": "a",
-  "start": 110.281,
-  "end": 110.394,
+  "start": 133.855,
+  "end": 133.968,
   "segment": "eighties_01",
   "keyword": false
  },
  {
   "word": "hundred",
   "display": "hundred",
-  "start": 110.394,
-  "end": 110.787,
+  "start": 133.968,
+  "end": 134.361,
   "segment": "eighties_01",
   "keyword": false
  },
  {
   "word": "and",
   "display": "and",
-  "start": 110.787,
-  "end": 110.955,
+  "start": 134.361,
+  "end": 134.529,
   "segment": "eighties_01",
   "keyword": false
  },
  {
   "word": "thirty",
   "display": "thirty",
-  "start": 110.955,
-  "end": 111.18,
+  "start": 134.529,
+  "end": 134.754,
   "segment": "eighties_01",
   "keyword": false
  },
  {
   "word": "horsepower",
   "display": "horsepower.",
-  "start": 111.18,
-  "end": 111.629,
+  "start": 134.754,
+  "end": 135.203,
   "segment": "eighties_01",
   "keyword": true
  },
  {
   "word": "Then",
   "display": "Then",
-  "start": 112.191,
-  "end": 112.401,
+  "start": 135.765,
+  "end": 135.975,
   "segment": "eighties_01",
   "keyword": false
  },
  {
   "word": "the",
   "display": "the",
-  "start": 112.401,
-  "end": 112.541,
+  "start": 135.975,
+  "end": 136.115,
   "segment": "eighties_01",
   "keyword": false
  },
  {
   "word": "company",
   "display": "company",
-  "start": 112.541,
-  "end": 113.032,
+  "start": 136.115,
+  "end": 136.606,
   "segment": "eighties_01",
   "keyword": false
  },
  {
   "word": "went",
   "display": "went",
-  "start": 113.032,
-  "end": 113.313,
+  "start": 136.606,
+  "end": 136.887,
   "segment": "eighties_01",
   "keyword": false
  },
  {
   "word": "bankrupt",
   "display": "bankrupt",
-  "start": 113.313,
-  "end": 113.874,
+  "start": 136.887,
+  "end": 137.448,
   "segment": "eighties_01",
   "keyword": true
  },
  {
   "word": "after",
   "display": "after",
-  "start": 113.874,
-  "end": 114.224,
+  "start": 137.448,
+  "end": 137.798,
   "segment": "eighties_01",
   "keyword": false
  },
  {
   "word": "roughly",
   "display": "roughly",
-  "start": 114.224,
-  "end": 114.575,
+  "start": 137.798,
+  "end": 138.149,
   "segment": "eighties_01",
   "keyword": false
  },
  {
   "word": "nine",
   "display": "nine",
-  "start": 114.575,
-  "end": 114.855,
+  "start": 138.149,
+  "end": 138.429,
   "segment": "eighties_01",
   "keyword": false
  },
  {
   "word": "thousand",
   "display": "thousand",
-  "start": 114.855,
-  "end": 115.346,
+  "start": 138.429,
+  "end": 138.92,
   "segment": "eighties_01",
   "keyword": false
  },
  {
   "word": "cars",
   "display": "cars.",
-  "start": 115.346,
-  "end": 115.627,
+  "start": 138.92,
+  "end": 139.201,
   "segment": "eighties_01",
   "keyword": false
  },
  {
   "word": "Mishap",
   "display": "Mishap",
-  "start": 116.059,
-  "end": 116.423,
+  "start": 139.632,
+  "end": 140.024,
   "segment": "eighties_01",
   "keyword": true
  },
  {
   "word": "number",
   "display": "number",
-  "start": 116.423,
-  "end": 116.725,
+  "start": 140.024,
+  "end": 140.35,
   "segment": "eighties_01",
   "keyword": false
  },
  {
-  "word": "five",
-  "display": "five.",
-  "start": 116.725,
-  "end": 116.967,
+  "word": "six",
+  "display": "six.",
+  "start": 140.35,
+  "end": 140.611,
   "segment": "eighties_01",
+  "keyword": false
+ },
+ {
+  "word": "Nineties",
+  "display": "Nineties!",
+  "start": 142.796,
+  "end": 143.445,
+  "segment": "nineties_01",
+  "keyword": false
+ },
+ {
+  "word": "Airbags",
+  "display": "Airbags,",
+  "start": 143.933,
+  "end": 145.296,
+  "segment": "nineties_01",
+  "keyword": false
+ },
+ {
+  "word": "CD",
+  "display": "CD",
+  "start": 145.608,
+  "end": 145.81,
+  "segment": "nineties_01",
+  "keyword": false
+ },
+ {
+  "word": "players",
+  "display": "players\u2026",
+  "start": 145.81,
+  "end": 146.113,
+  "segment": "nineties_01",
+  "keyword": false
+ },
+ {
+  "word": "and",
+  "display": "and",
+  "start": 146.113,
+  "end": 146.265,
+  "segment": "nineties_01",
+  "keyword": false
+ },
+ {
+  "word": "one",
+  "display": "one",
+  "start": 146.265,
+  "end": 146.366,
+  "segment": "nineties_01",
+  "keyword": false
+ },
+ {
+  "word": "very",
+  "display": "very",
+  "start": 146.366,
+  "end": 146.569,
+  "segment": "nineties_01",
+  "keyword": false
+ },
+ {
+  "word": "embarrassing",
+  "display": "embarrassing",
+  "start": 146.569,
+  "end": 147.024,
+  "segment": "nineties_01",
+  "keyword": false
+ },
+ {
+  "word": "day",
+  "display": "day",
+  "start": 147.024,
+  "end": 147.176,
+  "segment": "nineties_01",
+  "keyword": false
+ },
+ {
+  "word": "in",
+  "display": "in",
+  "start": 147.176,
+  "end": 147.277,
+  "segment": "nineties_01",
+  "keyword": false
+ },
+ {
+  "word": "Sweden",
+  "display": "Sweden.",
+  "start": 147.277,
+  "end": 147.58,
+  "segment": "nineties_01",
+  "keyword": true
+ },
+ {
+  "word": "October",
+  "display": "October",
+  "start": 148.037,
+  "end": 148.606,
+  "segment": "nineties_01",
+  "keyword": false
+ },
+ {
+  "word": "1997",
+  "display": "1997.",
+  "start": 148.606,
+  "end": 149.744,
+  "segment": "nineties_01",
+  "keyword": true
+ },
+ {
+  "word": "A",
+  "display": "A",
+  "start": 150.217,
+  "end": 150.357,
+  "segment": "nineties_01",
+  "keyword": false
+ },
+ {
+  "word": "Swedish",
+  "display": "Swedish",
+  "start": 150.357,
+  "end": 150.777,
+  "segment": "nineties_01",
+  "keyword": false
+ },
+ {
+  "word": "car",
+  "display": "car",
+  "start": 150.777,
+  "end": 150.988,
+  "segment": "nineties_01",
+  "keyword": false
+ },
+ {
+  "word": "magazine",
+  "display": "magazine",
+  "start": 150.988,
+  "end": 151.478,
+  "segment": "nineties_01",
+  "keyword": false
+ },
+ {
+  "word": "swerves",
+  "display": "swerves",
+  "start": 151.478,
+  "end": 151.829,
+  "segment": "nineties_01",
+  "keyword": false
+ },
+ {
+  "word": "a",
+  "display": "a",
+  "start": 151.829,
+  "end": 151.969,
+  "segment": "nineties_01",
+  "keyword": false
+ },
+ {
+  "word": "brand-new",
+  "display": "brand-new",
+  "start": 151.969,
+  "end": 152.53,
+  "segment": "nineties_01",
+  "keyword": false
+ },
+ {
+  "word": "Mercedes",
+  "display": "Mercedes",
+  "start": 152.53,
+  "end": 153.09,
+  "segment": "nineties_01",
+  "keyword": false
+ },
+ {
+  "word": "A-Class",
+  "display": "A-Class",
+  "start": 153.09,
+  "end": 153.511,
+  "segment": "nineties_01",
+  "keyword": false
+ },
+ {
+  "word": "around",
+  "display": "around",
+  "start": 153.511,
+  "end": 153.931,
+  "segment": "nineties_01",
+  "keyword": false
+ },
+ {
+  "word": "an",
+  "display": "an",
+  "start": 153.931,
+  "end": 154.072,
+  "segment": "nineties_01",
+  "keyword": false
+ },
+ {
+  "word": "imaginary",
+  "display": "imaginary",
+  "start": 154.072,
+  "end": 154.773,
+  "segment": "nineties_01",
+  "keyword": false
+ },
+ {
+  "word": "moose",
+  "display": "moose.",
+  "start": 154.773,
+  "end": 154.983,
+  "segment": "nineties_01",
+  "keyword": true
+ },
+ {
+  "word": "And",
+  "display": "And",
+  "start": 155.43,
+  "end": 155.651,
+  "segment": "nineties_01",
+  "keyword": false
+ },
+ {
+  "word": "it",
+  "display": "it",
+  "start": 155.651,
+  "end": 155.799,
+  "segment": "nineties_01",
+  "keyword": false
+ },
+ {
+  "word": "tips",
+  "display": "tips",
+  "start": 155.799,
+  "end": 156.095,
+  "segment": "nineties_01",
+  "keyword": true
+ },
+ {
+  "word": "over",
+  "display": "over.",
+  "start": 156.095,
+  "end": 156.39,
+  "segment": "nineties_01",
+  "keyword": false
+ },
+ {
+  "word": "Mishap",
+  "display": "Mishap",
+  "start": 156.936,
+  "end": 157.383,
+  "segment": "nineties_01",
+  "keyword": true
+ },
+ {
+  "word": "number",
+  "display": "number",
+  "start": 157.383,
+  "end": 157.755,
+  "segment": "nineties_01",
+  "keyword": false
+ },
+ {
+  "word": "seven",
+  "display": "seven.",
+  "start": 157.755,
+  "end": 158.128,
+  "segment": "nineties_01",
+  "keyword": false
+ },
+ {
+  "word": "Mercedes",
+  "display": "Mercedes",
+  "start": 158.645,
+  "end": 159.194,
+  "segment": "nineties_01",
+  "keyword": false
+ },
+ {
+  "word": "recalled",
+  "display": "recalled",
+  "start": 159.194,
+  "end": 159.605,
+  "segment": "nineties_01",
+  "keyword": false
+ },
+ {
+  "word": "the",
+  "display": "the",
+  "start": 159.605,
+  "end": 159.742,
+  "segment": "nineties_01",
+  "keyword": false
+ },
+ {
+  "word": "cars",
+  "display": "cars",
+  "start": 159.742,
+  "end": 160.017,
+  "segment": "nineties_01",
+  "keyword": false
+ },
+ {
+  "word": "and",
+  "display": "and",
+  "start": 160.017,
+  "end": 160.223,
+  "segment": "nineties_01",
+  "keyword": false
+ },
+ {
+  "word": "added",
+  "display": "added",
+  "start": 160.223,
+  "end": 160.497,
+  "segment": "nineties_01",
+  "keyword": false
+ },
+ {
+  "word": "electronic",
+  "display": "electronic",
+  "start": 160.497,
+  "end": 161.115,
+  "segment": "nineties_01",
+  "keyword": false
+ },
+ {
+  "word": "stability",
+  "display": "stability",
+  "start": 161.115,
+  "end": 161.732,
+  "segment": "nineties_01",
+  "keyword": true
+ },
+ {
+  "word": "control",
+  "display": "control.",
+  "start": 161.732,
+  "end": 162.281,
+  "segment": "nineties_01",
+  "keyword": false
+ },
+ {
+  "word": "Today",
+  "display": "Today,",
+  "start": 162.708,
+  "end": 163.046,
+  "segment": "nineties_01",
+  "keyword": false
+ },
+ {
+  "word": "that",
+  "display": "that",
+  "start": 163.046,
+  "end": 163.249,
+  "segment": "nineties_01",
+  "keyword": false
+ },
+ {
+  "word": "system",
+  "display": "system",
+  "start": 163.249,
+  "end": 163.655,
+  "segment": "nineties_01",
+  "keyword": false
+ },
+ {
+  "word": "is",
+  "display": "is",
+  "start": 163.655,
+  "end": 163.79,
+  "segment": "nineties_01",
+  "keyword": false
+ },
+ {
+  "word": "required",
+  "display": "required",
+  "start": 163.79,
+  "end": 164.331,
+  "segment": "nineties_01",
+  "keyword": false
+ },
+ {
+  "word": "on",
+  "display": "on",
+  "start": 164.331,
+  "end": 164.398,
+  "segment": "nineties_01",
+  "keyword": false
+ },
+ {
+  "word": "new",
+  "display": "new",
+  "start": 164.398,
+  "end": 164.601,
+  "segment": "nineties_01",
+  "keyword": false
+ },
+ {
+  "word": "cars",
+  "display": "cars",
+  "start": 164.601,
+  "end": 164.871,
+  "segment": "nineties_01",
+  "keyword": false
+ },
+ {
+  "word": "in",
+  "display": "in",
+  "start": 164.871,
+  "end": 165.007,
+  "segment": "nineties_01",
+  "keyword": false
+ },
+ {
+  "word": "Europe",
+  "display": "Europe",
+  "start": 165.007,
+  "end": 165.412,
+  "segment": "nineties_01",
+  "keyword": false
+ },
+ {
+  "word": "and",
+  "display": "and",
+  "start": 165.412,
+  "end": 165.615,
+  "segment": "nineties_01",
+  "keyword": false
+ },
+ {
+  "word": "the",
+  "display": "the",
+  "start": 165.615,
+  "end": 165.75,
+  "segment": "nineties_01",
+  "keyword": false
+ },
+ {
+  "word": "US",
+  "display": "US.",
+  "start": 165.75,
+  "end": 166.021,
+  "segment": "nineties_01",
+  "keyword": false
+ },
+ {
+  "word": "Then",
+  "display": "Then,",
+  "start": 168.193,
+  "end": 168.416,
+  "segment": "y2k_01",
+  "keyword": false
+ },
+ {
+  "word": "the",
+  "display": "the",
+  "start": 168.416,
+  "end": 168.564,
+  "segment": "y2k_01",
+  "keyword": false
+ },
+ {
+  "word": "two-thousands",
+  "display": "two-thousands.",
+  "start": 168.564,
+  "end": 169.307,
+  "segment": "y2k_01",
+  "keyword": false
+ },
+ {
+  "word": "Everything",
+  "display": "Everything",
+  "start": 169.755,
+  "end": 170.26,
+  "segment": "y2k_01",
+  "keyword": false
+ },
+ {
+  "word": "went",
+  "display": "went",
+  "start": 170.26,
+  "end": 170.548,
+  "segment": "y2k_01",
+  "keyword": false
+ },
+ {
+  "word": "online",
+  "display": "online.",
+  "start": 170.548,
+  "end": 170.908,
+  "segment": "y2k_01",
+  "keyword": false
+ },
+ {
+  "word": "Electric",
+  "display": "Electric",
+  "start": 171.345,
+  "end": 171.956,
+  "segment": "y2k_01",
+  "keyword": false
+ },
+ {
+  "word": "cars",
+  "display": "cars",
+  "start": 171.956,
+  "end": 172.261,
+  "segment": "y2k_01",
+  "keyword": false
+ },
+ {
+  "word": "should",
+  "display": "should",
+  "start": 172.261,
+  "end": 172.49,
+  "segment": "y2k_01",
+  "keyword": false
+ },
+ {
+  "word": "have",
+  "display": "have,",
+  "start": 172.49,
+  "end": 172.719,
+  "segment": "y2k_01",
+  "keyword": false
+ },
+ {
+  "word": "too",
+  "display": "too.",
+  "start": 172.719,
+  "end": 172.871,
+  "segment": "y2k_01",
+  "keyword": false
+ },
+ {
+  "word": "But",
+  "display": "But",
+  "start": 173.317,
+  "end": 173.538,
+  "segment": "y2k_01",
+  "keyword": false
+ },
+ {
+  "word": "GM",
+  "display": "GM",
+  "start": 173.538,
+  "end": 173.905,
+  "segment": "y2k_01",
+  "keyword": false
+ },
+ {
+  "word": "had",
+  "display": "had",
+  "start": 173.905,
+  "end": 174.125,
+  "segment": "y2k_01",
+  "keyword": false
+ },
+ {
+  "word": "already",
+  "display": "already",
+  "start": 174.125,
+  "end": 174.565,
+  "segment": "y2k_01",
+  "keyword": false
+ },
+ {
+  "word": "taken",
+  "display": "taken",
+  "start": 174.565,
+  "end": 175.005,
+  "segment": "y2k_01",
+  "keyword": false
+ },
+ {
+  "word": "its",
+  "display": "its",
+  "start": 175.005,
+  "end": 175.226,
+  "segment": "y2k_01",
+  "keyword": false
+ },
+ {
+  "word": "electric",
+  "display": "electric",
+  "start": 175.226,
+  "end": 175.813,
+  "segment": "y2k_01",
+  "keyword": false
+ },
+ {
+  "word": "EV1",
+  "display": "EV1",
+  "start": 175.813,
+  "end": 176.18,
+  "segment": "y2k_01",
+  "keyword": false
+ },
+ {
+  "word": "back",
+  "display": "back",
+  "start": 176.18,
+  "end": 176.4,
+  "segment": "y2k_01",
+  "keyword": false
+ },
+ {
+  "word": "from",
+  "display": "from",
+  "start": 176.4,
+  "end": 176.693,
+  "segment": "y2k_01",
+  "keyword": false
+ },
+ {
+  "word": "drivers",
+  "display": "drivers\u2026",
+  "start": 176.693,
+  "end": 177.207,
+  "segment": "y2k_01",
+  "keyword": false
+ },
+ {
+  "word": "and",
+  "display": "and",
+  "start": 177.782,
+  "end": 177.988,
+  "segment": "y2k_01",
+  "keyword": false
+ },
+ {
+  "word": "crushed",
+  "display": "crushed",
+  "start": 177.988,
+  "end": 178.331,
+  "segment": "y2k_01",
+  "keyword": true
+ },
+ {
+  "word": "almost",
+  "display": "almost",
+  "start": 178.331,
+  "end": 178.812,
+  "segment": "y2k_01",
+  "keyword": false
+ },
+ {
+  "word": "all",
+  "display": "all",
+  "start": 178.812,
+  "end": 178.949,
+  "segment": "y2k_01",
+  "keyword": false
+ },
+ {
+  "word": "of",
+  "display": "of",
+  "start": 178.949,
+  "end": 179.086,
+  "segment": "y2k_01",
+  "keyword": false
+ },
+ {
+  "word": "them",
+  "display": "them.",
+  "start": 179.086,
+  "end": 179.292,
+  "segment": "y2k_01",
+  "keyword": false
+ },
+ {
+  "word": "Mishap",
+  "display": "Mishap",
+  "start": 179.73,
+  "end": 180.179,
+  "segment": "y2k_01",
+  "keyword": true
+ },
+ {
+  "word": "number",
+  "display": "number",
+  "start": 180.179,
+  "end": 180.553,
+  "segment": "y2k_01",
+  "keyword": false
+ },
+ {
+  "word": "eight",
+  "display": "eight.",
+  "start": 180.553,
+  "end": 180.777,
+  "segment": "y2k_01",
+  "keyword": false
+ },
+ {
+  "word": "Then",
+  "display": "Then,",
+  "start": 181.25,
+  "end": 181.56,
+  "segment": "y2k_01",
+  "keyword": false
+ },
+ {
+  "word": "in",
+  "display": "in",
+  "start": 181.684,
+  "end": 181.814,
+  "segment": "y2k_01",
+  "keyword": false
+ },
+ {
+  "word": "2008",
+  "display": "2008,",
+  "start": 181.814,
+  "end": 182.59,
+  "segment": "y2k_01",
+  "keyword": true
+ },
+ {
+  "word": "a",
+  "display": "a",
+  "start": 183.001,
+  "end": 183.142,
+  "segment": "y2k_01",
+  "keyword": false
+ },
+ {
+  "word": "small",
+  "display": "small",
+  "start": 183.142,
+  "end": 183.424,
+  "segment": "y2k_01",
+  "keyword": false
+ },
+ {
+  "word": "startup",
+  "display": "startup",
+  "start": 183.424,
+  "end": 183.916,
+  "segment": "y2k_01",
+  "keyword": false
+ },
+ {
+  "word": "called",
+  "display": "called",
+  "start": 183.916,
+  "end": 184.197,
+  "segment": "y2k_01",
+  "keyword": false
+ },
+ {
+  "word": "Tesla",
+  "display": "Tesla",
+  "start": 184.197,
+  "end": 184.549,
+  "segment": "y2k_01",
+  "keyword": true
+ },
+ {
+  "word": "launched",
+  "display": "launched",
+  "start": 184.549,
+  "end": 184.971,
+  "segment": "y2k_01",
+  "keyword": false
+ },
+ {
+  "word": "the",
+  "display": "the",
+  "start": 184.971,
+  "end": 185.112,
+  "segment": "y2k_01",
+  "keyword": false
+ },
+ {
+  "word": "Roadster",
+  "display": "Roadster,",
+  "start": 185.112,
+  "end": 185.604,
+  "segment": "y2k_01",
+  "keyword": true
+ },
+ {
+  "word": "an",
+  "display": "an",
+  "start": 186.097,
+  "end": 186.244,
+  "segment": "y2k_01",
+  "keyword": false
+ },
+ {
+  "word": "electric",
+  "display": "electric",
+  "start": 186.244,
+  "end": 186.834,
+  "segment": "y2k_01",
+  "keyword": false
+ },
+ {
+  "word": "sports",
+  "display": "sports",
+  "start": 186.834,
+  "end": 187.277,
+  "segment": "y2k_01",
+  "keyword": false
+ },
+ {
+  "word": "car",
+  "display": "car",
+  "start": 187.277,
+  "end": 187.498,
+  "segment": "y2k_01",
+  "keyword": false
+ },
+ {
+  "word": "powered",
+  "display": "powered",
+  "start": 187.498,
+  "end": 187.867,
+  "segment": "y2k_01",
+  "keyword": false
+ },
+ {
+  "word": "by",
+  "display": "by",
+  "start": 187.867,
+  "end": 188.088,
+  "segment": "y2k_01",
+  "keyword": false
+ },
+ {
+  "word": "laptop-style",
+  "display": "laptop-style",
+  "start": 188.088,
+  "end": 188.899,
+  "segment": "y2k_01",
+  "keyword": false
+ },
+ {
+  "word": "batteries",
+  "display": "batteries.",
+  "start": 188.899,
+  "end": 189.416,
+  "segment": "y2k_01",
+  "keyword": false
+ },
+ {
+  "word": "Electric",
+  "display": "Electric",
+  "start": 189.86,
+  "end": 190.394,
+  "segment": "y2k_01",
+  "keyword": false
+ },
+ {
+  "word": "was",
+  "display": "was",
+  "start": 190.394,
+  "end": 190.594,
+  "segment": "y2k_01",
+  "keyword": false
+ },
+ {
+  "word": "back",
+  "display": "back.",
+  "start": 190.594,
+  "end": 190.794,
+  "segment": "y2k_01",
   "keyword": false
  },
  {
   "word": "Now",
   "display": "Now,",
-  "start": 119.209,
-  "end": 119.408,
+  "start": 193.088,
+  "end": 193.287,
   "segment": "today_01",
   "keyword": false
  },
  {
   "word": "then",
   "display": "then",
-  "start": 119.408,
-  "end": 119.608,
+  "start": 193.287,
+  "end": 193.487,
   "segment": "today_01",
   "keyword": false
  },
  {
   "word": "versus",
   "display": "versus",
-  "start": 119.608,
-  "end": 119.94,
+  "start": 193.487,
+  "end": 193.819,
   "segment": "today_01",
   "keyword": false
  },
  {
   "word": "now",
   "display": "now.",
-  "start": 119.94,
-  "end": 120.139,
+  "start": 193.819,
+  "end": 194.019,
   "segment": "today_01",
   "keyword": false
  },
  {
   "word": "Bertha's",
   "display": "Bertha's",
-  "start": 120.624,
-  "end": 120.953,
+  "start": 194.504,
+  "end": 194.832,
   "segment": "today_01",
   "keyword": false
  },
  {
   "word": "car",
   "display": "car:",
-  "start": 120.953,
-  "end": 121.15,
+  "start": 194.832,
+  "end": 195.029,
   "segment": "today_01",
   "keyword": false
  },
  {
   "word": "less",
   "display": "less",
-  "start": 121.15,
-  "end": 121.347,
+  "start": 195.029,
+  "end": 195.227,
   "segment": "today_01",
   "keyword": false
  },
  {
   "word": "than",
   "display": "than",
-  "start": 121.347,
-  "end": 121.544,
+  "start": 195.227,
+  "end": 195.424,
   "segment": "today_01",
   "keyword": false
  },
  {
   "word": "one",
   "display": "one",
-  "start": 121.544,
-  "end": 121.741,
+  "start": 195.424,
+  "end": 195.621,
   "segment": "today_01",
   "keyword": false
  },
  {
   "word": "horsepower",
   "display": "horsepower.",
-  "start": 121.741,
-  "end": 122.267,
+  "start": 195.621,
+  "end": 196.146,
   "segment": "today_01",
   "keyword": true
  },
  {
   "word": "A",
   "display": "A",
-  "start": 122.728,
-  "end": 122.87,
+  "start": 196.607,
+  "end": 196.749,
   "segment": "today_01",
   "keyword": false
  },
  {
   "word": "modern",
   "display": "modern",
-  "start": 122.87,
-  "end": 123.153,
+  "start": 196.749,
+  "end": 197.032,
   "segment": "today_01",
   "keyword": false
  },
  {
   "word": "electric",
   "display": "electric",
-  "start": 123.153,
-  "end": 123.719,
+  "start": 197.032,
+  "end": 197.598,
   "segment": "today_01",
   "keyword": false
  },
  {
   "word": "hypercar",
   "display": "hypercar:",
-  "start": 123.719,
-  "end": 124.285,
+  "start": 197.598,
+  "end": 198.165,
   "segment": "today_01",
   "keyword": false
  },
  {
   "word": "about",
   "display": "about",
-  "start": 124.429,
-  "end": 124.681,
+  "start": 198.308,
+  "end": 198.56,
   "segment": "today_01",
   "keyword": false
  },
  {
   "word": "nineteen",
   "display": "nineteen",
-  "start": 124.681,
-  "end": 125.033,
+  "start": 198.56,
+  "end": 198.913,
   "segment": "today_01",
   "keyword": false
  },
  {
   "word": "hundred",
   "display": "hundred.",
-  "start": 125.033,
-  "end": 125.386,
+  "start": 198.913,
+  "end": 199.265,
   "segment": "today_01",
   "keyword": false
  },
  {
   "word": "Top",
   "display": "Top",
-  "start": 125.915,
-  "end": 126.061,
+  "start": 199.794,
+  "end": 199.94,
   "segment": "today_01",
   "keyword": false
  },
  {
   "word": "speed",
   "display": "speed:",
-  "start": 126.061,
-  "end": 126.352,
+  "start": 199.94,
+  "end": 200.231,
   "segment": "today_01",
   "keyword": false
  },
  {
   "word": "sixteen",
   "display": "sixteen",
-  "start": 126.352,
-  "end": 126.861,
+  "start": 200.231,
+  "end": 200.741,
   "segment": "today_01",
   "keyword": false
  },
  {
   "word": "kilometres",
   "display": "kilometres",
-  "start": 126.861,
-  "end": 127.516,
+  "start": 200.741,
+  "end": 201.396,
   "segment": "today_01",
   "keyword": false
  },
  {
   "word": "an",
   "display": "an",
-  "start": 127.516,
-  "end": 127.662,
+  "start": 201.396,
+  "end": 201.541,
   "segment": "today_01",
   "keyword": false
  },
  {
   "word": "hour",
   "display": "hour,",
-  "start": 127.662,
-  "end": 127.88,
+  "start": 201.541,
+  "end": 201.76,
   "segment": "today_01",
   "keyword": false
  },
  {
   "word": "versus",
   "display": "versus",
-  "start": 127.88,
-  "end": 128.244,
+  "start": 201.76,
+  "end": 202.124,
   "segment": "today_01",
   "keyword": false
  },
  {
   "word": "four",
   "display": "four",
-  "start": 128.244,
-  "end": 128.463,
+  "start": 202.124,
+  "end": 202.342,
   "segment": "today_01",
   "keyword": false
  },
  {
   "word": "hundred",
   "display": "hundred",
-  "start": 128.463,
-  "end": 128.972,
+  "start": 202.342,
+  "end": 202.852,
   "segment": "today_01",
   "keyword": false
  },
  {
   "word": "and",
   "display": "and",
-  "start": 128.972,
-  "end": 129.191,
+  "start": 202.852,
+  "end": 203.07,
   "segment": "today_01",
   "keyword": false
  },
  {
   "word": "twelve",
   "display": "twelve.",
-  "start": 129.191,
-  "end": 129.555,
+  "start": 203.07,
+  "end": 203.434,
   "segment": "today_01",
   "keyword": false
  },
  {
   "word": "Cars",
   "display": "Cars",
-  "start": 130.128,
-  "end": 130.432,
+  "start": 204.007,
+  "end": 204.311,
   "segment": "today_01",
   "keyword": false
  },
  {
   "word": "on",
   "display": "on",
-  "start": 130.432,
-  "end": 130.584,
+  "start": 204.311,
+  "end": 204.463,
   "segment": "today_01",
   "keyword": false
  },
  {
   "word": "Earth",
   "display": "Earth",
-  "start": 130.584,
-  "end": 130.736,
+  "start": 204.463,
+  "end": 204.615,
   "segment": "today_01",
   "keyword": false
  },
  {
   "word": "today",
   "display": "today:",
-  "start": 130.736,
-  "end": 131.116,
+  "start": 204.615,
+  "end": 204.995,
   "segment": "today_01",
   "keyword": false
  },
  {
   "word": "about",
   "display": "about",
-  "start": 131.262,
-  "end": 131.577,
+  "start": 205.142,
+  "end": 205.456,
   "segment": "today_01",
   "keyword": false
  },
  {
   "word": "one",
   "display": "one",
-  "start": 131.577,
-  "end": 131.766,
+  "start": 205.456,
+  "end": 205.645,
   "segment": "today_01",
   "keyword": false
  },
  {
   "word": "point",
   "display": "point",
-  "start": 131.766,
-  "end": 132.081,
+  "start": 205.645,
+  "end": 205.96,
   "segment": "today_01",
   "keyword": false
  },
  {
   "word": "five",
   "display": "five",
-  "start": 132.081,
-  "end": 132.333,
+  "start": 205.96,
+  "end": 206.212,
   "segment": "today_01",
   "keyword": false
  },
  {
   "word": "billion",
   "display": "billion.",
-  "start": 132.333,
-  "end": 132.71,
+  "start": 206.212,
+  "end": 206.59,
   "segment": "today_01",
   "keyword": true
  },
  {
   "word": "Two",
   "display": "Two",
-  "start": 135.134,
-  "end": 135.275,
+  "start": 209.013,
+  "end": 209.154,
   "segment": "end_01",
   "keyword": false
  },
  {
   "word": "hundred",
   "display": "hundred",
-  "start": 135.275,
-  "end": 135.767,
+  "start": 209.154,
+  "end": 209.646,
   "segment": "end_01",
   "keyword": false
  },
  {
   "word": "and",
   "display": "and",
-  "start": 135.767,
-  "end": 135.978,
+  "start": 209.646,
+  "end": 209.857,
   "segment": "end_01",
   "keyword": false
  },
  {
   "word": "fifty",
   "display": "fifty",
-  "start": 135.978,
-  "end": 136.33,
+  "start": 209.857,
+  "end": 210.209,
   "segment": "end_01",
   "keyword": false
  },
  {
   "word": "years",
   "display": "years",
-  "start": 136.33,
-  "end": 136.682,
+  "start": 210.209,
+  "end": 210.561,
   "segment": "end_01",
   "keyword": false
  },
  {
   "word": "ago",
   "display": "ago,",
-  "start": 136.682,
-  "end": 136.963,
+  "start": 210.561,
+  "end": 210.842,
   "segment": "end_01",
   "keyword": false
  },
  {
   "word": "a",
   "display": "a",
-  "start": 137.321,
-  "end": 137.499,
+  "start": 211.201,
+  "end": 211.378,
   "segment": "end_01",
   "keyword": false
  },
  {
   "word": "car",
   "display": "car",
-  "start": 137.499,
-  "end": 137.764,
+  "start": 211.378,
+  "end": 211.643,
   "segment": "end_01",
   "keyword": false
  },
  {
   "word": "crashed",
   "display": "crashed",
-  "start": 137.764,
-  "end": 138.207,
+  "start": 211.643,
+  "end": 212.086,
   "segment": "end_01",
   "keyword": false
  },
  {
   "word": "into",
   "display": "into",
-  "start": 138.207,
-  "end": 138.561,
+  "start": 212.086,
+  "end": 212.44,
   "segment": "end_01",
   "keyword": false
  },
  {
   "word": "a",
   "display": "a",
-  "start": 138.561,
-  "end": 138.738,
+  "start": 212.44,
+  "end": 212.617,
   "segment": "end_01",
   "keyword": false
  },
  {
   "word": "wall",
   "display": "wall",
-  "start": 138.738,
-  "end": 139.004,
+  "start": 212.617,
+  "end": 212.883,
   "segment": "end_01",
   "keyword": true
  },
  {
   "word": "at",
   "display": "at",
-  "start": 139.004,
-  "end": 139.181,
+  "start": 212.883,
+  "end": 213.06,
   "segment": "end_01",
   "keyword": false
  },
  {
   "word": "walking",
   "display": "walking",
-  "start": 139.181,
-  "end": 139.623,
+  "start": 213.06,
+  "end": 213.503,
   "segment": "end_01",
   "keyword": false
  },
  {
   "word": "pace",
   "display": "pace.",
-  "start": 139.623,
-  "end": 139.977,
+  "start": 213.503,
+  "end": 213.857,
   "segment": "end_01",
   "keyword": false
  },
  {
   "word": "Today",
   "display": "Today,",
-  "start": 140.42,
-  "end": 142.718,
+  "start": 214.299,
+  "end": 216.597,
   "segment": "end_01",
   "keyword": false
  },
  {
   "word": "many",
   "display": "many",
-  "start": 143.028,
-  "end": 143.18,
+  "start": 216.907,
+  "end": 217.06,
   "segment": "end_01",
   "keyword": false
  },
  {
   "word": "cars",
   "display": "cars",
-  "start": 143.18,
-  "end": 143.333,
+  "start": 217.06,
+  "end": 217.212,
   "segment": "end_01",
   "keyword": false
  },
  {
   "word": "brake",
   "display": "brake",
-  "start": 143.333,
-  "end": 143.524,
+  "start": 217.212,
+  "end": 217.403,
   "segment": "end_01",
   "keyword": true
  },
  {
   "word": "on",
   "display": "on",
-  "start": 143.524,
-  "end": 143.562,
+  "start": 217.403,
+  "end": 217.442,
   "segment": "end_01",
   "keyword": false
  },
  {
   "word": "their",
   "display": "their",
-  "start": 143.562,
-  "end": 143.677,
+  "start": 217.442,
+  "end": 217.556,
   "segment": "end_01",
   "keyword": false
  },
  {
   "word": "own",
   "display": "own",
-  "start": 143.677,
-  "end": 143.791,
+  "start": 217.556,
+  "end": 217.671,
   "segment": "end_01",
   "keyword": false
  },
  {
   "word": "before",
   "display": "before",
-  "start": 143.791,
-  "end": 143.982,
+  "start": 217.671,
+  "end": 217.862,
   "segment": "end_01",
   "keyword": false
  },
  {
   "word": "you",
   "display": "you",
-  "start": 143.982,
-  "end": 144.059,
+  "start": 217.862,
+  "end": 217.938,
   "segment": "end_01",
   "keyword": false
  },
  {
   "word": "even",
   "display": "even",
-  "start": 144.059,
-  "end": 144.211,
+  "start": 217.938,
+  "end": 218.091,
   "segment": "end_01",
   "keyword": false
  },
  {
   "word": "see",
   "display": "see",
-  "start": 144.211,
-  "end": 144.288,
+  "start": 218.091,
+  "end": 218.167,
   "segment": "end_01",
   "keyword": false
  },
  {
   "word": "the",
   "display": "the",
-  "start": 144.288,
-  "end": 144.364,
+  "start": 218.167,
+  "end": 218.243,
   "segment": "end_01",
   "keyword": false
  },
  {
   "word": "wall",
   "display": "wall.",
-  "start": 144.364,
-  "end": 144.479,
+  "start": 218.243,
+  "end": 218.358,
   "segment": "end_01",
   "keyword": true
  },
  {
   "word": "Every",
   "display": "Every",
-  "start": 144.96,
-  "end": 145.349,
+  "start": 218.84,
+  "end": 219.228,
   "segment": "end_01",
   "keyword": false
  },
  {
   "word": "mishap",
   "display": "mishap",
-  "start": 145.349,
-  "end": 145.932,
+  "start": 219.228,
+  "end": 219.811,
   "segment": "end_01",
   "keyword": true
  },
  {
   "word": "taught",
   "display": "taught",
-  "start": 145.932,
-  "end": 146.223,
+  "start": 219.811,
+  "end": 220.102,
   "segment": "end_01",
   "keyword": false
  },
  {
   "word": "us",
   "display": "us",
-  "start": 146.223,
-  "end": 146.417,
+  "start": 220.102,
+  "end": 220.297,
   "segment": "end_01",
   "keyword": false
  },
  {
   "word": "something",
   "display": "something.",
-  "start": 146.417,
-  "end": 147.0,
+  "start": 220.297,
+  "end": 220.879,
   "segment": "end_01",
   "keyword": false
  }

@@ -7,6 +7,8 @@ import { Hypercar, MOD } from "./today";
 import { SIL } from "./silent";
 import { MC } from "./fifties";
 import { NEO } from "./eighties";
+import { P70 } from "./seventies";
+import { N90 } from "./nineties";
 
 const BAR = 138;
 
@@ -85,20 +87,23 @@ export const CineEra: React.FC = () => {
       {/* recap: every mishap, in its own era style */}
       {recap && (
         <AbsoluteFill style={{ alignItems: "center", justifyContent: "center" }}>
-          <div style={{ display: "flex", gap: 36 }}>
+          <div style={{ display: "flex", gap: 18 }}>
             {MISHAPS().map((m, i) => {
-              const k = lerp(f, A.every - 4 + i * 5, A.every + 4 + i * 5, 0, 1, Easing.out(Easing.back(1.6)));
+              const k = lerp(f, A.every - 4 + i * 4, A.every + 4 + i * 4, 0, 1, Easing.out(Easing.back(1.6)));
               const sty: React.CSSProperties[] = [
                 { background: "#f2ecde", color: "#b02e22", fontFamily: F.brush, border: "6px solid #b02e22" },
                 { background: SIL.light, color: SIL.ink, fontFamily: F.fell, border: `6px double ${SIL.ink}`, filter: "sepia(0.4)" },
                 { background: SIL.paper, color: SIL.ink, fontFamily: F.lime, border: `6px solid ${SIL.ink}`, filter: "sepia(0.4)" },
                 { background: MC.salmon, color: MC.cream, fontFamily: F.fred, fontWeight: 700, border: `6px solid ${MC.ink}`, borderRadius: 30 },
+                { background: P70.orange, color: P70.cream, fontFamily: F.groovy, border: `6px solid ${P70.ink}`, borderRadius: 40 },
                 { background: NEO.night, color: "#fff", fontFamily: F.orb, fontWeight: 900, border: `4px solid ${NEO.magenta}`, boxShadow: `0 0 30px ${NEO.magenta}` },
+                { background: N90.bg2, color: N90.yellow, fontFamily: F.bungee, border: `5px solid ${N90.pink}`, boxShadow: `0 0 26px ${N90.cyan}` },
+                { background: "linear-gradient(180deg,#7fb6ff,#1747b8)", color: "#fff", fontFamily: F.aero, fontWeight: 900, border: "4px solid #fff", borderRadius: 16 },
               ];
-              return <div key={i} style={{ width: 290, height: 330, display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", transform: `scale(${k}) rotate(${(i - 2) * 2}deg)`, opacity: k > 0 ? 1 : 0, ...sty[i] }}>
-                <div style={{ fontSize: 34, opacity: 0.8, letterSpacing: 3 }}>MISHAP</div>
-                <div style={{ fontSize: 120, lineHeight: 1 }}>#{m.n}</div>
-                <div style={{ fontSize: 34, letterSpacing: 2, marginTop: 10, textAlign: "center" }}>{m.what}</div>
+              return <div key={i} style={{ width: 205, height: 280, display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", transform: `scale(${k}) rotate(${(i - 3.5) * 1.5}deg)`, opacity: k > 0 ? 1 : 0, ...sty[i] }}>
+                <div style={{ fontSize: 26, opacity: 0.8, letterSpacing: 2 }}>MISHAP</div>
+                <div style={{ fontSize: 92, lineHeight: 1 }}>#{m.n}</div>
+                <div style={{ fontSize: 24, letterSpacing: 1, marginTop: 10, textAlign: "center", whiteSpace: "nowrap" }}>{m.what}</div>
               </div>;
             })}
           </div>
