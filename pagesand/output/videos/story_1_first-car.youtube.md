@@ -53,3 +53,8 @@ Which "first" should we cover next – the first plane ✈️, the first pizza �
 - End screen (last 20 s): two video elements in the dashed slots (next: "The First Airplane" when it exists; until then "best for viewer") + subscribe element bottom centre.
 - Altered or synthetic content: **No**. This is clearly stylised cartoon animation, not a realistic depiction of real people or events. (AI-generated voice: the narrator is a TTS voice; YouTube does not require disclosure for non-realistic animation, but you may tick it to be transparent.)
 - Category: Education · Language: English · Captions: upload `story_1_first-car.srt` (in this folder) so YouTube's auto-captions aren't needed.
+
+## Shorts (post Sun/Tue/Thu after the episode; link the full video as "Related video")
+1. `short_1_first-car-getaway.mp4` – **She Stole the First Car 🚗 #shorts** · "1888: Bertha Benz takes her husband's car without asking. Full story on Pagesand." · #Shorts #History #BerthaBenz
+2. `short_2_first-car-great-escape.mp4` – **The First Road Trip Had No Gas Stations ⛽ #shorts** · "Fuel from a pharmacy, a hatpin fix, boys pushing uphill." · #Shorts #History #FirstCar
+3. `short_3_red-flag-law.mp4` – **Cars Were Once Limited to 4 MPH 🚩 #shorts** · "Britain's Red Flag Act (1865) and the first 'car crash' legend." · #Shorts #History #Cars
