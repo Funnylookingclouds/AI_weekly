@@ -18,14 +18,14 @@ You'll see: Cugnot's steam wagon (legend says it hit a wall), the first traffic 
 Chapters
 0:00 10 disasters in 250 years
 0:23 The Wagon That Hit a Wall (1769–1888)
-1:59 Faster Than Walking, Barely (1896–1927)
-3:19 Fins, Belts and a Book (1950s–60s)
-4:12 Peace, Love and Empty Tanks (1970s)
-4:42 The Future Arrives, and Goes Broke (1980s)
-5:08 The Moose Test (1990s)
-5:46 The Crusher and the Robots (2000s)
-6:40 Then Versus Now
-7:10 Ten Mishaps, Ten Lessons
+2:01 Faster Than Walking, Barely (1896–1927)
+3:21 Fins, Belts and a Book (1950s–60s)
+4:15 Peace, Love and Empty Tanks (1970s)
+4:44 The Future Arrives, and Goes Broke (1980s)
+5:11 The Moose Test (1990s)
+5:48 The Crusher and the Robots (2000s)
+6:42 Then Versus Now
+7:12 Ten Mishaps, Ten Lessons
 
 Contested / estimates: Cugnot's wall crash is a legend (marked "LEGEND SAYS" in the video). "More than a million lives saved" is Volvo's own estimate. 1.5 billion cars worldwide is an industry estimate. Robotaxi ride numbers are company-reported (spring 2026). Reconstructed documents and screens are illustrations.
 
