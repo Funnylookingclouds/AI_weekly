@@ -6,7 +6,7 @@ usage: make_era_music.py <meta.json> <out-dir>
   music.wav: one bed where every era has its own genre, each part loudness-matched, 0.5 s crossfades.
   Plus SFX: whoosh, burn (film burn), projector (loop), crt_on, vhs_glitch, impact, sweep, stamp, tick, riser, ding.
 """
-import json, subprocess, sys, wave
+import json, os, subprocess, sys, wave
 from pathlib import Path
 import numpy as np
 from scipy.signal import butter, lfilter
@@ -265,11 +265,11 @@ def sfx():
 
 def main():
     meta = json.load(open(sys.argv[1])); out = Path(sys.argv[2]); out.mkdir(parents=True, exist_ok=True)
-    chs = meta["chapters"]; total = meta["total"] + 6.0
+    chs = meta["chapters"]; total = max(meta["total"] + 6.0, float(os.environ.get("MUSIC_TOTAL", 0)))
     bed = np.zeros(int(SR * total)); xf = 0.5
     for i, c in enumerate(chs):
-        a = 0 if i == 0 else chs[i][ "start"] - 0.9          # era music starts with the transition (~0.9 s before the voice)
-        b = (chs[i + 1]["start"] - 0.9) if i + 1 < len(chs) else total
+        a = 0 if i == 0 else (chs[i - 1]["end"] + 0.4 if os.environ.get("ERA_AFTER_PREV") else chs[i]["start"] - 0.9)  # era music starts with the transition
+        b = ((chs[i]["end"] + 0.4 if os.environ.get("ERA_AFTER_PREV") else chs[i + 1]["start"] - 0.9)) if i + 1 < len(chs) else total
         fn, lufs = ERAS[c["id"]]
         x = loudnorm(fn(b - a + xf), lufs, out / f"_{c['id']}.wav")
         n = len(x); fade = int(SR * xf)

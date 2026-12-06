@@ -20,7 +20,8 @@ from kokoro_onnx import Kokoro
 MODEL = "/home/user/kokoro-models/kokoro-v1.0.onnx"
 VOICES = "/home/user/kokoro-models/voices-v1.0.bin"
 SR = 24000
-GAP_SENT, GAP_PARA, GAP_CHAP = 0.32, 0.55, 1.9
+GAP_SENT, GAP_PARA, GAP_CHAP = 0.32, float(os.environ.get('GAP_PARA', 0.55)), 1.9
+BEAT_AFTER = float(os.environ.get('BEAT_MISHAP', 0))  # extra pause after 'Mishap number …' sentences
 KEYWORDS = {"bertha", "karl", "benz", "cugnot", "ford", "daimler", "maybach", "getaway", "pharmacy", "hatpin", "garter",
             "shoemaker", "telegram", "ligroin", "wiesloch", "pforzheim", "mannheim", "patent", "horse", "horses", "manure",
             "wall", "flag", "dowry", "investor", "steals", "invention", "brakes", "hills", "pushed", "velo", "model",
@@ -37,7 +38,7 @@ def year(m) -> str:
 # pronunciation respellings (spoken text only; captions keep the real spelling)
 SAY = {"Cugnot": "Coon-yo", "Nicolas-Joseph": "Nicola Joseph", "Pforzheim": "Fortz-hime", "Wiesloch": "Veess-lock",
        "Patent-Motorwagen": "Patent Motor-vahgen", "Motorwagen": "Motor-vahgen", "Eugen": "Oy-gain", "Daimler": "Dime-ler",
-       "Maybach": "My-bahk", "Mannheim": "Mann-hime", "ligroin": "lig-roh-in", "Velo": "Vay-lo", "Bohlin": "Boo-leen", "DeLorean": "Deh-Lorian", "EV1": "E V one", "GM": "G M", "A-Class": "A Class", "Paddock": "Paddock"}
+       "Maybach": "My-bahk", "Mannheim": "Mann-hime", "ligroin": "lig-roh-in", "Velo": "Vay-lo", "Bohlin": "Boo-leen", "DeLorean": "Deh-Lorian", "EV1": "E V one", "GM": "G M", "A-Class": "A Class", "Driscoll": "Driss-coll", "Nader": "Nay-der", "Prius": "Pree-us", "robotaxis": "robo-taxis", "Paddock": "Paddock"}
 def say(s: str) -> str:
     s = re.sub(r"\b1[0-9]{3}\b", year, s)
     for a, b in SAY.items(): s = re.sub(rf"\b{re.escape(a)}\b", b, s)
@@ -60,7 +61,13 @@ def chapters(md: str):
         if b.startswith("*[") or b.startswith("#") or b.startswith("Keywords:") or cur is None: continue
         txt = re.sub(r"\*\[.*?\]\*", "", b, flags=re.S).replace("⚠", "").strip()
         if not txt: continue
-        n += 1; out[-1][2].append((f"{cur}_{n:02d}", txt))
+        n += 1
+        m2 = re.match(r"^\[(\w+)([^\]]*)\]\s*", txt)  # explicit "[seg_id voice=.. speed=..]" paragraph prefix
+        if m2:
+            popts = dict(kv.split("=", 1) for kv in m2.group(2).split())
+            out[-1][2].append((m2.group(1), txt[m2.end():], popts))
+        else:
+            out[-1][2].append((f"{cur}_{n:02d}", txt, {}))
     return out
 
 def sentences(p: str):
@@ -131,7 +138,10 @@ def main():
         voice = opts.get("voice", A.voice); speed = float(opts.get("speed", A.speed))
         lang = opts.get("lang", "en-us" if voice[:1] == "a" else A.lang); gapc = float(opts.get("gap", GAP_CHAP))
         meta["chapters"].append({"id": cid, "title": title, "start": round(t, 3), "voice": voice})
-        for pi, (sid, ptxt) in enumerate(paras):
+        cvoice, cspeed, clang = voice, speed, lang
+        for pi, (sid, ptxt, popts) in enumerate(paras):
+            voice = popts.get("voice", cvoice); speed = float(popts.get("speed", cspeed))
+            lang = popts.get("lang", ("en-us" if voice[:1] == "a" else "en-gb") if "voice" in popts else clang)
             seg0 = t
             for si, s in enumerate(sentences(ptxt)):
                 spoken = say(s.replace("…", "...").replace("—", ", "))
@@ -143,8 +153,9 @@ def main():
                     words.append({"word": re.sub(r"^[^\w']+|[^\w']+$", "", tok), "display": tok, "start": round(t + ws, 3), "end": round(t + we, 3),
                                   "segment": sid, "keyword": clean in KEYWORDS or bool(re.match(r"^\d", clean))})
                 audio.append(a); t += len(a) / SR
-                audio.append(np.zeros(int(SR * GAP_SENT), np.float32)); t += GAP_SENT
-            meta["segments"].append({"id": sid, "start": round(seg0, 3), "end": round(t, 3), "text": ptxt})
+                g_ = GAP_SENT + (BEAT_AFTER if s.lower().startswith("mishap number") else 0)
+                audio.append(np.zeros(int(SR * g_), np.float32)); t += g_
+            meta["segments"].append({"id": sid, "start": round(seg0, 3), "end": round(t, 3), "text": ptxt, "voice": voice})
             audio.append(np.zeros(int(SR * GAP_PARA), np.float32)); t += GAP_PARA
         meta["chapters"][-1]["end"] = round(t, 3)
         audio.append(np.zeros(int(SR * gapc), np.float32)); t += gapc

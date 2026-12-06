@@ -1,0 +1,297 @@
+{
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "COLD OPEN",
+   "start": 0.25,
+   "voice": "bm_george",
+   "end": 21.616
+  },
+  {
+   "id": "ink",
+   "title": "THE WAGON THAT HIT A WALL",
+   "start": 24.816,
+   "voice": "bm_george",
+   "end": 119.217
+  },
+  {
+   "id": "silent",
+   "title": "FASTER THAN WALKING, BARELY",
+   "start": 123.817,
+   "voice": "bm_lewis",
+   "end": 198.677
+  },
+  {
+   "id": "fifties",
+   "title": "FINS, BELTS AND A BOOK",
+   "start": 203.277,
+   "voice": "am_michael",
+   "end": 252.687
+  },
+  {
+   "id": "seventies",
+   "title": "PEACE, LOVE AND EMPTY TANKS",
+   "start": 257.287,
+   "voice": "am_puck",
+   "end": 282.107
+  },
+  {
+   "id": "eighties",
+   "title": "THE FUTURE ARRIVES, AND GOES BROKE",
+   "start": 286.707,
+   "voice": "af_bella",
+   "end": 308.467
+  },
+  {
+   "id": "nineties",
+   "title": "THE MOOSE TEST",
+   "start": 313.067,
+   "voice": "bf_emma",
+   "end": 345.899
+  },
+  {
+   "id": "y2k",
+   "title": "THE CRUSHER AND THE ROBOTS",
+   "start": 350.499,
+   "voice": "af_sarah",
+   "end": 400.355
+  },
+  {
+   "id": "today",
+   "title": "THEN VERSUS NOW",
+   "start": 404.955,
+   "voice": "am_fenrir",
+   "end": 430.429
+  },
+  {
+   "id": "end",
+   "title": "ENDING",
+   "start": 435.029,
+   "voice": "bm_george",
+   "end": 461.836
+  }
+ ],
+ "segments": [
+  {
+   "id": "cold_01",
+   "start": 0.25,
+   "end": 20.666,
+   "text": "The car took two hundred and fifty years to go from walking pace to four hundred kilometres an hour. Along the way, it crashed into walls, blew up traffic lights, got crushed by its own maker\u2026 and failed a test involving a moose. Ten disasters. And every single one made the car better.",
+   "voice": "bm_george"
+  },
+  {
+   "id": "ink_01",
+   "start": 24.816,
+   "end": 44.612,
+   "text": "Paris, 1769. Nicolas-Joseph Cugnot builds a steam wagon to pull cannons. Top speed? About walking pace. Steering? Barely. Legend says it smashed straight into a wall. Mishap number one.",
+   "voice": "bm_george"
+  },
+  {
+   "id": "ink_sandy1",
+   "start": 45.562,
+   "end": 50.191,
+   "text": "Walking pace. Into a wall. Impressive.",
+   "voice": "bf_lily"
+  },
+  {
+   "id": "ink_light",
+   "start": 51.141,
+   "end": 72.644,
+   "text": "A hundred years later, London tries to fix traffic before cars even exist. In 1868, the world's first traffic light goes up outside Parliament. It runs on gas. Weeks later, it explodes, injuring the policeman working it. Mishap number two.",
+   "voice": "bm_george"
+  },
+  {
+   "id": "ink_patent",
+   "start": 73.594,
+   "end": 85.946,
+   "text": "Then, in 1886, Karl Benz patents a vehicle powered by a gas engine. The modern car is born. There's just one problem: hardly anyone wants one.",
+   "voice": "bm_george"
+  },
+  {
+   "id": "ink_02",
+   "start": 86.896,
+   "end": 110.149,
+   "text": "So in 1888, his wife Bertha takes the car without asking, packs her two teenage sons, and drives about a hundred kilometres to her mother's house. When the fuel runs low, she buys it at a pharmacy. When the brakes wear out, she has a shoemaker nail leather onto them. According to the company, that's an early brake lining.",
+   "voice": "bm_george"
+  },
+  {
+   "id": "ink_sandy2",
+   "start": 111.099,
+   "end": 118.267,
+   "text": "First road trip. First fuel stop. First repair. One afternoon.",
+   "voice": "bf_lily"
+  },
+  {
+   "id": "silent_01",
+   "start": 123.817,
+   "end": 139.624,
+   "text": "England, 1896. Walter Arnold roars through a village at a shocking eight miles per hour. A policeman chases him down on a bicycle. The world's first speeding ticket. Mishap number three.",
+   "voice": "bm_lewis"
+  },
+  {
+   "id": "silent_driscoll",
+   "start": 140.574,
+   "end": 154.462,
+   "text": "The same year brought a darker first. In London, a demonstration car hit a pedestrian at about four miles an hour. Bridget Driscoll became Britain's first road death. Cars were no longer a toy.",
+   "voice": "bm_lewis"
+  },
+  {
+   "id": "silent_02",
+   "start": 155.412,
+   "end": 171.624,
+   "text": "And just starting one was dangerous. You turned a crank by hand. If the engine kicked back, the crank could break your arm. Mishap number four. So in 1912, Cadillac sold a car with an electric starter.",
+   "voice": "bm_lewis"
+  },
+  {
+   "id": "silent_03",
+   "start": 172.574,
+   "end": 187.785,
+   "text": "Meanwhile, Henry Ford put the Model T on a moving line. Building one car went from twelve and a half hours to ninety-three minutes. The price fell from eight hundred and fifty dollars to about two hundred and sixty. Fifteen million were built.",
+   "voice": "bm_lewis"
+  },
+  {
+   "id": "silent_sandy",
+   "start": 188.735,
+   "end": 191.444,
+   "text": "Any colour you like\u2026 as long as it's black.",
+   "voice": "bf_lily"
+  },
+  {
+   "id": "silent_rehook",
+   "start": 192.394,
+   "end": 197.727,
+   "text": "But faster cars brought a new problem. What happens when they stop\u2026 suddenly?",
+   "voice": "bm_lewis"
+  },
+  {
+   "id": "fifties_01",
+   "start": 203.277,
+   "end": 214.668,
+   "text": "By the nineteen fifties, cars had tail fins, chrome and enormous engines. What they didn't have was a proper seatbelt. Mishap number five.",
+   "voice": "am_michael"
+  },
+  {
+   "id": "fifties_02",
+   "start": 215.618,
+   "end": 229.89,
+   "text": "In 1959, Volvo engineer Nils Bohlin introduced the three-point belt. And Volvo let every carmaker use the design, for free. Volvo estimates it has saved more than a million lives.",
+   "voice": "am_michael"
+  },
+  {
+   "id": "fifties_nader",
+   "start": 230.84,
+   "end": 247.267,
+   "text": "Not everyone was so keen on safety. In 1965, a young lawyer called Ralph Nader wrote a book called Unsafe at Any Speed. It became a bestseller. Within a year, the United States passed its first big car-safety law.",
+   "voice": "am_michael"
+  },
+  {
+   "id": "fifties_sandy",
+   "start": 248.217,
+   "end": 251.737,
+   "text": "A free belt and a book. Who knew?",
+   "voice": "bf_lily"
+  },
+  {
+   "id": "seventies_01",
+   "start": 257.287,
+   "end": 281.157,
+   "text": "Then came the seventies. Flower power. Peace signs. Vans painted like rainbows. And in 1973\u2026 the oil ran out. Well, almost. Oil prices quadrupled in months. Drivers queued for hours just to buy fuel. Mishap number six. Suddenly, big thirsty cars looked silly, and small, efficient cars took over the roads.",
+   "voice": "am_puck"
+  },
+  {
+   "id": "eighties_01",
+   "start": 286.707,
+   "end": 302.535,
+   "text": "1981. The future arrives with gull-wing doors and a stainless steel body. The DeLorean! About a hundred and thirty horsepower. Then the company went bankrupt after roughly nine thousand cars. Mishap number seven.",
+   "voice": "af_bella"
+  },
+  {
+   "id": "eighties_sandy",
+   "start": 303.485,
+   "end": 307.517,
+   "text": "It got really famous later\u2026 when a movie made it travel in time.",
+   "voice": "bf_lily"
+  },
+  {
+   "id": "nineties_01",
+   "start": 313.067,
+   "end": 338.666,
+   "text": "Nineties! Airbags, CD players\u2026 and one very embarrassing day in Sweden. October 1997. A Swedish car magazine swerves a brand-new Mercedes A-Class around an imaginary moose. And it tips over. Mishap number eight. Mercedes recalled the cars and added electronic stability control. Today, that system is required on new cars in Europe and the US.",
+   "voice": "bf_emma"
+  },
+  {
+   "id": "nineties_prius",
+   "start": 339.616,
+   "end": 344.949,
+   "text": "That same year, Toyota launched the Prius in Japan: the world's first mass-produced hybrid.",
+   "voice": "bf_emma"
+  },
+  {
+   "id": "y2k_01",
+   "start": 350.499,
+   "end": 365.154,
+   "text": "Then, the two-thousands. Everything went online. Electric cars should have, too. But GM had already taken its electric EV1 back from drivers\u2026 and crushed almost all of them. Mishap number nine.",
+   "voice": "af_sarah"
+  },
+  {
+   "id": "y2k_darpa",
+   "start": 366.104,
+   "end": 383.297,
+   "text": "In 2004, the US military's research agency offered a million dollars to any robot car that could drive itself across the desert. About a hundred and fifty miles. The best one managed seven. Nobody won. Mishap number ten.",
+   "voice": "af_sarah"
+  },
+  {
+   "id": "y2k_sandy",
+   "start": 384.247,
+   "end": 388.151,
+   "text": "Seven miles. Still better than Cugnot.",
+   "voice": "bf_lily"
+  },
+  {
+   "id": "y2k_02",
+   "start": 389.101,
+   "end": 399.405,
+   "text": "Then, in 2008, a small startup called Tesla launched the Roadster, an electric sports car powered by laptop-style batteries. Electric was back.",
+   "voice": "af_sarah"
+  },
+  {
+   "id": "today_01",
+   "start": 404.955,
+   "end": 419.313,
+   "text": "Now, then versus now. Bertha's car: less than one horsepower. A modern electric hypercar: about nineteen hundred. Top speed: sixteen kilometres an hour, versus four hundred and twelve. Cars on Earth today: about one point five billion.",
+   "voice": "am_fenrir"
+  },
+  {
+   "id": "today_robo",
+   "start": 420.263,
+   "end": 429.479,
+   "text": "And those desert robots? Today, robotaxis in American cities give hundreds of thousands of paid rides every week. With nobody in the driver's seat.",
+   "voice": "am_fenrir"
+  },
+  {
+   "id": "end_01",
+   "start": 435.029,
+   "end": 450.922,
+   "text": "Two hundred and fifty years ago, a car crashed into a wall at walking pace. Today, many cars brake on their own before you even see the wall. Ten mishaps. Ten lessons. Every crash taught us something.",
+   "voice": "bm_george"
+  },
+  {
+   "id": "end_sandy",
+   "start": 451.872,
+   "end": 455.84,
+   "text": "Next time: the plane. It crashed even more.",
+   "voice": "bf_lily"
+  },
+  {
+   "id": "end_cta",
+   "start": 456.79,
+   "end": 460.886,
+   "text": "Subscribe to Pagesand for the story of everything.",
+   "voice": "bm_george"
+  }
+ ],
+ "total": 462.436,
+ "voice": "bm_george",
+ "tts": "kokoro-v1.0 (Apache-2.0)",
+ "tail": 0.6
+}
