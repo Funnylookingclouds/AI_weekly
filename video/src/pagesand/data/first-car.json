@@ -1,0 +1,369 @@
+{
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "COLD OPEN",
+   "start": 0.25
+  },
+  {
+   "id": "ch1",
+   "title": "CHAPTER 1 \u2013 A WORLD THAT SMELLED LIKE HORSES",
+   "start": 37.284
+  },
+  {
+   "id": "ch2",
+   "title": "CHAPTER 2 \u2013 THE MAN NOBODY BELIEVED IN",
+   "start": 123.311
+  },
+  {
+   "id": "ch3",
+   "title": "CHAPTER 3 \u2013 THE CAR THAT EMBARRASSED EVERYONE",
+   "start": 201.377
+  },
+  {
+   "id": "ch4",
+   "title": "CHAPTER 4 \u2013 THE GREAT ESCAPE",
+   "start": 307.076
+  },
+  {
+   "id": "ch5",
+   "title": "CHAPTER 5 \u2013 FROM 16 KM/H TO 1.5 BILLION CARS",
+   "start": 415.378
+  },
+  {
+   "id": "end",
+   "title": "ENDING",
+   "start": 507.796
+  }
+ ],
+ "segments": [
+  {
+   "id": "cold_01",
+   "start": 0.25,
+   "end": 10.447,
+   "text": "August, 1888. Before sunrise, a mother wakes up her two teenage sons, tiptoes past her sleeping husband\u2026 and steals his invention."
+  },
+  {
+   "id": "cold_02",
+   "start": 10.997,
+   "end": 18.165,
+   "text": "It's a machine almost nobody believes in. It has three wheels, no roof, and less power than a horse."
+  },
+  {
+   "id": "cold_03",
+   "start": 18.715,
+   "end": 22.449,
+   "text": "And she's about to drive it farther than anyone ever has."
+  },
+  {
+   "id": "cold_04",
+   "start": 22.999,
+   "end": 29.143,
+   "text": "The first real road trip in history wasn't planned by the inventor. It was a getaway."
+  },
+  {
+   "id": "cold_05",
+   "start": 29.693,
+   "end": 34.834,
+   "text": "And to pull it off, she'll need a pharmacy, a hatpin, a garter\u2026 and a shoemaker."
+  },
+  {
+   "id": "ch1_01",
+   "start": 37.284,
+   "end": 41.7,
+   "text": "To understand why this matters, picture the world before the car."
+  },
+  {
+   "id": "ch1_02",
+   "start": 42.25,
+   "end": 55.349,
+   "text": "If you wanted to go somewhere, you walked, you took a train, or you used a horse. Horses were everywhere. And horses\u2026 produce things. Big cities were drowning in manure, flies, and noise."
+  },
+  {
+   "id": "ch1_03",
+   "start": 55.899,
+   "end": 72.027,
+   "text": "People had tried to replace the horse before. In 1769, a French army engineer named Nicolas-Joseph Cugnot built a steam-powered wagon to pull cannons. It was huge, it was unstable, and it was slower than walking."
+  },
+  {
+   "id": "ch1_04",
+   "start": 72.577,
+   "end": 84.353,
+   "text": "Legend says it ran straight into a wall, making it the first car crash in history. Historians aren't sure that really happened. But honestly? It sounds right."
+  },
+  {
+   "id": "ch1_05",
+   "start": 84.903,
+   "end": 103.953,
+   "text": "Then Britain made things even harder. Its 1865 Locomotive Act, the famous \"Red Flag Act\", said road vehicles could go just four miles per hour in the country and two in town. And someone had to walk sixty yards in front, carrying a red flag, to warn everyone."
+  },
+  {
+   "id": "ch1_06",
+   "start": 104.503,
+   "end": 109.495,
+   "text": "So the future had arrived\u2026 and the law told it to walk behind a man with a flag."
+  },
+  {
+   "id": "ch1_07",
+   "start": 110.045,
+   "end": 120.861,
+   "text": "What the world needed was something small, light, and powered by something other than steam. And in a little workshop in Germany, a man was trying to build exactly that."
+  },
+  {
+   "id": "ch2_01",
+   "start": 123.311,
+   "end": 130.437,
+   "text": "His name was Karl Benz. He was a brilliant engineer and, at least at first, a terrible businessman."
+  },
+  {
+   "id": "ch2_02",
+   "start": 130.987,
+   "end": 138.752,
+   "text": "His first company was falling apart. His business partner was unreliable. The money was gone."
+  },
+  {
+   "id": "ch2_03",
+   "start": 139.302,
+   "end": 144.187,
+   "text": "And then one person bet on him: a young woman named Bertha Ringer."
+  },
+  {
+   "id": "ch2_04",
+   "start": 144.737,
+   "end": 160.097,
+   "text": "Before they were even married, Bertha used part of her dowry to rescue Karl's failing company. Here's the twist: once they married, the law of the time meant she was no longer counted as an investor. Her money was now \"his\" money."
+  },
+  {
+   "id": "ch2_05",
+   "start": 160.647,
+   "end": 175.303,
+   "text": "Karl spent years on one obsession: a small engine that ran on fuel instead of steam, light enough to carry itself. He failed again and again. Debts piled up. Friends thought he was wasting his life."
+  },
+  {
+   "id": "ch2_06",
+   "start": 175.853,
+   "end": 187.309,
+   "text": "But on the 29th of January, 1886, he filed German patent number 37435, for a \"vehicle powered by a gas engine.\""
+  },
+  {
+   "id": "ch2_07",
+   "start": 187.859,
+   "end": 193.214,
+   "text": "Today, many historians call that patent the birth certificate of the automobile."
+  },
+  {
+   "id": "ch2_08",
+   "start": 193.764,
+   "end": 198.927,
+   "text": "There was just one problem. He had built the future\u2026 and nobody wanted it."
+  },
+  {
+   "id": "ch3_01",
+   "start": 201.377,
+   "end": 210.785,
+   "text": "Meet the Benz Patent-Motorwagen. Three wheels. A single-cylinder engine. About three quarters of one horsepower."
+  },
+  {
+   "id": "ch3_02",
+   "start": 211.335,
+   "end": 216.327,
+   "text": "That's right. Less than one horse. To replace horses."
+  },
+  {
+   "id": "ch3_03",
+   "start": 216.877,
+   "end": 224.557,
+   "text": "Its top speed was about sixteen kilometres an hour, around ten miles per hour. A fit cyclist could beat it."
+  },
+  {
+   "id": "ch3_04",
+   "start": 225.107,
+   "end": 239.805,
+   "text": "Karl showed it off in the streets of Mannheim in July 1886.  During one early test, it reportedly hit a wall. People pointed. People laughed. Some called it a noisy, smelly toy."
+  },
+  {
+   "id": "ch3_05",
+   "start": 240.355,
+   "end": 250.553,
+   "text": "And Karl? Karl was a perfectionist. He kept fixing, tweaking, testing\u2026 mostly close to home, on short trips, where nothing could go wrong."
+  },
+  {
+   "id": "ch3_06",
+   "start": 251.103,
+   "end": 255.519,
+   "text": "Which meant nobody had ever seen what this machine could really do."
+  },
+  {
+   "id": "ch3_07",
+   "start": 256.069,
+   "end": 275.909,
+   "text": "And Karl wasn't alone. Just down the road, in Stuttgart, two other engineers, Gottlieb Daimler and Wilhelm Maybach, were racing to build their own motor vehicles.  The two men who started the car industry worked only about a hundred kilometres apart, and, as far as historians know, never met."
+  },
+  {
+   "id": "ch3_08",
+   "start": 276.459,
+   "end": 281.579,
+   "text": "Somebody had to prove that a car was more than a toy. And fast."
+  },
+  {
+   "id": "ch3_09",
+   "start": 282.129,
+   "end": 289.894,
+   "text": "The car sat in the workshop. Sales were close to zero. The family's money was running out again."
+  },
+  {
+   "id": "ch3_10",
+   "start": 290.444,
+   "end": 298.081,
+   "text": "Bertha had put her dowry, her future, and her family into this machine. She was not going to watch it die in a shed."
+  },
+  {
+   "id": "ch3_11",
+   "start": 298.631,
+   "end": 304.626,
+   "text": "So she made a decision. A decision Karl would only find out about\u2026 by telegram."
+  },
+  {
+   "id": "ch4_01",
+   "start": 307.076,
+   "end": 315.844,
+   "text": "Early one morning in August 1888, Bertha Benz rolled the car out with her sons, Eugen, fifteen, and Richard, thirteen."
+  },
+  {
+   "id": "ch4_02",
+   "start": 316.394,
+   "end": 327.743,
+   "text": "Her plan: drive to her mother's house in Pforzheim. About a hundred kilometres away. Around sixty-five miles. Nobody had ever driven a car that far."
+  },
+  {
+   "id": "ch4_03",
+   "start": 328.293,
+   "end": 344.293,
+   "text": "There were no gas stations. No road signs. No mechanics. The roads were built for horses and carts. If anything broke, they were on their own. Bertha was thirty-nine years old, and she had never done anything like this."
+  },
+  {
+   "id": "ch4_04",
+   "start": 344.843,
+   "end": 357.259,
+   "text": "First problem: fuel. The tiny tank ran low. So Bertha stopped at a pharmacy in the town of Wiesloch and bought a cleaning solvent called ligroin, which could power the engine."
+  },
+  {
+   "id": "ch4_05",
+   "start": 357.809,
+   "end": 362.801,
+   "text": "That little pharmacy is now often called the world's first filling station."
+  },
+  {
+   "id": "ch4_06",
+   "start": 363.351,
+   "end": 369.346,
+   "text": "Second problem: the fuel line clogged. Bertha pulled out her hatpin and cleared it."
+  },
+  {
+   "id": "ch4_07",
+   "start": 369.896,
+   "end": 376.04,
+   "text": "Third problem: an ignition wire shorted out. So she used her garter to insulate it."
+  },
+  {
+   "id": "ch4_08",
+   "start": 376.59,
+   "end": 385.081,
+   "text": "Fourth problem: hills. Less than one horsepower does not climb hills. So Eugen and Richard got out\u2026 and pushed."
+  },
+  {
+   "id": "ch4_09",
+   "start": 385.631,
+   "end": 399.689,
+   "text": "Fifth problem: the brakes. They were just wooden blocks, and they were wearing away.  The story goes that she stopped at a shoemaker and had him nail leather onto them. Some call it the first brake pads in history."
+  },
+  {
+   "id": "ch4_10",
+   "start": 400.239,
+   "end": 409.071,
+   "text": "And as the sun went down, a strange machine rattled into Pforzheim, with a mother at the controls and two exhausted boys on board."
+  },
+  {
+   "id": "ch4_11",
+   "start": 409.621,
+   "end": 412.928,
+   "text": "She sent her husband a telegram: she had made it."
+  },
+  {
+   "id": "ch5_01",
+   "start": 415.378,
+   "end": 425.469,
+   "text": "People had seen it with their own eyes. A woman and two kids had driven a horseless carriage across the country, and fixed it themselves along the way."
+  },
+  {
+   "id": "ch5_02",
+   "start": 426.019,
+   "end": 429.944,
+   "text": "The car wasn't a toy any more. It was proof."
+  },
+  {
+   "id": "ch5_03",
+   "start": 430.494,
+   "end": 439.433,
+   "text": "Bertha came home with a list of notes for Karl.  One of them, reportedly: add a lower gear, so the boys don't have to push up every hill."
+  },
+  {
+   "id": "ch5_04",
+   "start": 439.983,
+   "end": 451.268,
+   "text": "Orders started coming in. In 1894, Benz launched the Velo, built in a series of around twelve hundred, often called one of the first production cars ever."
+  },
+  {
+   "id": "ch5_05",
+   "start": 451.818,
+   "end": 466.197,
+   "text": "Then America took the idea and supercharged it. In 1913, Henry Ford started a moving assembly line. Building a car's chassis went from about twelve and a half hours to around an hour and a half."
+  },
+  {
+   "id": "ch5_06",
+   "start": 466.747,
+   "end": 478.459,
+   "text": "By 1925, the cheapest Model T cost just two hundred and sixty dollars. More than fifteen million were sold. Suddenly, ordinary families could own a car."
+  },
+  {
+   "id": "ch5_07",
+   "start": 479.009,
+   "end": 484.15,
+   "text": "And today? There are around one and a half billion cars on Earth."
+  },
+  {
+   "id": "ch5_08",
+   "start": 484.7,
+   "end": 499.74,
+   "text": "And here's the part that still amazes me. That family name, Benz, is still on millions of cars today. And the route Bertha drove that day is now an official tourist road in Germany: the Bertha Benz Memorial Route."
+  },
+  {
+   "id": "ch5_09",
+   "start": 500.29,
+   "end": 505.346,
+   "text": "All because one woman refused to let a great idea stay in the garage."
+  },
+  {
+   "id": "end_01",
+   "start": 507.796,
+   "end": 510.463,
+   "text": "The car was invented by a man."
+  },
+  {
+   "id": "end_02",
+   "start": 511.013,
+   "end": 515.599,
+   "text": "The road trip was invented by a woman who didn't ask for permission."
+  },
+  {
+   "id": "end_03",
+   "start": 516.149,
+   "end": 521.077,
+   "text": "Next week: two bicycle mechanics who beat the whole world into the sky."
+  }
+ ],
+ "total": 523.527,
+ "voice": "bm_george",
+ "tts": "kokoro-v1.0 (Apache-2.0)",
+ "tail": 0.6
+}

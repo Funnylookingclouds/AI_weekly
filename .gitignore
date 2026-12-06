@@ -2,3 +2,6 @@ node_modules/
 temp/*
 !temp/*.md
 video/public/voiceover.mp3
+video/public/pagesand/first-car-vo.mp3
+video/public/pagesand/music.mp3
+pagesand/temp/**/*.wav
