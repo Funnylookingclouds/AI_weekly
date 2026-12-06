@@ -8,7 +8,10 @@ Style ladder that becomes more cinematic/realistic as we approach the present:
 | 1769–1888 | Ink-wash storybook scroll (sumi-e, bristle brush engine) | bm_george | pentatonic pluck + drone |
 | 1896–1913 | Silent film (4:3, sepia, scratches, intertitles, iris) | bm_lewis | ragtime piano + projector |
 | 1950s | Mid-century UPA cartoon, flat colour, offset print | am_michael | cool jazz |
+| 1970s | Psychedelic flower power: sunburst, melting rings, groovy type, rainbow van, lava lamps | am_puck | funk 100 bpm (wah guitar, rhodes) |
 | 1980s | Synthwave neon, chrome type, VHS glitches | af_bella | synthwave 108 bpm |
+| 1990s | Eurodance & glitter: lasers, disco ball, strobe, neon checker floor, chrome-rainbow type | bf_emma | eurodance 140 bpm |
+| 2000s | Early-internet desktop (own design, no real OS branding): glossy windows, pop-ups, error cascade | af_sarah | chill electronic 92 bpm + dial-up/startup SFX |
 | Today | Swiss-grid motion graphics, split screens, counters | am_fenrir | 128 bpm electronic |
 | Ending | Cinematic 2.39:1, volumetric light, wet floor | bm_george | cinematic pad + piano |
 
@@ -27,5 +30,12 @@ Style ladder that becomes more cinematic/realistic as we approach the present:
 * Ford moving assembly line, 1913: Model T assembly time cut from about 12.5 h to about 93 min.
 * Nils Bohlin / Volvo three-point belt, 1959: the patent was made open to everyone. Volvo estimates over 1 million lives saved.
 * DeLorean DMC-12, 1981: about 130 hp, about 9,000 built, company bankrupt in 1982 (approximate).
+* Oil crisis 1973: ~$3 → ~$12 per barrel (History.com, Fortune).
+* Moose test: Teknikens Värld rolled a new Mercedes A-Class, 21 Oct 1997; Mercedes recalled it and fitted ESP as standard. ESC is required on new cars in the US (2012) and the EU (2014).
+* GM EV1: leased from 1996, taken back and crushed; about 40 survive (NPR, Smithsonian).
+* Tesla Roadster: deliveries from 2008; the pack has 6,831 laptop-style lithium-ion cells.
 * Today: electric hypercars about 1,900 hp (e.g. Rimac Nevera, 1,914 hp; 412 km/h); about 1.5 billion cars worldwide (estimate).
 * Word timings are estimated (silence gaps + phoneme counts), not forced alignment.
+
+## Fonts
+All from Fontsource / Google Fonts (SIL OFL): IM Fell English, Limelight, Fredoka, Pacifico, Monoton, Orbitron, Space Grotesk, Cinzel, Caveat Brush, VT323, Alfa Slab One, Shrikhand, Bungee, Nunito, Press Start 2P.
