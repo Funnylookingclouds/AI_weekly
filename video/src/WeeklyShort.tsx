@@ -11,6 +11,8 @@ import type { Beat } from "./types";
 const BEATS: Beat[] = (EP as { BEATS?: Beat[] }).BEATS ?? [];
 const SHOW: Show | undefined = (EP as { SHOW?: Show }).SHOW;
 const { WEEK_LABEL, SEG_COLOR } = EP;
+/** optional per-episode music bed: { src, volume, gapBoost } – gapBoost lifts the music between spoken words */
+const MUSIC: { src: string; volume?: number; gapBoost?: number } | undefined = (EP as { MUSIC?: { src: string; volume?: number; gapBoost?: number } }).MUSIC;
 import { SceneTransition, TRANSITIONS, GlitchDefs, Shockwave, LightSweep, Particles, Overlay, useBeatPulse } from "./Effects";
 
 const segOf = (t: number) => [...WORDS].reverse().find((w) => w.start <= t + 0.01)?.segment ?? "hook";
@@ -146,24 +148,38 @@ export const MAIN_FRAMES = Math.ceil(TOTAL_SEC * FPS);
 /** cold open: no separate intro – straight into the scene, brand as watermark + animated frame */
 const COLD = !!SHOW?.coldOpen;
 /** studio / club shows get the poster intro + outro with music jingles */
-const POSTER = !!SHOW && !COLD && !!(SHOW.stage || SHOW.room || SHOW.scene);
+const STUDIO = !!SHOW && !!(SHOW.stage || SHOW.room || SHOW.scene);
+const POSTER = STUDIO && !COLD;
+/** studio shows always end on the poster outro (also after a cold open) */
+const POSTER_OUTRO = STUDIO;
 const CLUB = SHOW?.scene === "club";
-const OUTRO = POSTER ? POSTER_OUT : OUTRO_FRAMES;
+const OUTRO = POSTER_OUTRO ? POSTER_OUT : OUTRO_FRAMES;
 /** poster intro is 2.5 s, shortened (min 2.0 s) when needed to keep the whole Short ≤ 58 s */
 const INTRO = COLD ? 0 : POSTER ? Math.max(120, Math.min(POSTER_IN, 58 * 60 - (Math.ceil(TOTAL_SEC * 60) - 12 + OUTRO))) : INTRO_FRAMES;
 const PINFO = SHOW?.poster ?? { title: String(WEEK_LABEL), kicker: "AI BOUNCE" };
 const T_IN = SHOW?.plates[0]?.tint ?? (CLUB ? "#ec4899" : "#7c3aed");
 const T_OUT = SHOW?.plates[SHOW.plates.length - 1]?.tint ?? T_IN;
 
+/** music level: base volume, lifted (gapBoost) when nobody is speaking – smoothed over ~0.15 s */
+const musicDuck = (t: number) => {
+  if (!MUSIC) return 1;
+  const base = MUSIC.volume ?? 1, boost = MUSIC.gapBoost ?? 1;
+  if (boost === 1) return base;
+  const near = WORDS.some((w) => t > w.start - 0.15 && t < w.end + 0.2);
+  const dist = Math.min(...WORDS.map((w) => (t < w.start ? w.start - t : t > w.end ? t - w.end : 0)));
+  const k = near ? 0 : Math.min(1, (dist - 0.15) / 0.15);
+  return base * (1 + (boost - 1) * Math.max(0, k));
+};
+
 export const WeeklyShort: React.FC = () => (
   <AbsoluteFill style={{ background: C.bg }}>
     {!COLD && <Sequence durationInFrames={INTRO} name="Intro">{POSTER ? <PosterIntro info={PINFO} tint={T_IN} club={CLUB} /> : <IntroWarp />}</Sequence>}
     <Sequence from={INTRO} durationInFrames={MAIN_FRAMES} name="Main">{SHOW ? <PresenterMain show={SHOW} /> : <Main />}</Sequence>
     {COLD && <Sequence durationInFrames={MAIN_FRAMES} name="BrandBug"><BrandBug /><Audio src={staticFile("brand/impact.wav")} volume={0.7} /></Sequence>}
-    <Sequence from={INTRO + MAIN_FRAMES - XFADE} durationInFrames={OUTRO} name="Outro"><FadeIn frames={XFADE}>{POSTER ? <PosterOutro tint={T_OUT} club={CLUB} /> : <OutroLoading />}</FadeIn></Sequence>
+    <Sequence from={INTRO + MAIN_FRAMES - XFADE} durationInFrames={OUTRO} name="Outro"><FadeIn frames={XFADE}>{POSTER_OUTRO ? <PosterOutro tint={T_OUT} club={CLUB} /> : <OutroLoading />}</FadeIn></Sequence>
     {/* music: under news + outro (classic), or under the news part only when the posters carry their own jingles */}
-    {POSTER
-      ? <Sequence from={INTRO} durationInFrames={MAIN_FRAMES}><Audio src={staticFile("music.wav")} volume={(fr) => interpolate(fr, [0, 20, MAIN_FRAMES - 24, MAIN_FRAMES], [0, 1, 1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })} /></Sequence>
+    {POSTER_OUTRO
+      ? <Sequence from={INTRO} durationInFrames={MAIN_FRAMES}><Audio src={staticFile(MUSIC?.src ?? "music.wav")} volume={(fr) => interpolate(fr, [0, COLD ? 1 : 20, MAIN_FRAMES - 24, MAIN_FRAMES], [COLD ? 1 : 0, 1, 1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }) * musicDuck(fr / FPS)} /></Sequence>
       : <Sequence from={Math.max(0, INTRO - 12)}><Audio src={staticFile("music.wav")} /></Sequence>}
   </AbsoluteFill>
 );

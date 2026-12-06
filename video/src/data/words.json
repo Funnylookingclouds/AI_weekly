@@ -1,146 +1,850 @@
 [
  {
-  "word": "This",
-  "display": "This",
+  "word": "Posts",
+  "display": "Posts",
   "start": 0.046,
-  "end": 0.221,
-  "segment": "n1",
+  "end": 0.337,
+  "segment": "hook",
   "keyword": false
  },
  {
-  "word": "week,",
-  "display": "week,",
-  "start": 0.29,
-  "end": 0.499,
-  "segment": "n1",
+  "word": "like",
+  "display": "like",
+  "start": 0.372,
+  "end": 0.511,
+  "segment": "hook",
   "keyword": false
  },
  {
-  "word": "the",
-  "display": "the",
-  "start": 0.522,
-  "end": 0.592,
-  "segment": "n1",
+  "word": "this",
+  "display": "this",
+  "start": 0.546,
+  "end": 0.685,
+  "segment": "hook",
+  "keyword": false
+ },
+ {
+  "word": "claim",
+  "display": "claim",
+  "start": 0.743,
+  "end": 0.929,
+  "segment": "hook",
   "keyword": false
  },
  {
   "word": "AI",
   "display": "AI",
-  "start": 0.65,
-  "end": 0.894,
-  "segment": "n1",
-  "keyword": false
- },
- {
-  "word": "Riemann",
-  "display": "Riemann",
-  "start": 0.964,
-  "end": 1.254,
-  "segment": "n1",
+  "start": 0.998,
+  "end": 1.265,
+  "segment": "hook",
   "keyword": true
  },
  {
-  "word": "proof",
-  "display": "proof",
-  "start": 1.312,
-  "end": 1.544,
-  "segment": "n1",
+  "word": "made",
+  "display": "made",
+  "start": 1.324,
+  "end": 1.474,
+  "segment": "hook",
   "keyword": false
  },
  {
-  "word": "passed",
-  "display": "passed",
-  "start": 1.614,
-  "end": 1.939,
-  "segment": "n1",
+  "word": "someone",
+  "display": "someone",
+  "start": 1.509,
+  "end": 1.753,
+  "segment": "hook",
   "keyword": false
  },
  {
-  "word": "its",
-  "display": "its",
-  "start": 1.985,
-  "end": 2.078,
-  "segment": "n1",
+  "word": "a",
+  "display": "a",
+  "start": 1.776,
+  "end": 1.8,
+  "segment": "hook",
   "keyword": false
  },
  {
-  "word": "computer",
-  "display": "computer",
-  "start": 2.125,
-  "end": 2.519,
-  "segment": "n1",
+  "word": "fortune",
+  "display": "fortune",
+  "start": 1.869,
+  "end": 2.159,
+  "segment": "hook",
   "keyword": true
  },
  {
-  "word": "check.",
-  "display": "check.",
-  "start": 2.566,
-  "end": 2.891,
-  "segment": "n1",
+  "word": "from",
+  "display": "from",
+  "start": 2.183,
+  "end": 2.31,
+  "segment": "hook",
+  "keyword": false
+ },
+ {
+  "word": "one",
+  "display": "one",
+  "start": 2.392,
+  "end": 2.543,
+  "segment": "hook",
+  "keyword": false
+ },
+ {
+  "word": "video.",
+  "display": "video.",
+  "start": 2.577,
+  "end": 3.053,
+  "segment": "hook",
+  "keyword": false
+ },
+ {
+  "word": "So...",
+  "display": "So...",
+  "start": 3.297,
+  "end": 3.727,
+  "segment": "hook",
+  "keyword": false
+ },
+ {
+  "word": "can",
+  "display": "can",
+  "start": 4.168,
+  "end": 4.284,
+  "segment": "hook",
+  "keyword": false
+ },
+ {
+  "word": "AI",
+  "display": "AI",
+  "start": 4.354,
+  "end": 4.598,
+  "segment": "hook",
   "keyword": true
  },
  {
-  "word": "The",
-  "display": "The",
-  "start": 3.757,
-  "end": 3.862,
-  "segment": "w1",
+  "word": "really",
+  "display": "really",
+  "start": 4.725,
+  "end": 4.992,
+  "segment": "hook",
   "keyword": false
  },
  {
-  "word": "computer",
-  "display": "computer",
-  "start": 3.92,
-  "end": 4.338,
-  "segment": "w1",
+  "word": "run",
+  "display": "run",
+  "start": 5.05,
+  "end": 5.166,
+  "segment": "hook",
+  "keyword": false
+ },
+ {
+  "word": "a",
+  "display": "a",
+  "start": 5.201,
+  "end": 5.236,
+  "segment": "hook",
+  "keyword": false
+ },
+ {
+  "word": "YouTube",
+  "display": "YouTube",
+  "start": 5.271,
+  "end": 5.55,
+  "segment": "hook",
   "keyword": true
  },
  {
-  "word": "said",
-  "display": "said",
-  "start": 4.396,
-  "end": 4.593,
-  "segment": "w1",
-  "keyword": false
- },
- {
-  "word": "yes.",
-  "display": "yes.",
-  "start": 4.663,
-  "end": 5.023,
-  "segment": "w1",
-  "keyword": false
- },
- {
-  "word": "The",
-  "display": "The",
-  "start": 5.058,
-  "end": 5.162,
-  "segment": "w1",
-  "keyword": false
- },
- {
-  "word": "humans?",
-  "display": "humans?",
-  "start": 5.22,
-  "end": 5.72,
-  "segment": "w1",
+  "word": "channel?",
+  "display": "channel?",
+  "start": 5.573,
+  "end": 5.968,
+  "segment": "hook",
   "keyword": true
  },
  {
-  "word": "Still",
-  "display": "Still",
-  "start": 5.94,
-  "end": 6.254,
-  "segment": "w1",
+  "word": "We'd",
+  "display": "We'd",
+  "start": 6.571,
+  "end": 6.757,
+  "segment": "hook",
   "keyword": false
  },
  {
-  "word": "checking.",
-  "display": "checking.",
-  "start": 6.323,
-  "end": 6.915,
-  "segment": "w1",
+  "word": "know.",
+  "display": "know.",
+  "start": 6.78,
+  "end": 7.094,
+  "segment": "hook",
+  "keyword": false
+ },
+ {
+  "word": "AI",
+  "display": "AI",
+  "start": 7.802,
+  "end": 8.092,
+  "segment": "hook",
   "keyword": true
+ },
+ {
+  "word": "makes",
+  "display": "makes",
+  "start": 8.15,
+  "end": 8.324,
+  "segment": "hook",
+  "keyword": false
+ },
+ {
+  "word": "this",
+  "display": "this",
+  "start": 8.359,
+  "end": 8.475,
+  "segment": "hook",
+  "keyword": false
+ },
+ {
+  "word": "one.",
+  "display": "one.",
+  "start": 8.533,
+  "end": 8.789,
+  "segment": "hook",
+  "keyword": false
+ },
+ {
+  "word": "Here's",
+  "display": "Here's",
+  "start": 9.497,
+  "end": 9.706,
+  "segment": "does",
+  "keyword": false
+ },
+ {
+  "word": "what",
+  "display": "what",
+  "start": 9.741,
+  "end": 9.857,
+  "segment": "does",
+  "keyword": false
+ },
+ {
+  "word": "AI",
+  "display": "AI",
+  "start": 9.915,
+  "end": 10.228,
+  "segment": "does",
+  "keyword": true
+ },
+ {
+  "word": "actually",
+  "display": "actually",
+  "start": 10.31,
+  "end": 10.704,
+  "segment": "does",
+  "keyword": false
+ },
+ {
+  "word": "does",
+  "display": "does",
+  "start": 10.739,
+  "end": 10.89,
+  "segment": "does",
+  "keyword": false
+ },
+ {
+  "word": "here:",
+  "display": "here:",
+  "start": 10.937,
+  "end": 11.227,
+  "segment": "does",
+  "keyword": false
+ },
+ {
+  "word": "it",
+  "display": "it",
+  "start": 11.749,
+  "end": 11.854,
+  "segment": "does",
+  "keyword": false
+ },
+ {
+  "word": "finds",
+  "display": "finds",
+  "start": 11.9,
+  "end": 12.144,
+  "segment": "does",
+  "keyword": false
+ },
+ {
+  "word": "the",
+  "display": "the",
+  "start": 12.179,
+  "end": 12.249,
+  "segment": "does",
+  "keyword": false
+ },
+ {
+  "word": "week's",
+  "display": "week's",
+  "start": 12.283,
+  "end": 12.481,
+  "segment": "does",
+  "keyword": false
+ },
+ {
+  "word": "news,",
+  "display": "news,",
+  "start": 12.539,
+  "end": 12.922,
+  "segment": "does",
+  "keyword": true
+ },
+ {
+  "word": "drafts",
+  "display": "drafts",
+  "start": 13.026,
+  "end": 13.305,
+  "segment": "does",
+  "keyword": false
+ },
+ {
+  "word": "the",
+  "display": "the",
+  "start": 13.34,
+  "end": 13.41,
+  "segment": "does",
+  "keyword": false
+ },
+ {
+  "word": "script,",
+  "display": "script,",
+  "start": 13.444,
+  "end": 13.851,
+  "segment": "does",
+  "keyword": true
+ },
+ {
+  "word": "voices",
+  "display": "voices",
+  "start": 14.095,
+  "end": 14.431,
+  "segment": "does",
+  "keyword": true
+ },
+ {
+  "word": "every",
+  "display": "every",
+  "start": 14.535,
+  "end": 14.779,
+  "segment": "does",
+  "keyword": false
+ },
+ {
+  "word": "character,",
+  "display": "character,",
+  "start": 14.814,
+  "end": 15.313,
+  "segment": "does",
+  "keyword": false
+ },
+ {
+  "word": "and",
+  "display": "and",
+  "start": 15.522,
+  "end": 15.638,
+  "segment": "does",
+  "keyword": false
+ },
+ {
+  "word": "writes",
+  "display": "writes",
+  "start": 15.673,
+  "end": 15.894,
+  "segment": "does",
+  "keyword": false
+ },
+ {
+  "word": "the",
+  "display": "the",
+  "start": 15.929,
+  "end": 15.998,
+  "segment": "does",
+  "keyword": false
+ },
+ {
+  "word": "code",
+  "display": "code",
+  "start": 16.033,
+  "end": 16.242,
+  "segment": "does",
+  "keyword": true
+ },
+ {
+  "word": "that",
+  "display": "that",
+  "start": 16.265,
+  "end": 16.37,
+  "segment": "does",
+  "keyword": false
+ },
+ {
+  "word": "animates",
+  "display": "animates",
+  "start": 16.416,
+  "end": 16.741,
+  "segment": "does",
+  "keyword": false
+ },
+ {
+  "word": "us.",
+  "display": "us.",
+  "start": 16.776,
+  "end": 17.055,
+  "segment": "does",
+  "keyword": false
+ },
+ {
+  "word": "What",
+  "display": "What",
+  "start": 17.159,
+  "end": 17.322,
+  "segment": "human",
+  "keyword": false
+ },
+ {
+  "word": "it",
+  "display": "it",
+  "start": 17.357,
+  "end": 17.415,
+  "segment": "human",
+  "keyword": false
+ },
+ {
+  "word": "doesn't",
+  "display": "doesn't",
+  "start": 17.449,
+  "end": 17.705,
+  "segment": "human",
+  "keyword": false
+ },
+ {
+  "word": "do:",
+  "display": "do:",
+  "start": 17.74,
+  "end": 18.053,
+  "segment": "human",
+  "keyword": false
+ },
+ {
+  "word": "a",
+  "display": "a",
+  "start": 18.239,
+  "end": 18.297,
+  "segment": "human",
+  "keyword": false
+ },
+ {
+  "word": "human",
+  "display": "human",
+  "start": 18.355,
+  "end": 18.587,
+  "segment": "human",
+  "keyword": true
+ },
+ {
+  "word": "picks",
+  "display": "picks",
+  "start": 18.657,
+  "end": 18.877,
+  "segment": "human",
+  "keyword": false
+ },
+ {
+  "word": "the",
+  "display": "the",
+  "start": 18.912,
+  "end": 18.982,
+  "segment": "human",
+  "keyword": false
+ },
+ {
+  "word": "stories,",
+  "display": "stories,",
+  "start": 19.017,
+  "end": 19.423,
+  "segment": "human",
+  "keyword": false
+ },
+ {
+  "word": "checks",
+  "display": "checks",
+  "start": 19.528,
+  "end": 19.748,
+  "segment": "human",
+  "keyword": false
+ },
+ {
+  "word": "the",
+  "display": "the",
+  "start": 19.783,
+  "end": 19.853,
+  "segment": "human",
+  "keyword": false
+ },
+ {
+  "word": "facts,",
+  "display": "facts,",
+  "start": 19.899,
+  "end": 20.247,
+  "segment": "human",
+  "keyword": true
+ },
+ {
+  "word": "and",
+  "display": "and",
+  "start": 20.491,
+  "end": 20.619,
+  "segment": "human",
+  "keyword": false
+ },
+ {
+  "word": "approves",
+  "display": "approves",
+  "start": 20.654,
+  "end": 20.967,
+  "segment": "human",
+  "keyword": true
+ },
+ {
+  "word": "every",
+  "display": "every",
+  "start": 21.014,
+  "end": 21.281,
+  "segment": "human",
+  "keyword": false
+ },
+ {
+  "word": "single",
+  "display": "single",
+  "start": 21.327,
+  "end": 21.559,
+  "segment": "human",
+  "keyword": false
+ },
+ {
+  "word": "script.",
+  "display": "script.",
+  "start": 21.594,
+  "end": 21.966,
+  "segment": "human",
+  "keyword": true
+ },
+ {
+  "word": "And",
+  "display": "And",
+  "start": 22.151,
+  "end": 22.279,
+  "segment": "money",
+  "keyword": false
+ },
+ {
+  "word": "those",
+  "display": "those",
+  "start": 22.337,
+  "end": 22.581,
+  "segment": "money",
+  "keyword": false
+ },
+ {
+  "word": "\"one",
+  "display": "\"one",
+  "start": 22.627,
+  "end": 23.022,
+  "segment": "money",
+  "keyword": false
+ },
+ {
+  "word": "video",
+  "display": "video",
+  "start": 23.069,
+  "end": 23.382,
+  "segment": "money",
+  "keyword": false
+ },
+ {
+  "word": "made",
+  "display": "made",
+  "start": 23.452,
+  "end": 23.614,
+  "segment": "money",
+  "keyword": false
+ },
+ {
+  "word": "me",
+  "display": "me",
+  "start": 23.649,
+  "end": 23.73,
+  "segment": "money",
+  "keyword": false
+ },
+ {
+  "word": "rich\"",
+  "display": "rich\"",
+  "start": 23.8,
+  "end": 24.021,
+  "segment": "money",
+  "keyword": true
+ },
+ {
+  "word": "posts?",
+  "display": "posts?",
+  "start": 24.044,
+  "end": 24.601,
+  "segment": "money",
+  "keyword": false
+ },
+ {
+  "word": "They're",
+  "display": "They're",
+  "start": 24.787,
+  "end": 25.042,
+  "segment": "money",
+  "keyword": false
+ },
+ {
+  "word": "claims",
+  "display": "claims",
+  "start": 25.077,
+  "end": 25.495,
+  "segment": "money",
+  "keyword": true
+ },
+ {
+  "word": "and",
+  "display": "and",
+  "start": 26.494,
+  "end": 26.633,
+  "segment": "money",
+  "keyword": false
+ },
+ {
+  "word": "often,",
+  "display": "often,",
+  "start": 26.691,
+  "end": 27.086,
+  "segment": "money",
+  "keyword": false
+ },
+ {
+  "word": "they're",
+  "display": "they're",
+  "start": 27.365,
+  "end": 27.574,
+  "segment": "money",
+  "keyword": false
+ },
+ {
+  "word": "selling",
+  "display": "selling",
+  "start": 27.597,
+  "end": 27.818,
+  "segment": "money",
+  "keyword": false
+ },
+ {
+  "word": "a",
+  "display": "a",
+  "start": 27.864,
+  "end": 27.887,
+  "segment": "money",
+  "keyword": false
+ },
+ {
+  "word": "course.",
+  "display": "course.",
+  "start": 27.945,
+  "end": 28.444,
+  "segment": "money",
+  "keyword": true
+ },
+ {
+  "word": "AI",
+  "display": "AI",
+  "start": 28.886,
+  "end": 29.118,
+  "segment": "money",
+  "keyword": true
+ },
+ {
+  "word": "makes",
+  "display": "makes",
+  "start": 29.188,
+  "end": 29.35,
+  "segment": "money",
+  "keyword": false
+ },
+ {
+  "word": "videos",
+  "display": "videos",
+  "start": 29.396,
+  "end": 29.664,
+  "segment": "money",
+  "keyword": false
+ },
+ {
+  "word": "faster.",
+  "display": "faster.",
+  "start": 29.71,
+  "end": 30.198,
+  "segment": "money",
+  "keyword": true
+ },
+ {
+  "word": "It",
+  "display": "It",
+  "start": 30.581,
+  "end": 30.685,
+  "segment": "money",
+  "keyword": false
+ },
+ {
+  "word": "can't",
+  "display": "can't",
+  "start": 30.732,
+  "end": 30.906,
+  "segment": "money",
+  "keyword": false
+ },
+ {
+  "word": "make",
+  "display": "make",
+  "start": 30.941,
+  "end": 31.057,
+  "segment": "money",
+  "keyword": false
+ },
+ {
+  "word": "people",
+  "display": "people",
+  "start": 31.092,
+  "end": 31.289,
+  "segment": "money",
+  "keyword": false
+ },
+ {
+  "word": "watch.",
+  "display": "watch.",
+  "start": 31.324,
+  "end": 31.695,
+  "segment": "money",
+  "keyword": true
+ },
+ {
+  "word": "Hey!",
+  "display": "Hey!",
+  "start": 32.026,
+  "end": 32.258,
+  "segment": "bouncy",
+  "keyword": false
+ },
+ {
+  "word": "I'd",
+  "display": "I'd",
+  "start": 32.293,
+  "end": 32.444,
+  "segment": "bouncy",
+  "keyword": false
+ },
+ {
+  "word": "watch!",
+  "display": "watch!",
+  "start": 32.49,
+  "end": 32.908,
+  "segment": "bouncy",
+  "keyword": true
+ },
+ {
+  "word": "You're",
+  "display": "You're",
+  "start": 33.274,
+  "end": 33.494,
+  "segment": "watt",
+  "keyword": false
+ },
+ {
+  "word": "in",
+  "display": "in",
+  "start": 33.529,
+  "end": 33.599,
+  "segment": "watt",
+  "keyword": false
+ },
+ {
+  "word": "it.",
+  "display": "it.",
+  "start": 33.645,
+  "end": 33.819,
+  "segment": "watt",
+  "keyword": false
+ },
+ {
+  "word": "Faster",
+  "display": "Faster",
+  "start": 34.197,
+  "end": 34.511,
+  "segment": "loop",
+  "keyword": true
+ },
+ {
+  "word": "tools.",
+  "display": "tools.",
+  "start": 34.546,
+  "end": 34.986,
+  "segment": "loop",
+  "keyword": false
+ },
+ {
+  "word": "Same",
+  "display": "Same",
+  "start": 35.37,
+  "end": 35.626,
+  "segment": "loop",
+  "keyword": false
+ },
+ {
+  "word": "rule:",
+  "display": "rule:",
+  "start": 35.66,
+  "end": 35.962,
+  "segment": "loop",
+  "keyword": false
+ },
+ {
+  "word": "make",
+  "display": "make",
+  "start": 36.346,
+  "end": 36.531,
+  "segment": "loop",
+  "keyword": false
+ },
+ {
+  "word": "something",
+  "display": "something",
+  "start": 36.566,
+  "end": 36.867,
+  "segment": "loop",
+  "keyword": false
+ },
+ {
+  "word": "worth",
+  "display": "worth",
+  "start": 36.903,
+  "end": 37.089,
+  "segment": "loop",
+  "keyword": true
+ },
+ {
+  "word": "watching.",
+  "display": "watching.",
+  "start": 37.135,
+  "end": 37.565,
+  "segment": "loop",
+  "keyword": false
  }
 ]

@@ -1,0 +1,77 @@
+{
+ "id": "special-ai-channel-en",
+ "language": "en",
+ "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+ "model_id": "eleven_multilingual_v2",
+ "speed": 1.15,
+ "voice_gap": 0.18,
+ "voice_settings": {
+  "stability": 0.3,
+  "style": 0.65
+ },
+ "segments": [
+  {
+   "id": "hook",
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "tts": "Posts like this claim AI made someone a fortune from one video. So… can AI really run a YouTube channel? We'd know. AI makes this one."
+  },
+  {
+   "id": "does",
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "tts": "Here's what AI actually does here: it finds the week's news, drafts the script, voices every character, and writes the code that animates us."
+  },
+  {
+   "id": "human",
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "tts": "What it doesn't do: a human picks the stories, checks the facts, and approves every single script."
+  },
+  {
+   "id": "money",
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "tts": "And those \"one video made me rich\" posts? They're claims – and often, they're selling a course. AI makes videos faster. It can't make people watch."
+  },
+  {
+   "id": "bouncy",
+   "voice_id": "fBD19tfE58bkETeiwUoC",
+   "voice_settings": {
+    "stability": 0.3,
+    "style": 0.7
+   },
+   "tts": "Hey! I'd watch!"
+  },
+  {
+   "id": "watt",
+   "voice_id": "MKlLqCItoCkvdhrxgtLv",
+   "voice_settings": {
+    "stability": 0.4,
+    "style": 0.5
+   },
+   "tts": "You're in it."
+  },
+  {
+   "id": "loop",
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "tts": "Faster tools. Same rule: make something worth watching."
+  }
+ ],
+ "display_map": {},
+ "keywords": [
+  "fortune",
+  "youtube",
+  "channel",
+  "ai",
+  "news",
+  "script",
+  "voices",
+  "code",
+  "human",
+  "facts",
+  "approves",
+  "rich",
+  "claims",
+  "course",
+  "faster",
+  "watch",
+  "worth"
+ ]
+}
