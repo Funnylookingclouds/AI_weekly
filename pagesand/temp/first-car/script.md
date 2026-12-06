@@ -1,5 +1,5 @@
 # Pagesand #1 – "The First Car Was a Disaster – Then His Wife Stole It"
-Script v1 (2026-12-06). Status: **awaiting approval**. Narrator: Brian (ElevenLabs). Target 8:00–8:30.
+Script v1 (2026-12-06). Status: **awaiting approval**. Narrator: Kokoro (voice TBD, default bm_george). Target 8:00–8:30.
 Lines in *[brackets]* are visual notes, not spoken. ⚠ marks lines that are phrased as legend or claim on purpose.
 
 ---
@@ -186,5 +186,5 @@ Next week: two bicycle mechanics who beat the whole world into the sky.
 ---
 
 ### Notes
-- Spoken words: about 1,190 (v1). At Brian ≈ 150 wpm, that is ≈ 7:55 of voice; with pauses on the gags and the 20 s end screen, ≈ 8:15. If TTS runs short, add pauses on gags (`pause_after`) rather than filler.
+- Spoken words: about 1,190 (v1). At ≈ 150 wpm, that is ≈ 7:55 of voice; with pauses on the gags and the 20 s end screen, ≈ 8:15. If TTS runs short, add pauses on gags (`pause_after`) rather than filler.
 - Facts are from `research.md`. Newly confirmed: garter insulation (Microsoft Today in Tech, Hagerty, DPMA); Model T $260 in 1925 (Consumer Guide, fordmodelt.net) and 15M+ sold. The lower gear is credited to Bertha's request, so it is phrased "reportedly".
