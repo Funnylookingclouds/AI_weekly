@@ -1,0 +1,125 @@
+{
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "COLD OPEN",
+   "start": 0.25,
+   "voice": "bm_george",
+   "end": 11.168
+  },
+  {
+   "id": "ink",
+   "title": "INK \u2013 THE FIRST WHEELS",
+   "start": 11.968,
+   "voice": "bm_george",
+   "end": 43.041
+  },
+  {
+   "id": "silent",
+   "title": "SILENT \u2013 SPEED, CRANKS AND CRASHES",
+   "start": 44.441,
+   "voice": "bm_lewis",
+   "end": 77.643
+  },
+  {
+   "id": "fifties",
+   "title": "FIFTIES \u2013 FINS AND SEATBELTS",
+   "start": 79.043,
+   "voice": "am_michael",
+   "end": 101.925
+  },
+  {
+   "id": "eighties",
+   "title": "EIGHTIES \u2013 THE FUTURE ARRIVES",
+   "start": 103.325,
+   "voice": "af_bella",
+   "end": 117.976
+  },
+  {
+   "id": "today",
+   "title": "TODAY \u2013 THEN VERSUS NOW",
+   "start": 119.176,
+   "voice": "am_fenrir",
+   "end": 133.699
+  },
+  {
+   "id": "end",
+   "title": "ENDING",
+   "start": 135.099,
+   "voice": "bm_george",
+   "end": 147.98
+  }
+ ],
+ "segments": [
+  {
+   "id": "cold_01",
+   "start": 0.25,
+   "end": 10.618,
+   "text": "The car took two hundred and fifty years to go from walking pace to four hundred kilometres an hour. And almost every step forward started with a disaster."
+  },
+  {
+   "id": "ink_01",
+   "start": 11.968,
+   "end": 27.499,
+   "text": "Paris, 1769. Nicolas-Joseph Cugnot builds a steam wagon to pull cannons. Top speed? About walking pace. Legend says it smashed straight into a wall. Mishap number one."
+  },
+  {
+   "id": "ink_02",
+   "start": 28.049,
+   "end": 42.491,
+   "text": "A century later, in 1888, Bertha Benz quietly takes her husband's new motor car, without asking. She drives about a hundred kilometres. And the fuel? She buys it at a pharmacy."
+  },
+  {
+   "id": "silent_01",
+   "start": 44.441,
+   "end": 56.452,
+   "text": "England, 1896. Walter Arnold roars through a village at a shocking eight miles per hour. A policeman chases him down on a bicycle. The world's first speeding ticket."
+  },
+  {
+   "id": "silent_02",
+   "start": 57.002,
+   "end": 68.479,
+   "text": "Starting a car meant turning a crank by hand. If the engine kicked back, the crank could break your arm. So in 1912, Cadillac sold a car with an electric starter."
+  },
+  {
+   "id": "silent_03",
+   "start": 69.029,
+   "end": 77.093,
+   "text": "Meanwhile, Henry Ford put the Model T on a moving line. Building one car went from twelve and a half hours to ninety-three minutes."
+  },
+  {
+   "id": "fifties_01",
+   "start": 79.043,
+   "end": 86.915,
+   "text": "By the nineteen fifties, cars had tail fins, chrome and enormous engines. What they didn't have was a proper seatbelt."
+  },
+  {
+   "id": "fifties_02",
+   "start": 87.465,
+   "end": 101.375,
+   "text": "In 1959, Volvo engineer Nils Bohlin introduced the three-point belt. And Volvo let every carmaker use the design, for free. Volvo estimates it has saved more than a million lives."
+  },
+  {
+   "id": "eighties_01",
+   "start": 103.325,
+   "end": 117.426,
+   "text": "1981. The future arrives with gull-wing doors and a stainless steel body. The DeLorean! About a hundred and thirty horsepower. Then the company went bankrupt after roughly nine thousand cars. Mishap number five."
+  },
+  {
+   "id": "today_01",
+   "start": 119.176,
+   "end": 133.149,
+   "text": "Now, then versus now. Bertha's car: less than one horsepower. A modern electric hypercar: about nineteen hundred. Top speed: sixteen kilometres an hour, versus four hundred and twelve. Cars on Earth today: about one point five billion."
+  },
+  {
+   "id": "end_01",
+   "start": 135.099,
+   "end": 147.43,
+   "text": "Two hundred and fifty years ago, a car crashed into a wall at walking pace. Today, many cars brake on their own before you even see the wall. Every mishap taught us something."
+  }
+ ],
+ "total": 148.58,
+ "voice": "bm_george",
+ "tts": "kokoro-v1.0 (Apache-2.0)",
+ "tail": 0.6
+}

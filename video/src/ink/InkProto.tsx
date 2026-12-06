@@ -27,7 +27,7 @@ const vnoise = (x: number, seed: string) => { const i = Math.floor(x), f = x - i
 export const fbm = (x: number, seed: string) => vnoise(x, seed) * 0.6 + vnoise(x * 2.3, seed + "b") * 0.3 + vnoise(x * 5.1, seed + "c") * 0.1;
 export type Pt = [number, number];
 /** Catmull-Rom resample of control points into n points */
-const spline = (c: Pt[], n: number): Pt[] => {
+export const spline = (c: Pt[], n: number): Pt[] => {
   const out: Pt[] = [];
   for (let k = 0; k < n; k++) {
     const t = (k / (n - 1)) * (c.length - 1), i = Math.min(c.length - 2, Math.floor(t)), u = t - i;
@@ -96,7 +96,7 @@ export const Mass: React.FC<{ d: string; tone: number; fade?: [number, number]; 
 export const blot = (cx: number, cy: number, r: number, seed: string) => "M" + [...Array(28)].map((_, i) => { const a = (i / 28) * Math.PI * 2; const rr = r * (0.86 + 0.28 * fbm(i * 0.6, seed)); return `${(cx + Math.cos(a) * rr).toFixed(1)} ${(cy + Math.sin(a) * rr).toFixed(1)}`; }).join(" L") + " Z";
 
 // ---------------------------------------------------------------- landscape pieces
-const ridge = (x0: number, x1: number, base: number, peaks: { x: number; h: number; w: number }[], seed: string, rough = 18) => {
+export const ridge = (x0: number, x1: number, base: number, peaks: { x: number; h: number; w: number }[], seed: string, rough = 18) => {
   const pts: string[] = [`M${x0} ${base + 200}`];
   for (let x = x0; x <= x1; x += 12) {
     let h = 0; peaks.forEach((p) => { h = Math.max(h, p.h * Math.exp(-Math.abs(x - p.x) / p.w)); });

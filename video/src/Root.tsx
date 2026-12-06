@@ -17,6 +17,7 @@ import { PetRockInk, PR_LEN, PR_FPS } from "./ink/PetRockInk";
 import { VsPixelMountain, VS_LEN, VS_FPS } from "./ink/VsPixelMountain";
 import { FirstCar, FC_DURATION } from "./pagesand/FirstCar";
 import { ThumbA, ThumbB } from "./pagesand/Thumbs";
+import { CarPilot, PILOT_DURATION } from "./pagesand/pilot/CarPilot";
 import { ChannelAvatar, ChannelBanner, ChannelWatermark } from "./brand/ChannelArt";
 
 const V = { fps: FPS, width: 1080, height: 1920 } as const;
@@ -29,6 +30,7 @@ export const Root: React.FC = () => (
     <Composition id="V4Proto" component={V4Proto} durationInFrames={V4_LEN} fps={60} width={1080} height={1920} />
     <Still id="PagesandThumbA" component={ThumbA} width={1280} height={720} />
     <Still id="PagesandThumbB" component={ThumbB} width={1280} height={720} />
+    <Composition id="PagesandCarPilot" component={CarPilot} durationInFrames={PILOT_DURATION} fps={30} width={1920} height={1080} />
     <Composition id="PagesandFirstCar" component={FirstCar} durationInFrames={FC_DURATION} fps={30} width={1920} height={1080} />
     <Composition id="DocHistory" component={DocHistoryFull} durationInFrames={HIST_DURATION} fps={30} width={1920} height={1080} />
     <Composition id="DocSketches" component={DocSketches} durationInFrames={SKETCH_LEN} fps={30} width={1920} height={1080} />

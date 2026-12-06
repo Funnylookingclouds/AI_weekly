@@ -9,6 +9,9 @@ usage: kokoro_tts.py <script.md> <out-dir> <episode-id> [--voice bm_george] [--l
 * Word timings: silence gaps inside a sentence are matched to its punctuation, then words are
   spread inside each clause by phoneme count (espeak-ng). Good to ~±0.1 s, enough for captions.
 * Writes video/scripts/episodes/<id>.words.json (+ <id>.json meta) in the format the Remotion docs use.
+* Multi-voice: a heading may end with {id=ink voice=am_michael speed=1.05 lang=en-us gap=1.2} to give that
+  chapter its own id, narrator, speed, language and the pause after it. A line "Keywords: a, b, c" anywhere
+  in the script adds caption keywords.
 """
 import argparse, json, re, subprocess, sys, os
 import numpy as np, soundfile as sf
@@ -34,7 +37,7 @@ def year(m) -> str:
 # pronunciation respellings (spoken text only; captions keep the real spelling)
 SAY = {"Cugnot": "Coon-yo", "Nicolas-Joseph": "Nicola Joseph", "Pforzheim": "Fortz-hime", "Wiesloch": "Veess-lock",
        "Patent-Motorwagen": "Patent Motor-vahgen", "Motorwagen": "Motor-vahgen", "Eugen": "Oy-gain", "Daimler": "Dime-ler",
-       "Maybach": "My-bahk", "Mannheim": "Mann-hime", "ligroin": "lig-roh-in", "Velo": "Vay-lo"}
+       "Maybach": "My-bahk", "Mannheim": "Mann-hime", "ligroin": "lig-roh-in", "Velo": "Vay-lo", "Bohlin": "Boo-leen", "DeLorean": "Deh-Lorian", "Paddock": "Paddock"}
 def say(s: str) -> str:
     s = re.sub(r"\b1[0-9]{3}\b", year, s)
     for a, b in SAY.items(): s = re.sub(rf"\b{re.escape(a)}\b", b, s)
@@ -47,11 +50,14 @@ def chapters(md: str):
         b = block.strip()
         if not b: continue
         if b.startswith("## "):
-            title = re.sub(r"\s*\(\d.*?\)\s*$", "", b.split("\n")[0][3:].strip())
+            head = b.split("\n")[0][3:].strip()
+            opts = dict(kv.split("=", 1) for kv in (re.search(r"\{(.*?)\}", head).group(1).split() if "{" in head else []))
+            head = re.sub(r"\s*\{.*?\}", "", head)
+            title = re.sub(r"\s*\(\d.*?\)\s*$", "", head)
             m = re.match(r"CHAPTER (\d)", title)
-            cur = "cold" if title.startswith("COLD") else ("end" if title.startswith("ENDING") else f"ch{m.group(1)}")
-            n = 0; out.append((cur, title, [])); continue
-        if b.startswith("*[") or b.startswith("#") or cur is None: continue
+            cur = opts.get("id") or ("cold" if title.startswith("COLD") else ("end" if title.startswith("ENDING") else f"ch{m.group(1)}"))
+            n = 0; out.append((cur, title, [], opts)); continue
+        if b.startswith("*[") or b.startswith("#") or b.startswith("Keywords:") or cur is None: continue
         txt = re.sub(r"\*\[.*?\]\*", "", b, flags=re.S).replace("⚠", "").strip()
         if not txt: continue
         n += 1; out[-1][2].append((f"{cur}_{n:02d}", txt))
@@ -116,19 +122,23 @@ def main():
     A = ap.parse_args()
     os.makedirs(A.out, exist_ok=True)
     k = Kokoro(MODEL, VOICES)
-    chs = chapters(open(A.script).read())
+    md = open(A.script).read()
+    for m in re.finditer(r"^Keywords:(.*)$", md, flags=re.M): KEYWORDS.update(x.strip().lower() for x in m.group(1).split(",") if x.strip())
+    chs = chapters(md)
     audio, words, meta, t = [], [], {"chapters": [], "segments": []}, 0.25
     audio.append(np.zeros(int(SR * 0.25), np.float32))
-    for ci, (cid, title, paras) in enumerate(chs):
-        meta["chapters"].append({"id": cid, "title": title, "start": round(t, 3)})
+    for ci, (cid, title, paras, opts) in enumerate(chs):
+        voice = opts.get("voice", A.voice); speed = float(opts.get("speed", A.speed))
+        lang = opts.get("lang", "en-us" if voice[:1] == "a" else A.lang); gapc = float(opts.get("gap", GAP_CHAP))
+        meta["chapters"].append({"id": cid, "title": title, "start": round(t, 3), "voice": voice})
         for pi, (sid, ptxt) in enumerate(paras):
             seg0 = t
             for si, s in enumerate(sentences(ptxt)):
                 spoken = say(s.replace("…", "...").replace("—", ", "))
-                a, sr = k.create(spoken, voice=A.voice, speed=A.speed, lang=A.lang)
+                a, sr = k.create(spoken, voice=voice, speed=speed, lang=lang)
                 assert sr == SR
                 a = a.astype(np.float32)
-                for tok, ws, we in time_words(s, a, A.lang):
+                for tok, ws, we in time_words(s, a, lang):
                     clean = re.sub(r"[^A-Za-z0-9']", "", tok).lower()
                     words.append({"word": re.sub(r"^[^\w']+|[^\w']+$", "", tok), "display": tok, "start": round(t + ws, 3), "end": round(t + we, 3),
                                   "segment": sid, "keyword": clean in KEYWORDS or bool(re.match(r"^\d", clean))})
@@ -136,7 +146,8 @@ def main():
                 audio.append(np.zeros(int(SR * GAP_SENT), np.float32)); t += GAP_SENT
             meta["segments"].append({"id": sid, "start": round(seg0, 3), "end": round(t, 3), "text": ptxt})
             audio.append(np.zeros(int(SR * GAP_PARA), np.float32)); t += GAP_PARA
-        audio.append(np.zeros(int(SR * GAP_CHAP), np.float32)); t += GAP_CHAP
+        meta["chapters"][-1]["end"] = round(t, 3)
+        audio.append(np.zeros(int(SR * gapc), np.float32)); t += gapc
         print(f"{cid}: {title} → {t:.1f}s", flush=True)
     wav = os.path.join(A.out, "voiceover_raw.wav")
     sf.write(wav, np.concatenate(audio), SR)
