@@ -225,6 +225,39 @@ const Smoke: React.FC<{ f: number; x: number }> = ({ f, x }) => {
   return <>{[...Array(8)].map((_, i) => { const age = ((twos(f) + i * 6) % 48) / 48; return <sprite key={i} position={[x + 1.2 + age * 2.2, 0.8 + age * 1.2, 0.4]} scale={[0.4 + age * 1.4, 0.4 + age * 1.4, 1]}><spriteMaterial map={puff} transparent opacity={(1 - age) * 0.7} depthWrite={false} /></sprite>; })}</>;
 };
 
+/** the stickman world at test-local frame f (no captions/audio) – for embedding in an episode */
+export const StickWorld: React.FC<{ f: number }> = ({ f }) => {
+  const { cam, id } = shotAt(f); const cast = castAt(f); const cx = carX(f); const t = T();
+  return <AbsoluteFill>
+    <ThreeCanvas width={1920} height={1080} shadows linear={false} gl={{ antialias: true }}>
+      <CamRig c={cam} />
+      <StickSet f={f} cx={cx} cast={cast} t={t} />
+    </ThreeCanvas>
+    <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(90,40,90,0.10), rgba(255,170,90,0.10))", mixBlendMode: "multiply" }} />
+    <Overlay f={f} shot={id} />
+    <Grain id="gsw" o={0.25} />
+    <Vignette a={0.4} />
+  </AbsoluteFill>;
+};
+
+const StickSet: React.FC<{ f: number; cx: number; cast: Cast; t: ReturnType<typeof T> }> = ({ f, cx, cast, t }) => <>
+        <color attach="background" args={["#f2b48a"]} />
+        <fog attach="fog" args={["#e9a982", 18, 70]} />
+        <ambientLight intensity={1.0} color="#d4c4ee" />
+        <directionalLight position={[-20, 7, 10]} intensity={2.2} color="#ffc98a" castShadow shadow-mapSize={[2048, 2048]} shadow-camera-left={-22} shadow-camera-right={22} shadow-camera-top={12} shadow-camera-bottom={-8} />
+        <Sky f={f} />
+        <Street />
+        {[[-17.3, 4.4, 5, 1], [-12.8, 4.4, 6, 2], [-8.2, 4.6, 4.6, 0], [-3.6, 4.4, 5.6, 1], [0, 2.6, 5.4, 3], [2.95, 3.0, 5.0, 2]].map(([x, w, h, s], i) => <House key={i} x={x} w={w} h={h} seed={s} />)}
+        <KarlWindow f={f} />
+        <mesh position={[DOOR_B[0], 1.05, -1.98]}><planeGeometry args={[0.9, 2.1]} /><meshBasicMaterial color="#3a2618" /></mesh>
+        <Workshop />
+        {[...Array(10)].map((_, i) => <mesh key={i} position={[-40 + i * 9, 4 + rnd(i) * 3, -22]}><boxGeometry args={[7, 8 + rnd(i * 3) * 6, 1]} /><meshBasicMaterial color="#8a5a6a" /></mesh>)}
+        <group position={[0, 0, carZ(f)]}><MotorWagen x={cx} running={f > t.putt} f={f} /><Smoke f={f} x={cx} /></group>
+        <Stick costume="bertha" pose={cast.b.pose} pos={cast.b.pos} h={1.75} f={f} />
+        <Stick costume="boy1" pose={cast.e.pose} pos={cast.e.pos} h={1.55} f={f} />
+        <Stick costume="boy2" pose={cast.r.pose} pos={cast.r.pos} h={1.42} f={f} />
+</>;
+
 export const StickTest: React.FC = () => {
   const f = useCurrentFrame(); const t = T();
   const { cam, id } = shotAt(f); const cast = castAt(f); const cx = carX(f);

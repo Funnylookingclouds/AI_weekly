@@ -31,7 +31,7 @@ const Captions: React.FC<{ f: number }> = ({ f }) => {
 const Tag: React.FC<{ x: number; y: number; s: number; children: React.ReactNode; rot?: number; bg?: string; color?: string; size?: number }> = ({ x, y, s, children, rot = -3, bg = "#fbf4e2", color = INK, size = 44 }) =>
   s <= 0.01 ? null : <div style={{ position: "absolute", left: x, top: y, transform: `translate(-50%,-50%) rotate(${rot}deg) scale(${s})`, background: bg, color, fontFamily: FONT.slab, fontSize: size, padding: "6px 22px", border: `5px solid ${INK}`, boxShadow: `6px 6px 0 ${INK}`, whiteSpace: "nowrap" }}>{children}</div>;
 
-const OverlayA: React.FC<{ f: number; cam: ReturnType<typeof camAt> }> = ({ f, cam }) => {
+export const OverlayA: React.FC<{ f: number; cam: ReturnType<typeof camAt> }> = ({ f, cam }) => {
   const a = A();
   const frozen = f >= a.freezeAt && f < a.rew;
   const rewinding = f >= a.rew && f < a.rewEnd;
@@ -51,14 +51,14 @@ const OverlayA: React.FC<{ f: number; cam: ReturnType<typeof camAt> }> = ({ f, c
     {f > a.top + 12 && f < a.steer && <Tag x={1400} y={300} s={pop(f, a.top + 20)} rot={-2} size={32} bg="#f2b632">= THAT GUY, WALKING</Tag>}
     <Tag x={1350} y={190} s={pop(f, a.steer + 4) * (f < a.and ? 1 : 0)} rot={-4} bg="#d9483b" color="#fbf4e2">STEERING: BARELY</Tag>
     {/* crash */}
-    {f >= a.crash && f < a.crash + 70 && <svg width={1920} height={1080} style={{ position: "absolute" }}><g transform={`translate(1450 300) scale(${pop(f, a.crash, 8, 240) * 0.8}) rotate(-8)`}>
+    {f >= a.crash && f < a.crash + 36 && <svg width={1920} height={1080} style={{ position: "absolute" }}><g transform={`translate(1450 300) scale(${pop(f, a.crash, 8, 240) * 0.8}) rotate(-8)`}>
       {[...Array(14)].map((_, i) => { const ang = (i / 14) * Math.PI * 2; return <path key={i} d={`M${Math.cos(ang) * 120} ${Math.sin(ang) * 80} L${Math.cos(ang + 0.15) * 300} ${Math.sin(ang + 0.15) * 210} L${Math.cos(ang + 0.3) * 120} ${Math.sin(ang + 0.3) * 80}`} fill="#f2b632" stroke={INK} strokeWidth={7} />; })}
       <ellipse rx={220} ry={150} fill="#f2b632" stroke={INK} strokeWidth={9} /><text textAnchor="middle" y={30} fontFamily={FONT.slab} fontSize={110} fill="#d9483b" stroke={INK} strokeWidth={4}>CRASH!</text></g></svg>}
     {f >= a.crash + 10 && <Tag x={330} y={140} s={pop(f, a.crash + 10)} rot={-5} bg="#d9483b" color="#fbf4e2" size={36}>LEGEND SAYS…</Tag>}
   </>;
 };
 
-const OverlayB: React.FC<{ f: number; cam: ReturnType<typeof camAt> }> = ({ f, cam }) => {
+export const OverlayB: React.FC<{ f: number; cam: ReturnType<typeof camAt> }> = ({ f, cam }) => {
   const b = B();
   const callout = (part: "cylinder" | "flywheel", at: number, text: string, sub: string, dx: number, dy: number) => {
     const s = pop(f, at); if (s <= 0.01) return null;
@@ -86,7 +86,7 @@ const OverlayB: React.FC<{ f: number; cam: ReturnType<typeof camAt> }> = ({ f, c
   </>;
 };
 
-const OverlayC: React.FC<{ f: number; cam: ReturnType<typeof camAt> }> = ({ f, cam }) => {
+export const OverlayC: React.FC<{ f: number; cam: ReturnType<typeof camAt> }> = ({ f, cam }) => {
   const c = C(); const t = progress(f);
   const km = Math.round(t * 106);
   const label = (name: string, at: readonly [number, number], s: number, color = INK) => {
@@ -151,6 +151,24 @@ export const Car3DTest: React.FC = () => {
         .map(([at, n, v], i) => <Sequence key={i} from={at as number} durationInFrames={90}><Audio src={staticFile(`pagesand/car/${n}.mp3`)} volume={v as number} /></Sequence>)}
     </AbsoluteFill>
   );
+};
+/** one 3D scene at scene-local frame t (for embedding in an episode) */
+export const World3D: React.FC<{ scene: "A" | "B" | "C"; t: number }> = ({ scene, t }) => {
+  const cam = scene === "A" ? camAt(crashKeys(), t) : scene === "B" ? camAt(engineKeys(), t) : camAt(routeKeys(), t);
+  const sh = scene === "A" ? crashShake(t) : scene === "B" ? engineShake(t) : { x: 0, y: 0 };
+  return <AbsoluteFill>
+    <ThreeCanvas width={1920} height={1080} shadows linear={false} gl={{ antialias: true }}>
+      <CamRig c={cam} shake={sh} />
+      {scene === "A" && <SceneCrash f={t} />}
+      {scene === "B" && <SceneEngine f={t} />}
+      {scene === "C" && <SceneRoute f={t} />}
+    </ThreeCanvas>
+    {scene === "A" && <OverlayA f={t} cam={cam} />}
+    {scene === "B" && <OverlayB f={t} cam={cam} />}
+    {scene === "C" && <OverlayC f={t} cam={cam} />}
+    <Grain id={"gw" + scene} o={scene === "B" ? 0.18 : 0.3} />
+    <Vignette a={scene === "B" ? 0.7 : 0.35} />
+  </AbsoluteFill>;
 };
 // keep imports used
 void wagonX; void routeAt; void wf; void lerp;

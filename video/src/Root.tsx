@@ -18,7 +18,7 @@ import { VsPixelMountain, VS_LEN, VS_FPS } from "./ink/VsPixelMountain";
 import { FirstCar, FC_DURATION } from "./pagesand/FirstCar";
 import { ThumbA, ThumbB } from "./pagesand/Thumbs";
 import { CarPilot, PILOT_DURATION } from "./pagesand/pilot/CarPilot";
-import { CarFull, PILOT_DURATION as CAR_FULL_DURATION } from "./pagesand/car/CarPilot";
+import { CarFull, CarHybrid, PILOT_DURATION as CAR_FULL_DURATION } from "./pagesand/car/CarPilot";
 import { ThumbCarA, ThumbCarB } from "./pagesand/car/Thumbs";
 import { Car3DTest, DURATION_3D } from "./pagesand/car3d/Car3DTest";
 import { StickTest, STICK_DURATION } from "./pagesand/car3d/StickTest";
@@ -37,6 +37,7 @@ export const Root: React.FC = () => (
     <Still id="PagesandCarThumbA" component={ThumbCarA} width={1280} height={720} />
     <Still id="PagesandCarThumbB" component={ThumbCarB} width={1280} height={720} />
     <Composition id="PagesandCarFull" component={CarFull} durationInFrames={CAR_FULL_DURATION} fps={30} width={1920} height={1080} />
+    <Composition id="PagesandCarHybrid" component={CarHybrid} durationInFrames={CAR_FULL_DURATION} fps={30} width={1920} height={1080} />
     <Composition id="PagesandCar3DTest" component={Car3DTest} durationInFrames={DURATION_3D} fps={30} width={1920} height={1080} />
     <Composition id="PagesandStickTest" component={StickTest} durationInFrames={STICK_DURATION} fps={30} width={1920} height={1080} />
       <Composition id="PagesandCarPilot" component={CarPilot} durationInFrames={PILOT_DURATION} fps={30} width={1920} height={1080} />

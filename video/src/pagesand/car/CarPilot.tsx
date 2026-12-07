@@ -1,6 +1,7 @@
 /** Pagesand style-shift pilot: "From 4 km/h to 412" – every era has its own look, light, narrator and music.
  * Ink wash (1769/1888) → silent film (1896–1913) → 1950s limited animation → 80s cel anime on VHS → Swiss motion graphics (today)
  * → cinematic close. Cold open flashes through all of them. */
+import { HybridInsert, HybridSfx, insertLight } from "./hybrid";
 import React from "react";
 import { AbsoluteFill, Audio, Sequence, staticFile, useCurrentFrame, interpolate } from "remotion";
 import { F, W, H, FPS, clamp, lerp, wf, sf, eraAt, eraStart, eraVoice, ERA_IDS, EraId, PILOT_DURATION, WORDS, Word, MISHAPS, META, rnd, roll, Easing, LAST_WORD, TRANS, ENDSCREEN, isSandy } from "./core";
@@ -198,13 +199,14 @@ const GROUPS: G[] = (() => {
   });
   return out;
 })();
-const Captions: React.FC<{ f: number }> = ({ f }) => {
+const Captions: React.FC<{ f: number; light?: boolean }> = ({ f, light }) => {
   const t = f / FPS;
   const g = GROUPS.find((x) => t >= x.s - 0.05 && t <= x.e + 0.2);
   if (!g) return null;
   const era = g.seg.split("_")[0] as EraId;
   const base: React.CSSProperties = { position: "absolute", left: 0, right: 0, display: "flex", justifyContent: "center", gap: 18, pointerEvents: "none" };
   const st = (w: Word, on: boolean, act: boolean): React.CSSProperties => {
+    if (light) return { fontFamily: F.brush, fontSize: 70, color: w.keyword ? "#f2b632" : "#fbf4e2", WebkitTextStroke: "9px #13110f", paintOrder: "stroke", opacity: on ? 1 : 0.5, borderBottom: act ? "5px solid #f2b632" : "5px solid transparent" } as React.CSSProperties;
     switch (era) {
       case "ink": return { fontFamily: F.brush, fontSize: 70, color: w.keyword ? INK.seal : INK.ink, opacity: on ? 0.95 : 0.35, borderBottom: act ? `5px solid ${INK.seal}` : "5px solid transparent" };
       case "silent": return { fontFamily: F.fell, fontSize: 60, color: w.keyword ? "#f3d27a" : SIL.light, opacity: on ? 1 : 0.45, borderBottom: act ? `3px solid ${SIL.light}` : "3px solid transparent" };
@@ -285,7 +287,8 @@ const EndScreen: React.FC<{ f: number }> = ({ f }) => {
 // ------------------------------------------------------------------ composition
 const cue = (from: number, src: string, vol = 0.6, dur = 60) => <Sequence key={src + from} from={Math.max(0, from)} durationInFrames={dur}><Audio src={staticFile(`pagesand/car/${src}.mp3`)} volume={vol} /></Sequence>;
 
-export const CarFull: React.FC = () => {
+export const CarHybrid: React.FC = () => <CarFull hybrid />;
+export const CarFull: React.FC<{ hybrid?: boolean }> = ({ hybrid }) => {
   const f = useCurrentFrame();
   const era = eraAt(f);
   const E = (e: EraId) => eraStart(e);
@@ -320,8 +323,9 @@ export const CarFull: React.FC = () => {
       {era === "y2k" && <Y2KEra />}
       {era === "today" && <TodayEra />}
       {era === "end" && <CineEra />}
+      {hybrid && <HybridInsert f={f} />}
       <MishapStamp f={f} />
-      <Captions f={f} />
+      <Captions f={f} light={!!hybrid && insertLight(f)} />
       <SandyOverlay f={f} />
       <ChapterCard era={era} f={f} />
       <EndScreen f={f} />
@@ -331,6 +335,7 @@ export const CarFull: React.FC = () => {
       <Audio src={staticFile("pagesand/car/vo.mp3")} />
       <Audio src={staticFile("pagesand/car/music.mp3")} volume={(fr) => interpolate(fr, [0, 10, ENDSCREEN, ENDSCREEN + 60, PILOT_DURATION - 40, PILOT_DURATION], [0.9, 1, 1, 1.3, 1.3, 0], clamp)} />
       {sfx}
+      {hybrid && <HybridSfx />}
     </AbsoluteFill>
   );
 };

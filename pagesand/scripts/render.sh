@@ -14,7 +14,7 @@ i=0; : > ../$WD/list.txt
 for ((s=0; s<N; s+=CH)); do
   e=$((s+CH-1)); [ $e -ge $N ] && e=$((N-1))
   f=../$WD/part_$(printf %03d $i).mkv
-  [ -s "$f" ] || npx remotion render ../$WD/bundle "$COMP" "$f" --frames=$s-$e --codec=h264 --audio-codec=pcm-16 --video-bitrate=10M --log=error --concurrency=4
+  [ -s "$f" ] || npx remotion render ../$WD/bundle "$COMP" "$f" --frames=$s-$e --codec=h264 --audio-codec=pcm-16 --video-bitrate=10M --log=error --concurrency=4 ${GL:+--gl=$GL}
   echo "file '$(realpath $f)'" >> ../$WD/list.txt; echo "chunk $i done ($s-$e) $(date +%T)"; i=$((i+1))
 done
 cd ..
