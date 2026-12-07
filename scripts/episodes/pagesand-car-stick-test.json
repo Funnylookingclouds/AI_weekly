@@ -1,0 +1,45 @@
+{
+ "chapters": [
+  {
+   "id": "sneak",
+   "title": "A",
+   "start": 0.25,
+   "voice": "bm_george",
+   "end": 24.551
+  }
+ ],
+ "segments": [
+  {
+   "id": "sneak_01",
+   "start": 0.25,
+   "end": 8.378,
+   "text": "Mannheim, August 1888. Dawn. Bertha Benz creeps into the workshop with her two teenage sons.",
+   "voice": "bm_george"
+  },
+  {
+   "id": "sneak_02",
+   "start": 8.928,
+   "end": 13.643,
+   "text": "The plan? Take Karl's car. Without asking.",
+   "voice": "bm_george"
+  },
+  {
+   "id": "sneak_03",
+   "start": 14.193,
+   "end": 19.355,
+   "text": "The story goes, they pushed it down the street\u2026 so the engine wouldn't wake him up.",
+   "voice": "bm_george"
+  },
+  {
+   "id": "sneak_sandy",
+   "start": 19.905,
+   "end": 24.001,
+   "text": "History's first getaway car. Pushed by hand.",
+   "voice": "bf_lily"
+  }
+ ],
+ "total": 25.051,
+ "voice": "bm_george",
+ "tts": "kokoro-v1.0 (Apache-2.0)",
+ "tail": 0.6
+}

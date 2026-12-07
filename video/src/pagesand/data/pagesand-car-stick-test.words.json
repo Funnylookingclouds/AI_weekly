@@ -1,0 +1,362 @@
+[
+ {
+  "word": "Mannheim",
+  "display": "Mannheim,",
+  "start": 0.284,
+  "end": 0.993,
+  "segment": "sneak_01",
+  "keyword": true
+ },
+ {
+  "word": "August",
+  "display": "August",
+  "start": 1.177,
+  "end": 1.625,
+  "segment": "sneak_01",
+  "keyword": false
+ },
+ {
+  "word": "1888",
+  "display": "1888.",
+  "start": 1.625,
+  "end": 2.7,
+  "segment": "sneak_01",
+  "keyword": true
+ },
+ {
+  "word": "Dawn",
+  "display": "Dawn.",
+  "start": 3.191,
+  "end": 3.813,
+  "segment": "sneak_01",
+  "keyword": false
+ },
+ {
+  "word": "Bertha",
+  "display": "Bertha",
+  "start": 4.298,
+  "end": 4.637,
+  "segment": "sneak_01",
+  "keyword": true
+ },
+ {
+  "word": "Benz",
+  "display": "Benz",
+  "start": 4.637,
+  "end": 5.062,
+  "segment": "sneak_01",
+  "keyword": true
+ },
+ {
+  "word": "creeps",
+  "display": "creeps",
+  "start": 5.062,
+  "end": 5.486,
+  "segment": "sneak_01",
+  "keyword": false
+ },
+ {
+  "word": "into",
+  "display": "into",
+  "start": 5.486,
+  "end": 5.826,
+  "segment": "sneak_01",
+  "keyword": false
+ },
+ {
+  "word": "the",
+  "display": "the",
+  "start": 5.826,
+  "end": 5.995,
+  "segment": "sneak_01",
+  "keyword": false
+ },
+ {
+  "word": "workshop",
+  "display": "workshop",
+  "start": 5.995,
+  "end": 6.42,
+  "segment": "sneak_01",
+  "keyword": false
+ },
+ {
+  "word": "with",
+  "display": "with",
+  "start": 6.42,
+  "end": 6.675,
+  "segment": "sneak_01",
+  "keyword": false
+ },
+ {
+  "word": "her",
+  "display": "her",
+  "start": 6.675,
+  "end": 6.844,
+  "segment": "sneak_01",
+  "keyword": false
+ },
+ {
+  "word": "two",
+  "display": "two",
+  "start": 6.844,
+  "end": 7.014,
+  "segment": "sneak_01",
+  "keyword": false
+ },
+ {
+  "word": "teenage",
+  "display": "teenage",
+  "start": 7.014,
+  "end": 7.608,
+  "segment": "sneak_01",
+  "keyword": false
+ },
+ {
+  "word": "sons",
+  "display": "sons.",
+  "start": 7.608,
+  "end": 7.948,
+  "segment": "sneak_01",
+  "keyword": false
+ },
+ {
+  "word": "The",
+  "display": "The",
+  "start": 8.975,
+  "end": 9.234,
+  "segment": "sneak_02",
+  "keyword": false
+ },
+ {
+  "word": "plan",
+  "display": "plan?",
+  "start": 9.234,
+  "end": 9.75,
+  "segment": "sneak_02",
+  "keyword": false
+ },
+ {
+  "word": "Take",
+  "display": "Take",
+  "start": 10.239,
+  "end": 10.686,
+  "segment": "sneak_02",
+  "keyword": false
+ },
+ {
+  "word": "Karl's",
+  "display": "Karl's",
+  "start": 10.686,
+  "end": 11.245,
+  "segment": "sneak_02",
+  "keyword": false
+ },
+ {
+  "word": "car",
+  "display": "car.",
+  "start": 11.245,
+  "end": 11.58,
+  "segment": "sneak_02",
+  "keyword": false
+ },
+ {
+  "word": "Without",
+  "display": "Without",
+  "start": 12.061,
+  "end": 12.637,
+  "segment": "sneak_02",
+  "keyword": false
+ },
+ {
+  "word": "asking",
+  "display": "asking.",
+  "start": 12.637,
+  "end": 13.212,
+  "segment": "sneak_02",
+  "keyword": true
+ },
+ {
+  "word": "The",
+  "display": "The",
+  "start": 14.24,
+  "end": 14.401,
+  "segment": "sneak_03",
+  "keyword": false
+ },
+ {
+  "word": "story",
+  "display": "story",
+  "start": 14.401,
+  "end": 14.886,
+  "segment": "sneak_03",
+  "keyword": false
+ },
+ {
+  "word": "goes",
+  "display": "goes,",
+  "start": 14.886,
+  "end": 15.209,
+  "segment": "sneak_03",
+  "keyword": false
+ },
+ {
+  "word": "they",
+  "display": "they",
+  "start": 15.492,
+  "end": 15.698,
+  "segment": "sneak_03",
+  "keyword": false
+ },
+ {
+  "word": "pushed",
+  "display": "pushed",
+  "start": 15.698,
+  "end": 15.972,
+  "segment": "sneak_03",
+  "keyword": true
+ },
+ {
+  "word": "it",
+  "display": "it",
+  "start": 15.972,
+  "end": 16.11,
+  "segment": "sneak_03",
+  "keyword": false
+ },
+ {
+  "word": "down",
+  "display": "down",
+  "start": 16.11,
+  "end": 16.385,
+  "segment": "sneak_03",
+  "keyword": false
+ },
+ {
+  "word": "the",
+  "display": "the",
+  "start": 16.385,
+  "end": 16.522,
+  "segment": "sneak_03",
+  "keyword": false
+ },
+ {
+  "word": "street",
+  "display": "street\u2026",
+  "start": 16.522,
+  "end": 16.866,
+  "segment": "sneak_03",
+  "keyword": false
+ },
+ {
+  "word": "so",
+  "display": "so",
+  "start": 17.214,
+  "end": 17.393,
+  "segment": "sneak_03",
+  "keyword": false
+ },
+ {
+  "word": "the",
+  "display": "the",
+  "start": 17.393,
+  "end": 17.511,
+  "segment": "sneak_03",
+  "keyword": false
+ },
+ {
+  "word": "engine",
+  "display": "engine",
+  "start": 17.511,
+  "end": 17.867,
+  "segment": "sneak_03",
+  "keyword": false
+ },
+ {
+  "word": "wouldn't",
+  "display": "wouldn't",
+  "start": 17.867,
+  "end": 18.224,
+  "segment": "sneak_03",
+  "keyword": false
+ },
+ {
+  "word": "wake",
+  "display": "wake",
+  "start": 18.224,
+  "end": 18.461,
+  "segment": "sneak_03",
+  "keyword": true
+ },
+ {
+  "word": "him",
+  "display": "him",
+  "start": 18.461,
+  "end": 18.639,
+  "segment": "sneak_03",
+  "keyword": false
+ },
+ {
+  "word": "up",
+  "display": "up.",
+  "start": 18.639,
+  "end": 18.758,
+  "segment": "sneak_03",
+  "keyword": false
+ },
+ {
+  "word": "History's",
+  "display": "History's",
+  "start": 19.97,
+  "end": 20.682,
+  "segment": "sneak_sandy",
+  "keyword": false
+ },
+ {
+  "word": "first",
+  "display": "first",
+  "start": 20.682,
+  "end": 21.038,
+  "segment": "sneak_sandy",
+  "keyword": true
+ },
+ {
+  "word": "getaway",
+  "display": "getaway",
+  "start": 21.038,
+  "end": 21.662,
+  "segment": "sneak_sandy",
+  "keyword": true
+ },
+ {
+  "word": "car",
+  "display": "car.",
+  "start": 21.662,
+  "end": 21.929,
+  "segment": "sneak_sandy",
+  "keyword": false
+ },
+ {
+  "word": "Pushed",
+  "display": "Pushed",
+  "start": 22.388,
+  "end": 22.814,
+  "segment": "sneak_sandy",
+  "keyword": true
+ },
+ {
+  "word": "by",
+  "display": "by",
+  "start": 22.814,
+  "end": 23.134,
+  "segment": "sneak_sandy",
+  "keyword": false
+ },
+ {
+  "word": "hand",
+  "display": "hand.",
+  "start": 23.134,
+  "end": 23.56,
+  "segment": "sneak_sandy",
+  "keyword": true
+ }
+]
