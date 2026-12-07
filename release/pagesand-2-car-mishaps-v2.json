@@ -1,0 +1,17 @@
+{
+ "tag": "pagesand-2-car-mishaps-v2",
+ "title": "Pagesand #2 \u2013 The Car: 250 Years of Mishaps (hybrid v2)",
+ "target": "cff938e5f076a49c533e0d31902084a2b9e57907",
+ "notes": "**Pagesand #2 \u2013 The Car: 250 Years of Mishaps (hybrid v2, 8:02)**\n\nSame approved Kokoro voiceover and chapters as v1, with four new key scenes: 3D Cugnot crash with replay, 3D x-ray Benz engine, stickman getaway of Bertha Benz (1888) and a 3D route flyover to the Wiesloch pharmacy.\n\n\nThe history of the car in 10 disasters \u2013 from Cugnot's steam wagon (1769) to robotaxis (2026). Nine era art styles (ink-wash \u2192 silent film \u2192 50s cartoon \u2192 70s psychedelic \u2192 80s synthwave \u2192 90s dance \u2192 Y2K desktop \u2192 Swiss motion \u2192 cinematic), new mascot Sandy, Kokoro voices, code-made era music.\n\nRecommended title: \"The Car's 250 Years of Disasters \ud83d\ude97\ud83d\udca5\". YouTube package: `pagesand/output/videos/story_2_car-mishaps.youtube.md`. Thumbnails: `pagesand/output/thumbs/car-mishaps_A.png` / `_B.png`.\n",
+ "files": [
+  "pagesand/output/thumbs/car-mishaps_A.png",
+  "pagesand/output/thumbs/car-mishaps_B.png",
+  "pagesand/output/videos/story_2_car-mishaps.youtube.md"
+ ],
+ "parts": {
+  "story_2_car-mishaps_v2.mp4": [
+   "release/parts/pagesand-2-car-mishaps-v2/story_2_car-mishaps_v2.mp4.part00",
+   "release/parts/pagesand-2-car-mishaps-v2/story_2_car-mishaps_v2.mp4.part01"
+  ]
+ }
+}
