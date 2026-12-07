@@ -84,8 +84,8 @@ const Workshop: React.FC = () => (
     <Ink geo={<boxGeometry args={[4.6, 3.2, 5.2]} />} color="#7a5a3a" pos={[0, 1.6, 0]} />
     <mesh position={[-0.2, 1.25, 2.62]}><planeGeometry args={[2.6, 2.4]} /><meshBasicMaterial color="#1a120c" /></mesh>
     {/* open doors */}
-    <Ink geo={<boxGeometry args={[1.3, 2.4, 0.08]} />} color="#5a3d26" pos={[-2.05, 1.25, 3.2]} rot={[0, 1.1, 0]} />
-    <Ink geo={<boxGeometry args={[1.3, 2.4, 0.08]} />} color="#5a3d26" pos={[1.65, 1.25, 3.2]} rot={[0, -1.1, 0]} />
+    <Ink geo={<boxGeometry args={[1.3, 2.4, 0.08]} />} color="#5a3d26" pos={[-2.15, 1.25, 2.66]} />
+    <Ink geo={<boxGeometry args={[1.3, 2.4, 0.08]} />} color="#5a3d26" pos={[1.75, 1.25, 2.66]} />
     <Ink geo={<cylinderGeometry args={[2.0, 2.0, 4.9, 3]} />} color="#4a3426" pos={[0, 3.9, 0]} rot={[Math.PI / 2, 0, Math.PI / 2]} scale={[0.75, 1, 1]} />
   </group>
 );
@@ -181,7 +181,7 @@ const shotAt = (f: number): { cam: Cam; id: string } => {
   if (f < t.story) return { id: "cu2", cam: { pos: [SHOP[0], 1.5, SHOP[1] + lerp(f, t.without - 8, t.story, 3.8, 3.3)], look: [SHOP[0], 1.15, SHOP[1]], fov: 34 } };
   if (f < t.wake - 4) { const cx = carX(f); return { id: "push", cam: { pos: [cx + 4.4, 3.3, 3.6], look: [cx + 0.7, 0.9, carZ(f)], fov: 40 } }; }
   if (f < t.wake + 32) return { id: "karl2", cam: { pos: [0.3, 3.9, 2.3], look: [0, 3.9, -2], fov: 32 } };
-  if (f < t.start) { const cx = carX(f); return { id: "wide", cam: { pos: [cx - 6.5, 2.4, 6.5], look: [cx + 0.5, 1.0, -0.5], fov: 38 } }; }
+  if (f < t.start) { const cx = carX(f); return { id: "wide", cam: { pos: [cx - 1.5, 2.6, 7.0], look: [cx + 0.6, 1.0, 0], fov: 38 } }; }
   return { id: "end", cam: { pos: [-5.5, 1.9, 6.0], look: [-10, 1.1, -0.3], fov: 40 } };
 };
 
