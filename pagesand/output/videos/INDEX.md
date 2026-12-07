@@ -22,3 +22,6 @@ Numbered per category in release order. Long episodes (> 100 MB) live in GitHub 
 | short 4 | `short_4_moose-test.mp4` | From the car-evolution pilot: 90s moose test + 2000s EV1/Tesla (0:51) |
 | short 5 | `short_5_free-seatbelt-oil-crisis.mp4` | From the pilot: 50s free seatbelt + 70s oil crisis (0:48) |
 | short 6 | `short_6_first-car-crash-1769.mp4` | From the pilot: cold open + ink-wash Cugnot & Bertha (0:45) |
+| short 7 | `short_7_first-speeding-ticket.mp4` | From story 2: 1896 speeding ticket, Bridget Driscoll, the crank (0:49) |
+| short 8 | `short_8_ev1-crushed-robots.mp4` | From story 2: EV1 crushed, DARPA 2004, Tesla Roadster (0:50) |
+| short 9 | `short_9_cars-then-vs-now.mp4` | From story 2: then vs now, robotaxis, ending (0:52) |
