@@ -25,9 +25,10 @@ export const ramp = () => {
 /** a primitive with cel shading + inverted-hull ink outline */
 export const Ink: React.FC<{
   geo: React.ReactElement; color: string; pos?: [number, number, number]; rot?: [number, number, number]; scale?: number | [number, number, number];
-  line?: number; opacity?: number; emissive?: string; shadow?: boolean; lineColor?: string;
-}> = ({ geo, color, pos, rot, scale, line = 1.06, opacity = 1, emissive, shadow = true, lineColor = INK }) => {
-  const tr = opacity < 1;
+  line?: number; opacity?: number; emissive?: string; shadow?: boolean; lineColor?: string; fade?: boolean;
+}> = ({ geo, color, pos, rot, scale, line = 1.06, opacity = 1, emissive, shadow = true, lineColor = INK, fade }) => {
+  const tr = fade || opacity < 1;
+  if (fade && opacity <= 0.01) return null;
   return (
     <group position={pos} rotation={rot} scale={scale}>
       <mesh castShadow={shadow} receiveShadow={shadow}>

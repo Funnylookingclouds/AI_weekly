@@ -57,11 +57,11 @@ export const SceneEngine: React.FC<{ f: number }> = ({ f }) => {
         <Wheel r={0.75} pos={[-0.9, 0.75, 0.95]} spin={0} color="#3a3530" />
         <Wheel r={0.75} pos={[-0.9, 0.75, -0.95]} spin={0} color="#3a3530" />
         <Wheel r={0.45} pos={[1.9, 0.45, 0]} spin={0} color="#3a3530" />
-        <Ink geo={<boxGeometry args={[3.2, 0.12, 0.12]} />} color="#2c2824" pos={[0.4, 0.8, 0.55]} opacity={sc} />
-        <Ink geo={<boxGeometry args={[3.2, 0.12, 0.12]} />} color="#2c2824" pos={[0.4, 0.8, -0.55]} opacity={sc} />
-        <Ink geo={<boxGeometry args={[1.0, 0.45, 1.1]} />} color="#7a1f1a" pos={[0.25, 1.35, 0]} opacity={sc} />
-        <Ink geo={<boxGeometry args={[0.15, 0.7, 1.1]} />} color="#7a1f1a" pos={[-0.2, 1.75, 0]} opacity={sc} />
-        <Ink geo={<cylinderGeometry args={[0.03, 0.03, 1.2, 6]} />} color="#2c2824" pos={[1.5, 1.4, 0]} rot={[0, 0, -0.5]} opacity={sc} />
+        <Ink geo={<boxGeometry args={[3.2, 0.12, 0.12]} />} color="#2c2824" pos={[0.4, 0.8, 0.55]} opacity={sc} fade />
+        <Ink geo={<boxGeometry args={[3.2, 0.12, 0.12]} />} color="#2c2824" pos={[0.4, 0.8, -0.55]} opacity={sc} fade />
+        <Ink geo={<boxGeometry args={[1.0, 0.45, 1.1]} />} color="#7a1f1a" pos={[0.25, 1.35, 0]} opacity={sc} fade />
+        <Ink geo={<boxGeometry args={[0.15, 0.7, 1.1]} />} color="#7a1f1a" pos={[-0.2, 1.75, 0]} opacity={sc} fade />
+        <Ink geo={<cylinderGeometry args={[0.03, 0.03, 1.2, 6]} />} color="#2c2824" pos={[1.5, 1.4, 0]} rot={[0, 0, -0.5]} opacity={sc} fade />
         {/* ghost (x-ray) outline of the shell */}
         {ghost > 0.02 && <group>
           <mesh position={[0.25, 1.35, 0]}><boxGeometry args={[1.0, 0.45, 1.1]} /><meshBasicMaterial color="#5fd4ff" wireframe transparent opacity={ghost * 0.5} /></mesh>
