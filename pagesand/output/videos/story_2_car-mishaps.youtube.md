@@ -1,6 +1,6 @@
 # YouTube package – Story 2: The Car – 250 Years of Mishaps (8:02)
 
-Release: https://github.com/Funnylookingclouds/AI_weekly/releases/tag/pagesand-2-car-mishaps
+Release: https://github.com/Funnylookingclouds/AI_weekly/releases/tag/pagesand-2-car-mishaps-v2
 Thumbnails: `pagesand/output/thumbs/car-mishaps_A.png` (Sandy + THE CAR 1769–2026 + "10 DISASTERS"), `car-mishaps_B.png` ("10 CAR DISASTERS that made cars better")
 
 ## Title options

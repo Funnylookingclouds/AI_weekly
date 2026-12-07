@@ -6,7 +6,7 @@ Numbered per category in release order. Long episodes (> 100 MB) live in GitHub 
 | # | File | Topic | Release | Publish |
 |---|------|-------|---------|---------|
 | 1 | story_1_first-car.mp4 | The First Car (Bertha Benz, 1888) | [pagesand-1-first-car](https://github.com/Funnylookingclouds/AI_weekly/releases/tag/pagesand-1-first-car) | Sat 12 Dec 2026 |
-| 2 | story_2_car-mishaps.mp4 | The Car – 250 Years of Mishaps (10 disasters, 9 era styles, mascot Sandy, 8:02) | [pagesand-2-car-mishaps](https://github.com/Funnylookingclouds/AI_weekly/releases/tag/pagesand-2-car-mishaps) | Sat 19 Dec 2026 |
+| 2 | story_2_car-mishaps.mp4 | The Car – 250 Years of Mishaps (10 disasters, 9 era styles, mascot Sandy, 8:02) | [pagesand-2-car-mishaps-v2](https://github.com/Funnylookingclouds/AI_weekly/releases/tag/pagesand-2-car-mishaps-v2) (hybrid: 3D + stickman inserts; v1: pagesand-2-car-mishaps) | Sat 19 Dec 2026 |
 
 ## Shorts (9:16, ≤ 60 s, cut from the stories)
 | # | File | From | Clip |
