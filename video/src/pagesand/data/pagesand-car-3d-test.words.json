@@ -1,0 +1,562 @@
+[
+ {
+  "word": "Paris",
+  "display": "Paris,",
+  "start": 0.279,
+  "end": 0.666,
+  "segment": "crash_01",
+  "keyword": false
+ },
+ {
+  "word": "1769",
+  "display": "1769.",
+  "start": 0.785,
+  "end": 2.325,
+  "segment": "crash_01",
+  "keyword": true
+ },
+ {
+  "word": "The",
+  "display": "The",
+  "start": 2.789,
+  "end": 2.971,
+  "segment": "crash_01",
+  "keyword": false
+ },
+ {
+  "word": "first",
+  "display": "first",
+  "start": 2.971,
+  "end": 3.336,
+  "segment": "crash_01",
+  "keyword": true
+ },
+ {
+  "word": "car",
+  "display": "car",
+  "start": 3.336,
+  "end": 3.609,
+  "segment": "crash_01",
+  "keyword": false
+ },
+ {
+  "word": "crash",
+  "display": "crash",
+  "start": 3.609,
+  "end": 3.973,
+  "segment": "crash_01",
+  "keyword": false
+ },
+ {
+  "word": "in",
+  "display": "in",
+  "start": 3.973,
+  "end": 4.155,
+  "segment": "crash_01",
+  "keyword": false
+ },
+ {
+  "word": "history",
+  "display": "history",
+  "start": 4.155,
+  "end": 4.793,
+  "segment": "crash_01",
+  "keyword": false
+ },
+ {
+  "word": "is",
+  "display": "is",
+  "start": 4.793,
+  "end": 4.975,
+  "segment": "crash_01",
+  "keyword": false
+ },
+ {
+  "word": "half",
+  "display": "half",
+  "start": 4.975,
+  "end": 5.248,
+  "segment": "crash_01",
+  "keyword": false
+ },
+ {
+  "word": "a",
+  "display": "a",
+  "start": 5.248,
+  "end": 5.43,
+  "segment": "crash_01",
+  "keyword": false
+ },
+ {
+  "word": "second",
+  "display": "second",
+  "start": 5.43,
+  "end": 5.976,
+  "segment": "crash_01",
+  "keyword": false
+ },
+ {
+  "word": "away",
+  "display": "away.",
+  "start": 5.976,
+  "end": 6.34,
+  "segment": "crash_01",
+  "keyword": false
+ },
+ {
+  "word": "Let's",
+  "display": "Let's",
+  "start": 7.365,
+  "end": 7.757,
+  "segment": "crash_02",
+  "keyword": false
+ },
+ {
+  "word": "rewind",
+  "display": "rewind.",
+  "start": 7.757,
+  "end": 8.444,
+  "segment": "crash_02",
+  "keyword": false
+ },
+ {
+  "word": "Cugnot's",
+  "display": "Cugnot's",
+  "start": 8.934,
+  "end": 9.542,
+  "segment": "crash_02",
+  "keyword": false
+ },
+ {
+  "word": "steam",
+  "display": "steam",
+  "start": 9.542,
+  "end": 9.948,
+  "segment": "crash_02",
+  "keyword": false
+ },
+ {
+  "word": "wagon",
+  "display": "wagon.",
+  "start": 9.948,
+  "end": 10.454,
+  "segment": "crash_02",
+  "keyword": false
+ },
+ {
+  "word": "Top",
+  "display": "Top",
+  "start": 10.923,
+  "end": 11.153,
+  "segment": "crash_02",
+  "keyword": false
+ },
+ {
+  "word": "speed",
+  "display": "speed:",
+  "start": 11.153,
+  "end": 11.612,
+  "segment": "crash_02",
+  "keyword": false
+ },
+ {
+  "word": "walking",
+  "display": "walking",
+  "start": 11.612,
+  "end": 12.186,
+  "segment": "crash_02",
+  "keyword": false
+ },
+ {
+  "word": "pace",
+  "display": "pace.",
+  "start": 12.186,
+  "end": 12.645,
+  "segment": "crash_02",
+  "keyword": false
+ },
+ {
+  "word": "Steering",
+  "display": "Steering:",
+  "start": 13.144,
+  "end": 13.916,
+  "segment": "crash_02",
+  "keyword": false
+ },
+ {
+  "word": "barely",
+  "display": "barely.",
+  "start": 13.916,
+  "end": 14.399,
+  "segment": "crash_02",
+  "keyword": false
+ },
+ {
+  "word": "And",
+  "display": "And\u2026",
+  "start": 14.88,
+  "end": 15.238,
+  "segment": "crash_02",
+  "keyword": false
+ },
+ {
+  "word": "there's",
+  "display": "there's",
+  "start": 15.238,
+  "end": 15.714,
+  "segment": "crash_02",
+  "keyword": false
+ },
+ {
+  "word": "the",
+  "display": "the",
+  "start": 15.714,
+  "end": 15.953,
+  "segment": "crash_02",
+  "keyword": false
+ },
+ {
+  "word": "wall",
+  "display": "wall.",
+  "start": 15.953,
+  "end": 16.31,
+  "segment": "crash_02",
+  "keyword": true
+ },
+ {
+  "word": "Now",
+  "display": "Now",
+  "start": 17.853,
+  "end": 18.144,
+  "segment": "engine_01",
+  "keyword": false
+ },
+ {
+  "word": "look",
+  "display": "look",
+  "start": 18.144,
+  "end": 18.435,
+  "segment": "engine_01",
+  "keyword": false
+ },
+ {
+  "word": "inside",
+  "display": "inside",
+  "start": 18.435,
+  "end": 19.017,
+  "segment": "engine_01",
+  "keyword": true
+ },
+ {
+  "word": "Karl",
+  "display": "Karl",
+  "start": 19.017,
+  "end": 19.406,
+  "segment": "engine_01",
+  "keyword": true
+ },
+ {
+  "word": "Benz's",
+  "display": "Benz's",
+  "start": 19.406,
+  "end": 20.085,
+  "segment": "engine_01",
+  "keyword": false
+ },
+ {
+  "word": "car",
+  "display": "car",
+  "start": 20.085,
+  "end": 20.376,
+  "segment": "engine_01",
+  "keyword": false
+ },
+ {
+  "word": "from",
+  "display": "from",
+  "start": 20.376,
+  "end": 20.667,
+  "segment": "engine_01",
+  "keyword": false
+ },
+ {
+  "word": "1886",
+  "display": "1886.",
+  "start": 20.667,
+  "end": 21.832,
+  "segment": "engine_01",
+  "keyword": true
+ },
+ {
+  "word": "One",
+  "display": "One",
+  "start": 22.306,
+  "end": 22.546,
+  "segment": "engine_01",
+  "keyword": false
+ },
+ {
+  "word": "cylinder",
+  "display": "cylinder.",
+  "start": 22.546,
+  "end": 23.384,
+  "segment": "engine_01",
+  "keyword": false
+ },
+ {
+  "word": "A",
+  "display": "A",
+  "start": 23.9,
+  "end": 24.073,
+  "segment": "engine_01",
+  "keyword": false
+ },
+ {
+  "word": "huge",
+  "display": "huge",
+  "start": 24.073,
+  "end": 24.506,
+  "segment": "engine_01",
+  "keyword": false
+ },
+ {
+  "word": "flywheel",
+  "display": "flywheel,",
+  "start": 24.506,
+  "end": 25.113,
+  "segment": "engine_01",
+  "keyword": true
+ },
+ {
+  "word": "lying",
+  "display": "lying",
+  "start": 25.303,
+  "end": 25.775,
+  "segment": "engine_01",
+  "keyword": false
+ },
+ {
+  "word": "flat",
+  "display": "flat.",
+  "start": 25.775,
+  "end": 26.153,
+  "segment": "engine_01",
+  "keyword": false
+ },
+ {
+  "word": "And",
+  "display": "And",
+  "start": 26.655,
+  "end": 26.985,
+  "segment": "engine_01",
+  "keyword": false
+ },
+ {
+  "word": "less",
+  "display": "less",
+  "start": 26.985,
+  "end": 27.314,
+  "segment": "engine_01",
+  "keyword": false
+ },
+ {
+  "word": "than",
+  "display": "than",
+  "start": 27.314,
+  "end": 27.644,
+  "segment": "engine_01",
+  "keyword": false
+ },
+ {
+  "word": "one",
+  "display": "one",
+  "start": 27.644,
+  "end": 27.864,
+  "segment": "engine_01",
+  "keyword": false
+ },
+ {
+  "word": "horsepower",
+  "display": "horsepower.",
+  "start": 27.864,
+  "end": 28.743,
+  "segment": "engine_01",
+  "keyword": true
+ },
+ {
+  "word": "Two",
+  "display": "Two",
+  "start": 30.263,
+  "end": 30.417,
+  "segment": "route_01",
+  "keyword": false
+ },
+ {
+  "word": "years",
+  "display": "years",
+  "start": 30.417,
+  "end": 30.802,
+  "segment": "route_01",
+  "keyword": false
+ },
+ {
+  "word": "later",
+  "display": "later,",
+  "start": 30.802,
+  "end": 31.187,
+  "segment": "route_01",
+  "keyword": false
+ },
+ {
+  "word": "Bertha",
+  "display": "Bertha",
+  "start": 31.553,
+  "end": 31.851,
+  "segment": "route_01",
+  "keyword": true
+ },
+ {
+  "word": "Benz",
+  "display": "Benz",
+  "start": 31.851,
+  "end": 32.225,
+  "segment": "route_01",
+  "keyword": true
+ },
+ {
+  "word": "drives",
+  "display": "drives",
+  "start": 32.225,
+  "end": 32.673,
+  "segment": "route_01",
+  "keyword": false
+ },
+ {
+  "word": "it",
+  "display": "it",
+  "start": 32.673,
+  "end": 32.822,
+  "segment": "route_01",
+  "keyword": false
+ },
+ {
+  "word": "a",
+  "display": "a",
+  "start": 32.822,
+  "end": 32.972,
+  "segment": "route_01",
+  "keyword": false
+ },
+ {
+  "word": "hundred",
+  "display": "hundred",
+  "start": 32.972,
+  "end": 33.494,
+  "segment": "route_01",
+  "keyword": false
+ },
+ {
+  "word": "and",
+  "display": "and",
+  "start": 33.494,
+  "end": 33.718,
+  "segment": "route_01",
+  "keyword": false
+ },
+ {
+  "word": "six",
+  "display": "six",
+  "start": 33.718,
+  "end": 34.017,
+  "segment": "route_01",
+  "keyword": false
+ },
+ {
+  "word": "kilometres",
+  "display": "kilometres.",
+  "start": 34.017,
+  "end": 34.689,
+  "segment": "route_01",
+  "keyword": true
+ },
+ {
+  "word": "Mannheim",
+  "display": "Mannheim",
+  "start": 35.16,
+  "end": 35.959,
+  "segment": "route_01",
+  "keyword": true
+ },
+ {
+  "word": "to",
+  "display": "to",
+  "start": 35.959,
+  "end": 36.187,
+  "segment": "route_01",
+  "keyword": false
+ },
+ {
+  "word": "Pforzheim",
+  "display": "Pforzheim.",
+  "start": 36.187,
+  "end": 36.986,
+  "segment": "route_01",
+  "keyword": true
+ },
+ {
+  "word": "With",
+  "display": "With",
+  "start": 37.466,
+  "end": 37.686,
+  "segment": "route_01",
+  "keyword": false
+ },
+ {
+  "word": "a",
+  "display": "a",
+  "start": 37.686,
+  "end": 37.833,
+  "segment": "route_01",
+  "keyword": false
+ },
+ {
+  "word": "fuel",
+  "display": "fuel",
+  "start": 37.833,
+  "end": 38.201,
+  "segment": "route_01",
+  "keyword": false
+ },
+ {
+  "word": "stop",
+  "display": "stop\u2026",
+  "start": 38.201,
+  "end": 38.422,
+  "segment": "route_01",
+  "keyword": false
+ },
+ {
+  "word": "at",
+  "display": "at",
+  "start": 38.768,
+  "end": 38.944,
+  "segment": "route_01",
+  "keyword": false
+ },
+ {
+  "word": "a",
+  "display": "a",
+  "start": 38.944,
+  "end": 39.12,
+  "segment": "route_01",
+  "keyword": false
+ },
+ {
+  "word": "pharmacy",
+  "display": "pharmacy.",
+  "start": 39.12,
+  "end": 39.737,
+  "segment": "route_01",
+  "keyword": true
+ }
+]

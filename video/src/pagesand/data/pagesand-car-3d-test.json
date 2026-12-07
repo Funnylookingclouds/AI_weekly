@@ -1,0 +1,59 @@
+{
+ "chapters": [
+  {
+   "id": "crash",
+   "title": "A",
+   "start": 0.25,
+   "voice": "bm_george",
+   "end": 17.307
+  },
+  {
+   "id": "engine",
+   "title": "B",
+   "start": 17.807,
+   "voice": "bm_george",
+   "end": 29.728
+  },
+  {
+   "id": "route",
+   "title": "C",
+   "start": 30.228,
+   "voice": "bm_george",
+   "end": 40.719
+  }
+ ],
+ "segments": [
+  {
+   "id": "crash_01",
+   "start": 0.25,
+   "end": 6.778,
+   "text": "Paris, 1769. The first car crash in history is half a second away.",
+   "voice": "bm_george"
+  },
+  {
+   "id": "crash_02",
+   "start": 7.328,
+   "end": 16.757,
+   "text": "Let's rewind. Cugnot's steam wagon. Top speed: walking pace. Steering: barely. And\u2026 there's the wall.",
+   "voice": "bm_george"
+  },
+  {
+   "id": "engine_01",
+   "start": 17.807,
+   "end": 29.178,
+   "text": "Now look inside Karl Benz's car from 1886. One cylinder. A huge flywheel, lying flat. And less than one horsepower.",
+   "voice": "bm_george"
+  },
+  {
+   "id": "route_01",
+   "start": 30.228,
+   "end": 40.169,
+   "text": "Two years later, Bertha Benz drives it a hundred and six kilometres. Mannheim to Pforzheim. With a fuel stop\u2026 at a pharmacy.",
+   "voice": "bm_george"
+  }
+ ],
+ "total": 41.319,
+ "voice": "bm_george",
+ "tts": "kokoro-v1.0 (Apache-2.0)",
+ "tail": 0.6
+}
