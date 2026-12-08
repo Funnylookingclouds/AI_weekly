@@ -31,6 +31,7 @@ export const T = () => ({
 const t0 = T();
 export const STICKY_PILOT_DURATION = Math.round(META.total * FPS) + 170;
 const CRACK2 = t0.snE + 22, ENDCARD = CRACK2 + 10;
+export const PILOT_CUT = CRACK2 + 3;
 
 // ---------------------------------------------------------------- night pond
 const SK: [number, number, number] = [-1.0, 0, 0.6];
@@ -244,7 +245,7 @@ const Captions: React.FC<{ f: number }> = ({ f }) => {
 
 // ---------------------------------------------------------------- composition
 const sfxAt = (at: number, n: string, v = 0.6) => <Sequence key={n + at} from={Math.max(0, at)} durationInFrames={90}><Audio src={staticFile(`pagesand/sticky/${n}.mp3`)} volume={v} /></Sequence>;
-export const StickyPilot: React.FC = () => {
+export const StickyPilot: React.FC<{ full?: boolean }> = ({ full }) => {
   const f = useCurrentFrame(); const t = t0;
   const scene = f < t.warp ? "pond" : f < t.wait ? "warp" : "stone";
   const flash = Math.max(interpolate(f, [t.warp - 4, t.warp, t.warp + 8], [0, 1, 0], clamp), interpolate(f, [t.wait - 3, t.wait, t.wait + 10], [0, 1, 0], clamp), interpolate(f, [CRACK2, CRACK2 + 3, ENDCARD + 4], [0, 1, 0], clamp));
@@ -267,7 +268,7 @@ export const StickyPilot: React.FC = () => {
     {[sfxAt(t.winds, "windup", 0.6), sfxAt(t.hit - 1, "crack", 1.0), sfxAt(t.hit + 6, "portal", 0.7), sfxAt(t.warp, "whoosh", 0.7), sfxAt(t.wait - 2, "thud", 0.8), sfxAt(t.wait + 4, "boing", 0.5),
       sfxAt(t.b1 + 4, "pop", 0.5), sfxAt(t.b2 - 20, "portal", 0.6), sfxAt(t.b2 + 6, "thud", 0.9), sfxAt(t.b3 + 10, "skate", 0.5), sfxAt(t.b4, "skate", 0.5), sfxAt(t.under + 14, "pop", 0.5),
       sfxAt(t.oldest + 2, "pop", 0.5), sfxAt(t.walk - 6, "whoosh", 0.4), sfxAt(t.slide, "skate", 0.5), sfxAt(t.b7 + 6, "whoosh", 0.4), sfxAt(t.ten, "pop", 0.6), sfxAt(t.love, "sparkle", 0.5),
-      sfxAt(t.sn - 10, "whoosh", 0.5), sfxAt(t.snackW - 4, "chomp", 0.8), sfxAt(t.snE + 8, "windup", 0.6), sfxAt(CRACK2 - 1, "crack", 1.0), sfxAt(ENDCARD, "sting", 0.8)]}
+      sfxAt(t.sn - 10, "whoosh", 0.5), sfxAt(t.snackW - 4, "chomp", 0.8), sfxAt(t.snE + 8, "windup", 0.6), sfxAt(CRACK2 - 1, "crack", 1.0), ...(full ? [] : [sfxAt(ENDCARD, "sting", 0.8)])]}
   </AbsoluteFill>;
 };
 

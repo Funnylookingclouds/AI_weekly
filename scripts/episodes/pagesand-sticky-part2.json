@@ -1,0 +1,290 @@
+{
+ "chapters": [
+  {
+   "id": "wrong",
+   "title": "E",
+   "start": 0.25,
+   "voice": "bm_george",
+   "end": 39.066
+  },
+  {
+   "id": "mtl",
+   "title": "F",
+   "start": 40.366,
+   "voice": "bm_george",
+   "end": 84.466
+  },
+  {
+   "id": "rub",
+   "title": "G",
+   "start": 85.766,
+   "voice": "bm_george",
+   "end": 126.075
+  },
+  {
+   "id": "mach",
+   "title": "H",
+   "start": 127.375,
+   "voice": "bm_george",
+   "end": 157.522
+  },
+  {
+   "id": "home",
+   "title": "I",
+   "start": 160.122,
+   "voice": "bm_george",
+   "end": 178.485
+  }
+ ],
+ "segments": [
+  {
+   "id": "wrong_01",
+   "start": 0.25,
+   "end": 6.522,
+   "text": "Sticky swings. Pucky flies\u2026 through a few thousand years\u2026 and lands in a painting.",
+   "voice": "bm_george"
+  },
+  {
+   "id": "wrong_02",
+   "start": 6.942,
+   "end": 10.633,
+   "text": "Why is everyone in this picture skating with sticks\u2026 and a ball?",
+   "voice": "am_puck"
+  },
+  {
+   "id": "wrong_03",
+   "start": 11.053,
+   "end": 21.549,
+   "text": "Long before hockey had a name, people in many cold countries hit balls and bungs around on the ice with curved sticks. Nobody wrote down the rules.",
+   "voice": "bm_george"
+  },
+  {
+   "id": "wrong_04",
+   "start": 21.969,
+   "end": 23.974,
+   "text": "So who invented hockey?",
+   "voice": "am_liam"
+  },
+  {
+   "id": "wrong_05",
+   "start": 24.394,
+   "end": 30.559,
+   "text": "Historians still argue. Canada, Britain, the Netherlands\u2026 all have a claim.",
+   "voice": "bm_george"
+  },
+  {
+   "id": "wrong_06",
+   "start": 30.979,
+   "end": 34.563,
+   "text": "Easy. I invented hockey. Write that down.",
+   "voice": "am_puck"
+  },
+  {
+   "id": "wrong_07",
+   "start": 34.983,
+   "end": 37.159,
+   "text": "You were born yesterday, Pucky.",
+   "voice": "am_liam"
+  },
+  {
+   "id": "wrong_08",
+   "start": 37.579,
+   "end": 38.646,
+   "text": "Details.",
+   "voice": "am_puck"
+  },
+  {
+   "id": "mtl_01",
+   "start": 40.366,
+   "end": 46.873,
+   "text": "Bonk. Montreal, March third, 1875. An indoor rink.",
+   "voice": "bm_george"
+  },
+  {
+   "id": "mtl_02",
+   "start": 47.293,
+   "end": 51.623,
+   "text": "Pucky, look! Two teams. Nine players each.",
+   "voice": "am_liam"
+  },
+  {
+   "id": "mtl_03",
+   "start": 52.043,
+   "end": 58.422,
+   "text": "This is the first recorded indoor hockey game. About forty people came to watch.",
+   "voice": "bm_george"
+  },
+  {
+   "id": "mtl_04",
+   "start": 58.842,
+   "end": 62.959,
+   "text": "No ball tonight! Balls bounce. They fly into the crowd.",
+   "voice": "am_fenrir"
+  },
+  {
+   "id": "mtl_05",
+   "start": 63.379,
+   "end": 72.446,
+   "text": "So, reportedly, they played with a flat piece of wood instead. It slid. It stayed down. It was\u2026 a puck.",
+   "voice": "bm_george"
+  },
+  {
+   "id": "mtl_06",
+   "start": 72.866,
+   "end": 73.975,
+   "text": "Grandpa?!",
+   "voice": "am_puck"
+  },
+  {
+   "id": "mtl_07",
+   "start": 74.395,
+   "end": 76.337,
+   "text": "He's made of wood, Pucky.",
+   "voice": "am_liam"
+  },
+  {
+   "id": "mtl_08",
+   "start": 76.757,
+   "end": 78.293,
+   "text": "We all start somewhere.",
+   "voice": "am_puck"
+  },
+  {
+   "id": "mtl_09",
+   "start": 78.713,
+   "end": 84.046,
+   "text": "The final score was two to one. And the morning paper wrote about it.",
+   "voice": "bm_george"
+  },
+  {
+   "id": "rub_01",
+   "start": 85.766,
+   "end": 89.841,
+   "text": "Sticky hits Pucky again. A few years later.",
+   "voice": "bm_george"
+  },
+  {
+   "id": "rub_02",
+   "start": 90.261,
+   "end": 92.415,
+   "text": "What's that guy doing with a knife?",
+   "voice": "am_liam"
+  },
+  {
+   "id": "rub_03",
+   "start": 92.835,
+   "end": 107.449,
+   "text": "Legend says rubber pucks began when someone sliced the top and bottom off a rubber ball, so it would slide instead of bounce. Different stories put it in Boston or in Montreal, in the eighteen-seventies or eighties.",
+   "voice": "bm_george"
+  },
+  {
+   "id": "rub_04",
+   "start": 107.869,
+   "end": 110.77,
+   "text": "Wait. So I'm a ball\u2026 that went on a diet?",
+   "voice": "am_puck"
+  },
+  {
+   "id": "rub_05",
+   "start": 111.19,
+   "end": 112.982,
+   "text": "A ball with a haircut.",
+   "voice": "am_liam"
+  },
+  {
+   "id": "rub_06",
+   "start": 113.402,
+   "end": 115.087,
+   "text": "A very handsome haircut.",
+   "voice": "am_puck"
+  },
+  {
+   "id": "rub_07",
+   "start": 115.507,
+   "end": 121.907,
+   "text": "Today a pro puck is vulcanised rubber, and it is frozen before the game so it bounces less.",
+   "voice": "bm_george"
+  },
+  {
+   "id": "rub_08",
+   "start": 122.327,
+   "end": 125.655,
+   "text": "Frozen? Nobody told me about the freezer part.",
+   "voice": "am_puck"
+  },
+  {
+   "id": "mach_01",
+   "start": 127.375,
+   "end": 131.791,
+   "text": "One last hit. California, 1949.",
+   "voice": "bm_george"
+  },
+  {
+   "id": "mach_02",
+   "start": 132.211,
+   "end": 133.833,
+   "text": "Pucky, what is that?",
+   "voice": "am_liam"
+  },
+  {
+   "id": "mach_03",
+   "start": 134.253,
+   "end": 145.751,
+   "text": "An inventor who ran an ice rink built the first ice-resurfacing machine. A job that took a crew about an hour and a half now took one driver around fifteen minutes.",
+   "voice": "bm_george"
+  },
+  {
+   "id": "mach_04",
+   "start": 146.171,
+   "end": 149.67,
+   "text": "It's beautiful. It's shiny. I want one.",
+   "voice": "am_puck"
+  },
+  {
+   "id": "mach_05",
+   "start": 150.09,
+   "end": 152.053,
+   "text": "Pucky, how do we get home?",
+   "voice": "am_liam"
+  },
+  {
+   "id": "mach_06",
+   "start": 152.473,
+   "end": 157.102,
+   "text": "Same way we got here, genius. Hit. Me. Harder.",
+   "voice": "am_puck"
+  },
+  {
+   "id": "home_01",
+   "start": 160.122,
+   "end": 169.039,
+   "text": "Bone skates. A wooden block. A sliced rubber ball. Thousands of years\u2026 to make one small, black disc.",
+   "voice": "bm_george"
+  },
+  {
+   "id": "home_02",
+   "start": 169.459,
+   "end": 172.958,
+   "text": "You know what, Pucky? You've got a lot of history.",
+   "voice": "am_liam"
+  },
+  {
+   "id": "home_03",
+   "start": 173.378,
+   "end": 175.938,
+   "text": "I know. I'm basically a legend.",
+   "voice": "am_puck"
+  },
+  {
+   "id": "home_04",
+   "start": 176.358,
+   "end": 178.065,
+   "text": "And that\u2026 is called a goal.",
+   "voice": "am_puck"
+  }
+ ],
+ "total": 179.485,
+ "voice": "bm_george",
+ "tts": "kokoro-v1.0 (Apache-2.0)",
+ "tail": 0.6
+}

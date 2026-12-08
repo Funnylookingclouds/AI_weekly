@@ -4,7 +4,19 @@ import React, { useLayoutEffect, useMemo } from "react";
 import * as THREE from "three";
 
 export const INK = "#1f1b16";
-export type Costume = "bertha" | "boy1" | "boy2" | "sticky" | "caveman";
+export type Costume = "bertha" | "boy1" | "boy2" | "sticky" | "caveman" | "dutch" | "dutchw" | "red75" | "blue75" | "ref" | "worker" | "driver";
+type Sty = { torso: string; pants: string; hat: "cap" | "brim" | "bonnet" | "toque" | "bowler" | "none"; hatCol: string; stripe?: string; collar?: boolean; skirt?: string; apron?: string; boot?: string };
+const STY: Record<string, Sty> = {
+  boy1: { torso: "#7a5a3a", pants: "#3d3a36", hat: "cap", hatCol: "#3a3a44" }, boy2: { torso: "#6b7a5a", pants: "#3d3a36", hat: "cap", hatCol: "#5a3a28" },
+  dutch: { torso: "#3a3530", pants: "#6a5640", hat: "brim", hatCol: "#2a2522", collar: true, boot: "#3b2a1c" },
+  dutchw: { torso: "#9a3f2c", pants: "#3d3a36", hat: "bonnet", hatCol: "#f4efe4", skirt: "#2e4a63", boot: "#3b2a1c" },
+  red75: { torso: "#f4efe4", pants: "#e6dcc4", hat: "toque", hatCol: "#c43a2e", stripe: "#c43a2e", boot: "#4a3020" },
+  blue75: { torso: "#f4efe4", pants: "#2b2f3a", hat: "toque", hatCol: "#2f5d9a", stripe: "#2f5d9a", boot: "#4a3020" },
+  ref: { torso: "#2c2c32", pants: "#2c2c32", hat: "bowler", hatCol: "#1f1b16", collar: true, boot: "#1f1b16" },
+  worker: { torso: "#7d8f9e", pants: "#3d3a36", hat: "cap", hatCol: "#4a4a4a", apron: "#a8824f" },
+  driver: { torso: "#6f8f6a", pants: "#3e5a4a", hat: "cap", hatCol: "#c43a2e" },
+};
+const BLADES = new Set(["dutch", "dutchw", "red75", "blue75", "ref"]);
 export type Mood = "neutral" | "sneaky" | "happy" | "strain" | "shock" | "flat";
 export type Pose = {
   walk?: number;        // walk phase in radians (undefined = standing)
@@ -26,10 +38,11 @@ export type Pose = {
   carry?: number;       // 0..1 both arms raised forward (holding something up)
   chomp?: number;       // 0..1 huge open mouth
   arms?: number;        // 0..1 both arms thrown up
+  knife?: number;       // slicing phase: knife in the front hand
 };
 
 const CH = 900, K = 1.5;
-const cwOf = (c: Costume) => (c === "sticky" || c === "caveman" ? 1000 : 600);    // logical canvas, drawn at 1.5× for close-ups
+const cwOf = (c: Costume) => (["sticky", "caveman", "dutch", "dutchw", "red75", "blue75", "ref"].includes(c) ? 1000 : 600);    // logical canvas, drawn at 1.5× for close-ups
 
 const limb = (c: CanvasRenderingContext2D, x: number, y: number, a1: number, l1: number, a2: number, l2: number, w = 15) => {
   const kx = x + Math.sin(a1) * l1, ky = y + Math.cos(a1) * l1;
@@ -75,6 +88,7 @@ export const drawStick = (c: CanvasRenderingContext2D, costume: Costume, p: Pose
     else { c.fillStyle = "#f1ead8"; c.strokeStyle = INK; c.lineWidth = 5; c.beginPath(); c.ellipse(fx + 10, fy + 10, 48, 11, 0, 0, Math.PI * 2); c.fill(); c.stroke(); [-38, 58].forEach((dx) => { c.beginPath(); c.arc(fx + dx, fy + 10, 12, 0, Math.PI * 2); c.fill(); c.stroke(); }); c.strokeStyle = "#7a5230"; c.lineWidth = 6; c.beginPath(); c.moveTo(fx - 6, fy - 8); c.lineTo(fx + 4, fy + 12); c.moveTo(fx + 20, fy - 8); c.lineTo(fx + 26, fy + 12); c.stroke(); }
     c.strokeStyle = INK;
   });
+  if (BLADES.has(costume)) feet.forEach(([fx, fy]) => { c.fillStyle = STY[costume].boot ?? INK; c.strokeStyle = INK; c.lineWidth = 5; c.beginPath(); c.roundRect(fx - 16, fy - 24, 56, 28, 9); c.fill(); c.stroke(); c.strokeStyle = "#cfd5db"; c.lineWidth = 6; c.beginPath(); c.moveTo(fx - 20, fy + 12); c.quadraticCurveTo(fx + 20, fy + 14, fx + 56, fy + 4); c.stroke(); c.strokeStyle = INK; c.lineWidth = 4; c.beginPath(); c.moveTo(fx, fy + 4); c.lineTo(fx, fy + 12); c.moveTo(fx + 28, fy + 4); c.lineTo(fx + 28, fy + 12); c.stroke(); });
 
   // ---- costume torso
   c.lineWidth = 9;
@@ -97,11 +111,14 @@ export const drawStick = (c: CanvasRenderingContext2D, costume: Costume, p: Pose
     for (let i = 0; i <= 8; i++) c.lineTo(cx + 70 - i * 17.5, hipY + (i % 2 ? 70 : 40)); c.closePath(); c.fill(); c.stroke();
     c.fillStyle = "#6e4826"; [[-20, 0], [20, 40], [-30, 80], [25, 120]].forEach(([dx, dy]) => { c.beginPath(); c.ellipse((neckX + cx) / 2 + dx, neckY + 80 + dy, 12, 6, 0.5, 0, Math.PI * 2); c.fill(); });
   } else {
-    const col = costume === "boy1" ? "#7a5a3a" : "#6b7a5a";
-    c.fillStyle = col;
-    c.beginPath(); c.moveTo(neckX - 40, neckY + 14); c.lineTo(neckX + 40, neckY + 14); c.lineTo(cx + 52, hipY + 20); c.lineTo(cx - 52, hipY + 20); c.closePath(); c.fill(); c.stroke();
-    // knickerbockers
-    c.fillStyle = "#3d3a36"; c.beginPath(); c.ellipse(cx, hipY + 40, 56, 40, 0, 0, Math.PI * 2); c.fill(); c.stroke();
+    const st = STY[costume]; const lx = Math.sin(lean) * 40;
+    if (st.skirt) { c.fillStyle = st.skirt; c.beginPath(); c.moveTo(cx - 50 + lx * 0.5, hipY - 10); c.lineTo(cx + 50 + lx * 0.5, hipY - 10); c.lineTo(cx + 110 + lx, hipY + 150); c.lineTo(cx - 110 + lx, hipY + 150); c.closePath(); c.fill(); c.stroke(); }
+    c.fillStyle = st.torso;
+    c.beginPath(); c.moveTo(neckX - 44, neckY + 14); c.lineTo(neckX + 44, neckY + 14); c.lineTo(cx + 56 + lx, hipY + 20); c.lineTo(cx - 56 + lx, hipY + 20); c.closePath(); c.fill(); c.stroke();
+    if (st.stripe) { c.save(); c.beginPath(); c.moveTo(neckX - 44, neckY + 14); c.lineTo(neckX + 44, neckY + 14); c.lineTo(cx + 56 + lx, hipY + 20); c.lineTo(cx - 56 + lx, hipY + 20); c.closePath(); c.clip(); c.strokeStyle = st.stripe; c.lineWidth = 22; for (let k = 0; k < 5; k++) { const y = neckY + 50 + k * 58; c.beginPath(); c.moveTo(cx - 140, y); c.lineTo(cx + 140, y); c.stroke(); } c.restore(); c.strokeStyle = INK; c.lineWidth = 9; c.beginPath(); c.moveTo(neckX - 44, neckY + 14); c.lineTo(neckX + 44, neckY + 14); c.lineTo(cx + 56 + lx, hipY + 20); c.lineTo(cx - 56 + lx, hipY + 20); c.closePath(); c.stroke(); }
+    if (st.apron) { c.fillStyle = st.apron; c.beginPath(); c.moveTo(neckX - 30 + lx * 0.3, neckY + 60); c.lineTo(neckX + 30 + lx * 0.3, neckY + 60); c.lineTo(cx + 62 + lx, hipY + 110); c.lineTo(cx - 62 + lx, hipY + 110); c.closePath(); c.fill(); c.stroke(); }
+    if (st.collar) { c.fillStyle = "#fbfaf5"; c.beginPath(); c.ellipse(neckX, neckY + 18, 58, 18, 0, 0, Math.PI * 2); c.fill(); c.stroke(); }
+    if (!st.skirt && !st.apron) { c.fillStyle = st.pants; c.beginPath(); c.ellipse(cx, hipY + 40, 58, 40, 0, 0, Math.PI * 2); c.fill(); c.stroke(); }
   }
   c.fillStyle = INK;
 
@@ -114,6 +131,7 @@ export const drawStick = (c: CanvasRenderingContext2D, costume: Costume, p: Pose
   else if (p.crank !== undefined) { back = [0.3, 120, 0.2, 120]; fwd = [1.4 + Math.sin(p.crank) * 0.5, 120, 0.6 + Math.cos(p.crank) * 0.5, 120]; }
   else if (p.wave !== undefined) { back = [0.25, 120, 0.15, 115]; fwd = [2.6, 120, 0.5 + Math.sin(p.wave) * 0.5, 110]; }
   else if (p.arms !== undefined && p.arms > 0.01) { back = [-2.4 * p.arms - 0.25 * (1 - p.arms), 120, -0.3, 115]; fwd = [2.4 * p.arms + 0.25 * (1 - p.arms), 120, 0.3, 115]; }
+  else if (p.knife !== undefined) { back = [0.9, 120, 0.9, 110]; fwd = [1.5 + Math.sin(p.knife) * 0.25, 120, 0.5 - Math.sin(p.knife) * 0.3, 110]; }
   else if (p.carry !== undefined && p.carry > 0.01) { const k = p.carry; back = [0.3 + 1.9 * k, 120, 0.7 * k, 110]; fwd = [0.3 + 2.0 * k, 120, 0.6 * k, 110]; }
   else if (p.cup !== undefined && p.cup > 0.01) { back = [2.2, 110, 2.0, 95]; fwd = [2.4, 110, 2.1, 95]; }
   else if (sk) { const s1 = Math.sin(p.skate!); back = [-0.9 - s1 * 0.5, 120, -0.3, 115]; fwd = [0.9 - s1 * 0.5, 120, 0.3, 115]; }
@@ -171,9 +189,13 @@ export const drawStick = (c: CanvasRenderingContext2D, costume: Costume, p: Pose
     if ((p.chomp ?? 0) < 0.05 && (p.talk ?? 0) < 0.08) { c.beginPath(); c.moveTo(headX - 70 + lk, headY + 30); c.quadraticCurveTo(headX + lk, headY + 150, headX + 70 + lk, headY + 30); c.quadraticCurveTo(headX + lk, headY + 70, headX - 70 + lk, headY + 30); c.fill(); c.stroke(); }
     else { c.beginPath(); c.moveTo(headX - 74 + lk, headY + 40); c.quadraticCurveTo(headX + lk, headY + 170, headX + 74 + lk, headY + 40); c.lineTo(headX + 50 + lk, headY + 60); c.quadraticCurveTo(headX + lk, headY + 130, headX - 50 + lk, headY + 60); c.closePath(); c.fill(); c.stroke(); }
   } else {
-    c.fillStyle = costume === "boy1" ? "#3a3a44" : "#5a3a28";
-    c.beginPath(); c.arc(headX, headY - 50, 84, Math.PI * 1.05, Math.PI * 1.95); c.closePath(); c.fill(); c.stroke();
-    c.beginPath(); c.ellipse(headX + 70, headY - 62, 52, 13, 0.1, 0, Math.PI * 2); c.fill(); c.stroke();                      // peak
+    const st = STY[costume]; c.fillStyle = st.hatCol;
+    if (st.hat === "cap") { c.beginPath(); c.arc(headX, headY - 50, 84, Math.PI * 1.05, Math.PI * 1.95); c.closePath(); c.fill(); c.stroke(); c.beginPath(); c.ellipse(headX + 70, headY - 62, 52, 13, 0.1, 0, Math.PI * 2); c.fill(); c.stroke(); }
+    else if (st.hat === "brim") { c.beginPath(); c.ellipse(headX, headY - 78, 150, 26, -0.04, 0, Math.PI * 2); c.fill(); c.stroke(); c.beginPath(); c.moveTo(headX - 60, headY - 84); c.lineTo(headX - 50, headY - 170); c.lineTo(headX + 52, headY - 170); c.lineTo(headX + 62, headY - 84); c.closePath(); c.fill(); c.stroke(); c.fillStyle = "#c9a43a"; c.fillRect(headX - 56, headY - 112, 114, 16); }
+    else if (st.hat === "bonnet") { c.beginPath(); c.arc(headX - 6, headY - 10, 106, Math.PI * 0.85, Math.PI * 2.1); c.closePath(); c.fill(); c.stroke(); c.fillStyle = "#fbfaf5"; c.beginPath(); c.arc(headX + 10, headY + 4, 82, 0, Math.PI * 2); c.fill(); }
+    else if (st.hat === "toque") { c.beginPath(); c.arc(headX, headY - 36, 90, Math.PI * 1.02, Math.PI * 1.98); c.closePath(); c.fill(); c.stroke(); c.beginPath(); c.moveTo(headX + 40, headY - 110); c.quadraticCurveTo(headX + 120, headY - 150, headX + 150, headY - 80); c.lineTo(headX + 70, headY - 70); c.closePath(); c.fill(); c.stroke(); c.fillStyle = "#fbf4e2"; c.beginPath(); c.arc(headX + 150, headY - 78, 20, 0, Math.PI * 2); c.fill(); c.stroke(); }
+    else if (st.hat === "bowler") { c.beginPath(); c.ellipse(headX, headY - 74, 120, 20, 0, 0, Math.PI * 2); c.fill(); c.stroke(); c.beginPath(); c.arc(headX, headY - 80, 70, Math.PI, Math.PI * 2); c.closePath(); c.fill(); c.stroke();
+      c.fillStyle = "#3b2618"; c.beginPath(); c.moveTo(headX + lk - 50, headY + 26); c.quadraticCurveTo(headX + lk - 20, headY + 10, headX + lk, headY + 22); c.quadraticCurveTo(headX + lk + 20, headY + 10, headX + lk + 50, headY + 26); c.quadraticCurveTo(headX + lk, headY + 40, headX + lk - 50, headY + 26); c.fill(); }
   }
 
   // ---- front arm last (over body)
@@ -192,6 +214,7 @@ export const drawStick = (c: CanvasRenderingContext2D, costume: Costume, p: Pose
   const [hx, hy] = limb(c, shX, shY, fwd[0], fwd[1], fwd[2], fwd[3], 14);
   if ((p.cup ?? 0) > 0.01) { c.lineWidth = 7; [[0, 1], [12, 0.6]].forEach(([o, a]) => { c.globalAlpha = a; c.beginPath(); c.arc(headX + lk + 80 + o * 4, headY + 30, 30 + o * 3, -0.7, 0.7); c.stroke(); }); c.globalAlpha = 1; }
   if (sh > 0.6) { c.lineWidth = 12; c.beginPath(); c.moveTo(hx, hy); c.lineTo(hx + 4, hy - 40); c.stroke(); }
+  if (p.knife !== undefined) { c.strokeStyle = "#5a3a22"; c.lineWidth = 16; c.beginPath(); c.moveTo(hx - 20, hy + 6); c.lineTo(hx + 20, hy - 6); c.stroke(); c.fillStyle = "#d8dde3"; c.strokeStyle = INK; c.lineWidth = 5; c.beginPath(); c.moveTo(hx + 18, hy - 14); c.lineTo(hx + 130, hy - 30); c.quadraticCurveTo(hx + 120, hy, hx + 18, hy + 4); c.closePath(); c.fill(); c.stroke(); }
   c.restore();
 };
 
