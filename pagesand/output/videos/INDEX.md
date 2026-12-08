@@ -25,3 +25,4 @@ Numbered per category in release order. Long episodes (> 100 MB) live in GitHub 
 | short 7 | `short_7_first-speeding-ticket.mp4` | From story 2: 1896 speeding ticket, Bridget Driscoll, the crank (0:49) |
 | short 8 | `short_8_ev1-crushed-robots.mp4` | From story 2: EV1 crushed, DARPA 2004, Tesla Roadster (0:50) |
 | short 9 | `short_9_cars-then-vs-now.mp4` | From story 2: then vs now, robotaxis, ending (0:52) |
+| special 2 | `special_2_sticky-pucky-pilot.mp4` | Pilot, 1:27: "Sticky & Pucky – The Puck That Broke Time" (cold open + ch. 1 Bone Blades). 3D toon stickman + talking puck, time warp to the Stone Age, bone skates, ≈10% energy card. Kokoro voices, code-made music/SFX. |
