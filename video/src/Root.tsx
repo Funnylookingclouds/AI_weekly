@@ -22,6 +22,7 @@ import { CarFull, CarHybrid, PILOT_DURATION as CAR_FULL_DURATION } from "./pages
 import { ThumbCarA, ThumbCarB } from "./pagesand/car/Thumbs";
 import { Car3DTest, DURATION_3D } from "./pagesand/car3d/Car3DTest";
 import { StickTest, STICK_DURATION } from "./pagesand/car3d/StickTest";
+import { StickyPilot, STICKY_PILOT_DURATION } from "./pagesand/sticky/StickyPilot";
 import { ChannelAvatar, ChannelBanner, ChannelWatermark } from "./brand/ChannelArt";
 
 const V = { fps: FPS, width: 1080, height: 1920 } as const;
@@ -39,6 +40,7 @@ export const Root: React.FC = () => (
     <Composition id="PagesandCarFull" component={CarFull} durationInFrames={CAR_FULL_DURATION} fps={30} width={1920} height={1080} />
     <Composition id="PagesandCarHybrid" component={CarHybrid} durationInFrames={CAR_FULL_DURATION} fps={30} width={1920} height={1080} />
     <Composition id="PagesandCar3DTest" component={Car3DTest} durationInFrames={DURATION_3D} fps={30} width={1920} height={1080} />
+    <Composition id="PagesandStickyPilot" component={StickyPilot} durationInFrames={STICKY_PILOT_DURATION} fps={30} width={1920} height={1080} />
     <Composition id="PagesandStickTest" component={StickTest} durationInFrames={STICK_DURATION} fps={30} width={1920} height={1080} />
       <Composition id="PagesandCarPilot" component={CarPilot} durationInFrames={PILOT_DURATION} fps={30} width={1920} height={1080} />
     <Composition id="PagesandFirstCar" component={FirstCar} durationInFrames={FC_DURATION} fps={30} width={1920} height={1080} />
