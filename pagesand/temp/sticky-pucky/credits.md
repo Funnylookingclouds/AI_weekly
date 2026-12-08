@@ -1,5 +1,11 @@
-# Sticky & Pucky – credits
-- Voices: Kokoro-82M (Apache-2.0), voices bm_george, am_liam, am_puck, bm_daniel.
-- Music & SFX: synthesised in code (`pagesand/scripts/make_sticky_audio.py`), no third-party audio.
-- Characters: Sticky (stickman) and Pucky (hockey puck mascot) are the channel's own code-drawn designs.
-- Facts: Formenti & Minetti 2007 (bone skates energy study); first recorded indoor hockey game, Montreal, 3 March 1875.
+# Sticky & Pucky: The Puck That Broke Time – credits
+- Voices: Kokoro-82M (Apache-2.0), free and local. Narrator bm_george, Sticky am_liam, Pucky am_puck, Stone-Age skater bm_daniel, Referee am_fenrir.
+- Music & SFX: all synthesised in code, no third-party audio: `pagesand/scripts/make_sticky_audio.py` (pond pizzicato, warp arps, stone-age drums/flute, crack, portal, skate, chomp, boing, thud, pop, sting, whoosh, sparkle) and `pagesand/scripts/make_sticky2_audio.py` (baroque harpsichord, victorian waltz, workshop bassoon, rink organ, end fanfare; scribble, bonk, cheer, slice, freezer, engine, goal horn).
+- Characters & sets: Sticky (stickman), Pucky (hockey-puck mascot) and all sets are the channel's own code-drawn designs. The "painting" is an original illustration in a 1600s winter-scene style, not a copy of a real artwork. The ice-resurfacing machine is a generic design (no brand).
+- Facts / sources:
+  - Bone skates & ≈10% energy saving: Formenti & Minetti (2007), Proc. Royal Society B / Biology Letters (modelled estimate, Finland).
+  - Early stick-and-ball games on ice, contested origins of hockey: general history (Canada, Britain, Netherlands all claimed).
+  - First recorded indoor game: Victoria Skating Rink, Montreal, 3 March 1875, 9 vs 9, ~40 spectators, flat piece of wood used instead of a ball, 2–1, reported in the Montreal Gazette (Wikipedia "First indoor ice hockey game"; NHL.com).
+  - Sliced-ball origin of the rubber puck: legend, places/dates vary (marked LEGEND · NOT PROVEN).
+  - Modern pucks: vulcanised rubber, frozen before games to reduce bounce (NHL rules/equipment).
+  - First ice resurfacer: Frank Zamboni, Paramount, California, 1949; manual resurfacing ≈ 1½ h with a crew of 3–5, machine ≈ 15 min (National Inventors Hall of Fame; Smithsonian). Name/brand not used in the video.
