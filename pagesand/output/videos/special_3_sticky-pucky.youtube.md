@@ -1,4 +1,7 @@
-# YouTube package – Special 3: Sticky & Pucky – The Puck That Broke Time (4:26)
+# YouTube package – Special 3: Sticky & Pucky – The Puck That Broke Time (4:27)
+
+Release: https://github.com/Funnylookingclouds/AI_weekly/releases/tag/pagesand-special-3-sticky-pucky
+Thumbnails: `pagesand/output/thumbs/sticky-pucky_A.png`, `sticky-pucky_B.png`
 
 ## Title options
 1. **A Hockey Puck Time-Travels Through 4,000 Years 🏒** ← recommended
