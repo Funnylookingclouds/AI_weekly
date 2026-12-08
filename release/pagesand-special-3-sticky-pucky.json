@@ -1,0 +1,17 @@
+{
+ "tag": "pagesand-special-3-sticky-pucky",
+ "title": "Pagesand special 3 \u2013 Sticky & Pucky: The Puck That Broke Time",
+ "target": "8ba00d45f8aca9d1646aed7d1b393eaaa7651103",
+ "notes": "**Sticky & Pucky: The Puck That Broke Time** \u2013 Pagesand special (4:27, 1920\u00d71080, 30 fps, \u221214 LUFS)\n\nA hockey puck gets slapshotted back in time: bone skates (\u22484,000 years ago), stick-and-ball games on frozen canals, the first recorded indoor game (Montreal, 3 March 1875), the sliced-rubber-ball legend, frozen pro pucks and the first ice-resurfacing machine (California, 1949).\n\nFiles: `special_3_sticky-pucky.mp4`, thumbnails A/B, YouTube package.\nVoices: Kokoro (free, Apache-2.0). Music & SFX: made in code.\n",
+ "files": [
+  "pagesand/output/thumbs/sticky-pucky_A.png",
+  "pagesand/output/thumbs/sticky-pucky_B.png",
+  "pagesand/output/videos/special_3_sticky-pucky.youtube.md"
+ ],
+ "parts": {
+  "special_3_sticky-pucky.mp4": [
+   "release/parts/pagesand-special-3-sticky-pucky/special_3_sticky-pucky.mp4.part00",
+   "release/parts/pagesand-special-3-sticky-pucky/special_3_sticky-pucky.mp4.part01"
+  ]
+ }
+}
