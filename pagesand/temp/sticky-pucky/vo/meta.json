@@ -1,0 +1,143 @@
+{
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "A",
+   "start": 0.25,
+   "voice": "bm_george",
+   "end": 22.83
+  },
+  {
+   "id": "warp",
+   "title": "B",
+   "start": 24.33,
+   "voice": "am_puck",
+   "end": 28.227
+  },
+  {
+   "id": "bone",
+   "title": "C",
+   "start": 29.427,
+   "voice": "bm_george",
+   "end": 75.646
+  },
+  {
+   "id": "snack",
+   "title": "D",
+   "start": 76.946,
+   "voice": "am_puck",
+   "end": 80.673
+  }
+ ],
+ "segments": [
+  {
+   "id": "cold_01",
+   "start": 0.25,
+   "end": 6.117,
+   "text": "A frozen pond. Midnight. One stickman. One puck.",
+   "voice": "bm_george"
+  },
+  {
+   "id": "cold_02",
+   "start": 6.537,
+   "end": 10.313,
+   "text": "Hit me, Sticky. As hard as you can. I dare you.",
+   "voice": "am_puck"
+  },
+  {
+   "id": "cold_03",
+   "start": 10.733,
+   "end": 14.317,
+   "text": "You sure? Last time you landed in a bird's nest.",
+   "voice": "am_liam"
+  },
+  {
+   "id": "cold_04",
+   "start": 14.737,
+   "end": 17.254,
+   "text": "That bird respects me now. Do it!",
+   "voice": "am_puck"
+  },
+  {
+   "id": "cold_05",
+   "start": 17.674,
+   "end": 22.41,
+   "text": "Sticky winds up\u2026 and hits the hardest slapshot in stickman history.",
+   "voice": "bm_george"
+  },
+  {
+   "id": "warp_01",
+   "start": 24.33,
+   "end": 27.807,
+   "text": "Wheeeee! Wait. Why is everything\u2026 old?",
+   "voice": "am_puck"
+  },
+  {
+   "id": "bone_01",
+   "start": 29.427,
+   "end": 34.249,
+   "text": "Northern Europe. Roughly four thousand years ago, maybe more.",
+   "voice": "bm_george"
+  },
+  {
+   "id": "bone_02",
+   "start": 34.669,
+   "end": 37.186,
+   "text": "Pucky! Where are you?",
+   "voice": "am_liam"
+  },
+  {
+   "id": "bone_03",
+   "start": 37.606,
+   "end": 41.83,
+   "text": "Down here! On the ice! Next to a guy wearing\u2026 bones?",
+   "voice": "am_puck"
+  },
+  {
+   "id": "bone_04",
+   "start": 42.25,
+   "end": 51.509,
+   "text": "Ancient people tied animal bones under their feet to glide across frozen lakes. The oldest skates ever found are made of bone.",
+   "voice": "bm_george"
+  },
+  {
+   "id": "bone_05",
+   "start": 51.929,
+   "end": 57.923,
+   "text": "Ugh. Walk around lake: all day. Slide across lake: much faster.",
+   "voice": "bm_daniel"
+  },
+  {
+   "id": "bone_06",
+   "start": 58.343,
+   "end": 61.437,
+   "text": "He's not playing. He's commuting.",
+   "voice": "am_liam"
+  },
+  {
+   "id": "bone_07",
+   "start": 61.857,
+   "end": 70.902,
+   "text": "Scientists tested copies of these skates. In lake-filled Finland, they may have saved travellers around ten percent of their energy.",
+   "voice": "bm_george"
+  },
+  {
+   "id": "bone_08",
+   "start": 71.322,
+   "end": 75.226,
+   "text": "Ten percent? Lazy genius. I love this guy.",
+   "voice": "am_puck"
+  },
+  {
+   "id": "snack_01",
+   "start": 76.946,
+   "end": 80.253,
+   "text": "Hey! I'm not a snack! Sticky, hit me!",
+   "voice": "am_puck"
+  }
+ ],
+ "total": 81.473,
+ "voice": "bm_george",
+ "tts": "kokoro-v1.0 (Apache-2.0)",
+ "tail": 0.6
+}

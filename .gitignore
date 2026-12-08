@@ -7,3 +7,4 @@ video/public/pagesand/music.mp3
 pagesand/temp/**/*.wav
 .cache/
 .remotion/
+__pycache__/
