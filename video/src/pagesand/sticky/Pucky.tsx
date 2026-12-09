@@ -48,11 +48,11 @@ const drawFace = (c: CanvasRenderingContext2D, p: PuckyPose, f: number) => {
   }
 };
 
-const Seg: React.FC<{ a: [number, number]; b: [number, number]; z?: number; w?: number }> = ({ a, b, z = 0, w = 0.022 }) => {
+export const Seg: React.FC<{ a: [number, number]; b: [number, number]; z?: number; w?: number }> = ({ a, b, z = 0, w = 0.022 }) => {
   const dx = b[0] - a[0], dy = b[1] - a[1], L = Math.hypot(dx, dy);
   return <mesh position={[(a[0] + b[0]) / 2, (a[1] + b[1]) / 2, z]} rotation={[0, 0, Math.atan2(dy, dx) - Math.PI / 2]}><cylinderGeometry args={[w, w, L, 6]} /><meshBasicMaterial color={INK} /></mesh>;
 };
-const Ball: React.FC<{ p: [number, number]; z?: number; r?: number; color?: string }> = ({ p, z = 0, r = 0.05, color = "#fbf4e2" }) => <Ink geo={<sphereGeometry args={[r, 12, 10]} />} color={color} pos={[p[0], p[1], z]} line={1.25} shadow={false} />;
+export const Ball: React.FC<{ p: [number, number]; z?: number; r?: number; color?: string }> = ({ p, z = 0, r = 0.05, color = "#fbf4e2" }) => <Ink geo={<sphereGeometry args={[r, 12, 10]} />} color={color} pos={[p[0], p[1], z]} line={1.25} shadow={false} />;
 
 /** origin = bottom of feet (legs on) or puck centre (legs off). rot = spin around z / tilt. */
 export const Pucky: React.FC<{ pose: PuckyPose; pos: [number, number, number]; f: number; scale?: number; rot?: [number, number, number]; yaw?: number }> = ({ pose, pos, f, scale = 1, rot = [0, 0, 0], yaw = 0 }) => {
