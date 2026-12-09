@@ -27,3 +27,5 @@ Numbered per category in release order. Long episodes (> 100 MB) live in GitHub 
 | short 9 | `short_9_cars-then-vs-now.mp4` | From story 2: then vs now, robotaxis, ending (0:52) |
 | special 2 | `special_2_sticky-pucky-pilot.mp4` | Pilot, 1:27: "Sticky & Pucky – The Puck That Broke Time" (cold open + ch. 1 Bone Blades). 3D toon stickman + talking puck, time warp to the Stone Age, bone skates, ≈10% energy card. Kokoro voices, code-made music/SFX. |
 | special 3 | release `pagesand-special-3-sticky-pucky` | "Sticky & Pucky – The Puck That Broke Time", full special 4:27: bone skates, hockey-before-hockey painting, Montreal 1875, sliced-ball legend, frozen pucks, 1949 ice machine, goal at home. Kokoro voices, code-made music/SFX. https://github.com/Funnylookingclouds/AI_weekly/releases/tag/pagesand-special-3-sticky-pucky |
+| short 10 | `short_10_puck-that-broke-time.mp4` | From special 3: slapshot, time warp, Stone-Age bone skates (0:52) |
+| short 11 | `short_11_first-puck-wood.mp4` | From special 3: Montreal 1875, the first puck was wood, "GRANDPA?!" (0:45) |
