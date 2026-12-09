@@ -242,7 +242,7 @@ export const Joke7: React.FC = () => {
       {[p1e, p2e, p3e].map((e, i) => <Sequence key={i} from={Math.round((e + 0.08) * FPS)}><Audio src={staticFile("brand/rimshot.wav")} volume={0.7} /></Sequence>)}
       {LAUGHS.slice(0, 4).map(([s, k], i) => <Sequence key={`l${i}`} from={Math.round(s * FPS)}><Audio src={staticFile(`joke7/${k >= 1 ? "laugh_big" : k > 0.6 ? "laugh_mid" : "laugh_small"}.mp3`)} volume={0.55} /></Sequence>)}
       <Sequence from={Math.round((cle + 0.1) * FPS)}><Audio src={staticFile("joke7/applause.mp3")} volume={0.5} /><Audio src={staticFile("joke7/laugh_small.mp3")} volume={0.35} /></Sequence>
-      <Sequence from={Math.round((SEG.heckle.start) * FPS)}><Audio src={staticFile("boing.wav")} volume={0.35} /></Sequence>
+      <Sequence from={Math.round((SEG.heckle.start) * FPS)}><Audio src={staticFile("brand/boing.wav")} volume={0.35} /></Sequence>
       {SHOTS.slice(1).filter(([, n]) => n === "aud").map(([s], i) => <Sequence key={`p${i}`} from={Math.round(s * FPS)}><Audio src={staticFile("pop.wav")} volume={0.3} /></Sequence>)}
     </Sequence>
     <Sequence from={J7_IN + J7_MAIN}>
