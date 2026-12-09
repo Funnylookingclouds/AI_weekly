@@ -1,0 +1,136 @@
+{
+ "chapters": [
+  {
+   "id": "intro",
+   "title": "A",
+   "start": 0.25,
+   "voice": "am_puck",
+   "end": 5.47
+  },
+  {
+   "id": "j1",
+   "title": "B",
+   "start": 5.82,
+   "voice": "am_puck",
+   "end": 9.376
+  },
+  {
+   "id": "j1p",
+   "title": "C",
+   "start": 10.276,
+   "voice": "am_puck",
+   "end": 12.061
+  },
+  {
+   "id": "j2",
+   "title": "D",
+   "start": 13.461,
+   "voice": "am_puck",
+   "end": 17.359
+  },
+  {
+   "id": "j2p",
+   "title": "E",
+   "start": 18.259,
+   "voice": "am_puck",
+   "end": 19.937
+  },
+  {
+   "id": "hk",
+   "title": "F",
+   "start": 20.437,
+   "voice": "bm_daniel",
+   "end": 25.785
+  },
+  {
+   "id": "j3",
+   "title": "G",
+   "start": 26.385,
+   "voice": "am_puck",
+   "end": 29.003
+  },
+  {
+   "id": "j3p",
+   "title": "H",
+   "start": 29.903,
+   "voice": "am_puck",
+   "end": 32.477
+  },
+  {
+   "id": "cl",
+   "title": "I",
+   "start": 33.877,
+   "voice": "am_puck",
+   "end": 35.876
+  }
+ ],
+ "segments": [
+  {
+   "id": "intro",
+   "start": 0.25,
+   "end": 5.37,
+   "text": "Chatbots! They answer everything\u2026 even when they have no idea. Just like me!",
+   "voice": "am_puck"
+  },
+  {
+   "id": "s1",
+   "start": 5.82,
+   "end": 9.276,
+   "text": "I asked a chatbot to tell me a joke about time travel\u2026",
+   "voice": "am_puck"
+  },
+  {
+   "id": "p1",
+   "start": 10.276,
+   "end": 11.961,
+   "text": "It said: \"You didn't like it.\"",
+   "voice": "am_puck"
+  },
+  {
+   "id": "s2",
+   "start": 13.461,
+   "end": 17.259,
+   "text": "My chatbot says it's one hundred percent sure about everything\u2026",
+   "voice": "am_puck"
+  },
+  {
+   "id": "p2",
+   "start": 18.259,
+   "end": 19.837,
+   "text": "That's how I know it's wrong.",
+   "voice": "am_puck"
+  },
+  {
+   "id": "heckle",
+   "start": 20.437,
+   "end": 25.685,
+   "text": "Hmph. I'm one hundred percent sure I want my charge back.",
+   "voice": "bm_daniel"
+  },
+  {
+   "id": "s3",
+   "start": 26.385,
+   "end": 28.903,
+   "text": "I asked AI to write my wedding speech\u2026",
+   "voice": "am_puck"
+  },
+  {
+   "id": "p3",
+   "start": 29.903,
+   "end": 32.377,
+   "text": "Now my wife wants to marry the AI.",
+   "voice": "am_puck"
+  },
+  {
+   "id": "closer",
+   "start": 33.877,
+   "end": 35.776,
+   "text": "Thank you, you've been a great prompt!",
+   "voice": "am_puck"
+  }
+ ],
+ "total": 36.476,
+ "voice": "bm_george",
+ "tts": "kokoro-v1.0 (Apache-2.0)",
+ "tail": 0.6
+}

@@ -42,7 +42,7 @@ const Scene: React.FC<{ club?: boolean; tint: string; f: number; children: React
 };
 
 /** torn paper poster with tape, slapped onto the wall */
-const PosterCard: React.FC<{ f: number; at: number; w: number; h: number; top: number; children: React.ReactNode }> = ({ f, at, w, h, top, children }) => {
+export const PosterCard: React.FC<{ f: number; at: number; w: number; h: number; top: number; children: React.ReactNode }> = ({ f, at, w, h, top, children }) => {
   const s = spring({ frame: f - at, fps: 60, config: { damping: 9, stiffness: 160 } });
   const rot = -2 + (1 - s) * -14;
   return (
@@ -57,7 +57,7 @@ const PosterCard: React.FC<{ f: number; at: number; w: number; h: number; top: n
   );
 };
 
-const LogoPanel: React.FC<{ f: number; at: number; scale?: number }> = ({ f, at, scale = 0.5 }) => {
+export const LogoPanel: React.FC<{ f: number; at: number; scale?: number }> = ({ f, at, scale = 0.5 }) => {
   const s = spring({ frame: f - at, fps: 60, config: { damping: 10, stiffness: 200 } });
   return (
     <div style={{ width: "100%", height: 250, borderRadius: 18, background: "radial-gradient(ellipse at 50% 40%, #1e1b4b, #070815)", border: `5px solid ${P.ink}`, display: "flex", alignItems: "center", justifyContent: "center", position: "relative", overflow: "hidden", transform: `scale(${0.6 + 0.4 * s})`, opacity: s }}>

@@ -22,6 +22,7 @@ import { CarFull, CarHybrid, PILOT_DURATION as CAR_FULL_DURATION } from "./pages
 import { ThumbCarA, ThumbCarB } from "./pagesand/car/Thumbs";
 import { StickyThumbA, StickyThumbB } from "./pagesand/sticky/StickyThumbs";
 import { StickClubStyle } from "./stickclub/StyleFrame";
+import { Joke7, JOKE7_DURATION } from "./stickclub/Joke7";
 import { Car3DTest, DURATION_3D } from "./pagesand/car3d/Car3DTest";
 import { StickTest, STICK_DURATION } from "./pagesand/car3d/StickTest";
 import { StickyPilot, STICKY_PILOT_DURATION } from "./pagesand/sticky/StickyPilot";
@@ -41,6 +42,7 @@ export const Root: React.FC = () => (
     <Still id="PagesandThumbB" component={ThumbB} width={1280} height={720} />
     <Still id="PagesandCarThumbA" component={ThumbCarA} width={1280} height={720} />
     <Still id="PagesandCarThumbB" component={ThumbCarB} width={1280} height={720} />
+    <Composition id="Joke7Chatbots" component={Joke7} durationInFrames={JOKE7_DURATION} fps={60} width={1080} height={1920} />
     <Still id="StickClubStyleA" component={StickClubStyle} width={1080} height={1920} defaultProps={{ variant: 0 }} />
     <Still id="StickClubStyleB" component={StickClubStyle} width={1080} height={1920} defaultProps={{ variant: 1 }} />
     <Still id="PagesandStickyThumbA" component={StickyThumbA} width={1280} height={720} />
