@@ -4,7 +4,7 @@ import React, { useLayoutEffect, useMemo } from "react";
 import * as THREE from "three";
 
 export const INK = "#1f1b16";
-export type Costume = "bertha" | "boy1" | "boy2" | "sticky" | "caveman" | "dutch" | "dutchw" | "red75" | "blue75" | "ref" | "worker" | "driver";
+export type Costume = "bertha" | "boy1" | "boy2" | "sticky" | "caveman" | "dutch" | "dutchw" | "red75" | "blue75" | "ref" | "worker" | "driver" | "goalie59" | "blue59" | "red59";
 type Sty = { torso: string; pants: string; hat: "cap" | "brim" | "bonnet" | "toque" | "bowler" | "none"; hatCol: string; stripe?: string; collar?: boolean; skirt?: string; apron?: string; boot?: string };
 const STY: Record<string, Sty> = {
   boy1: { torso: "#7a5a3a", pants: "#3d3a36", hat: "cap", hatCol: "#3a3a44" }, boy2: { torso: "#6b7a5a", pants: "#3d3a36", hat: "cap", hatCol: "#5a3a28" },
@@ -15,8 +15,11 @@ const STY: Record<string, Sty> = {
   ref: { torso: "#2c2c32", pants: "#2c2c32", hat: "bowler", hatCol: "#1f1b16", collar: true, boot: "#1f1b16" },
   worker: { torso: "#7d8f9e", pants: "#3d3a36", hat: "cap", hatCol: "#4a4a4a", apron: "#a8824f" },
   driver: { torso: "#6f8f6a", pants: "#3e5a4a", hat: "cap", hatCol: "#c43a2e" },
+  goalie59: { torso: "#c43a2e", pants: "#c43a2e", hat: "none", hatCol: "#3b2618", stripe: "#2f5d9a", boot: "#1f1b16" },
+  red59: { torso: "#c43a2e", pants: "#c43a2e", hat: "none", hatCol: "#3b2618", stripe: "#fbf4e2", boot: "#1f1b16" },
+  blue59: { torso: "#2f5d9a", pants: "#2f5d9a", hat: "none", hatCol: "#5a3a28", stripe: "#fbf4e2", boot: "#1f1b16" },
 };
-const BLADES = new Set(["dutch", "dutchw", "red75", "blue75", "ref"]);
+const BLADES = new Set(["dutch", "dutchw", "red75", "blue75", "ref", "goalie59", "blue59", "red59"]);
 export type Mood = "neutral" | "sneaky" | "happy" | "strain" | "shock" | "flat";
 export type Pose = {
   walk?: number;        // walk phase in radians (undefined = standing)
@@ -39,10 +42,12 @@ export type Pose = {
   chomp?: number;       // 0..1 huge open mouth
   arms?: number;        // 0..1 both arms thrown up
   knife?: number;       // slicing phase: knife in the front hand
+  mask?: number;        // 0..1 goalie face mask (1959 fibreglass)
+  bandage?: boolean;    // stitches + plaster on the face
 };
 
 const CH = 900, K = 1.5;
-const cwOf = (c: Costume) => (["sticky", "caveman", "dutch", "dutchw", "red75", "blue75", "ref"].includes(c) ? 1000 : 600);    // logical canvas, drawn at 1.5× for close-ups
+const cwOf = (c: Costume) => (["sticky", "caveman", "dutch", "dutchw", "red75", "blue75", "ref", "goalie59", "blue59", "red59"].includes(c) ? 1000 : 600);    // logical canvas, drawn at 1.5× for close-ups
 
 const limb = (c: CanvasRenderingContext2D, x: number, y: number, a1: number, l1: number, a2: number, l2: number, w = 15) => {
   const kx = x + Math.sin(a1) * l1, ky = y + Math.cos(a1) * l1;
@@ -90,6 +95,7 @@ export const drawStick = (c: CanvasRenderingContext2D, costume: Costume, p: Pose
   });
   if (BLADES.has(costume)) feet.forEach(([fx, fy]) => { c.fillStyle = STY[costume].boot ?? INK; c.strokeStyle = INK; c.lineWidth = 5; c.beginPath(); c.roundRect(fx - 16, fy - 24, 56, 28, 9); c.fill(); c.stroke(); c.strokeStyle = "#cfd5db"; c.lineWidth = 6; c.beginPath(); c.moveTo(fx - 20, fy + 12); c.quadraticCurveTo(fx + 20, fy + 14, fx + 56, fy + 4); c.stroke(); c.strokeStyle = INK; c.lineWidth = 4; c.beginPath(); c.moveTo(fx, fy + 4); c.lineTo(fx, fy + 12); c.moveTo(fx + 28, fy + 4); c.lineTo(fx + 28, fy + 12); c.stroke(); });
 
+  if (costume === "goalie59") feet.forEach(([fx, fy], i) => { const hx0 = cx + (i ? 6 : -6); c.save(); c.translate((hx0 + fx) / 2 + 6, (hipY + 40 + fy) / 2 - 10); c.rotate(Math.atan2(fx - hx0, fy - hipY) * -1); c.fillStyle = "#c9a26a"; c.strokeStyle = INK; c.lineWidth = 7; c.beginPath(); c.roundRect(-38, -(fy - hipY) / 2 + 20, 76, fy - hipY - 30, 22); c.fill(); c.stroke(); c.strokeStyle = "#8a6a3a"; c.lineWidth = 4; for (let k = -1; k <= 1; k++) { c.beginPath(); c.moveTo(k * 18, -(fy - hipY) / 2 + 36); c.lineTo(k * 18, (fy - hipY) / 2 - 24); c.stroke(); } c.restore(); c.strokeStyle = INK; });
   // ---- costume torso
   c.lineWidth = 9;
   if (isB) {
@@ -171,6 +177,13 @@ export const drawStick = (c: CanvasRenderingContext2D, costume: Costume, p: Pose
   else { c.beginPath(); c.arc(mx, my - 14, 26, Math.PI * 0.2, Math.PI * 0.8); c.stroke(); }
   if (mood === "flat") { c.lineWidth = 7; [ex1, ex2].forEach((x) => { c.beginPath(); c.moveTo(x - 18, ey - 6); c.lineTo(x + 18, ey - 6); c.stroke(); }); }
 
+  if (p.bandage) { c.save(); c.translate(headX + lk + 46, headY + 14); c.rotate(0.5); c.fillStyle = "#f2d6b0"; c.strokeStyle = INK; c.lineWidth = 5; c.fillRect(-30, -10, 60, 20); c.strokeRect(-30, -10, 60, 20); c.rotate(-1.0); c.fillRect(-30, -10, 60, 20); c.strokeRect(-30, -10, 60, 20); c.restore(); c.strokeStyle = "#c43a2e"; c.lineWidth = 4; c.beginPath(); c.moveTo(headX + lk - 50, headY + 14); c.lineTo(headX + lk - 20, headY + 30); c.stroke(); [0, 1, 2].forEach((k) => { c.beginPath(); c.moveTo(headX + lk - 46 + k * 11, headY + 8 + k * 5); c.lineTo(headX + lk - 40 + k * 11, headY + 28 + k * 5); c.stroke(); }); c.strokeStyle = INK; }
+  if ((p.mask ?? 0) > 0.01) { c.save(); c.globalAlpha = Math.min(1, p.mask!); const mx0 = headX + lk * 0.7, my0 = headY + 6; c.fillStyle = "#f1ead8"; c.strokeStyle = INK; c.lineWidth = 8; c.beginPath(); c.ellipse(mx0, my0, 80, 98, 0, 0, Math.PI * 2); c.fill(); c.stroke();
+    c.strokeStyle = "#cdbf9e"; c.lineWidth = 4; c.beginPath(); c.moveTo(mx0, my0 - 96); c.lineTo(mx0, my0 + 96); c.stroke(); c.strokeStyle = INK;
+    c.fillStyle = INK; [ex1, ex2].forEach((x) => { c.beginPath(); c.ellipse(x - lk * 0.3, ey, 20, 14, 0, 0, Math.PI * 2); c.fill(); });
+    c.fillStyle = "#fbfaf5"; [ex1, ex2].forEach((x) => { c.beginPath(); c.arc(x - lk * 0.3 + px * 0.6, ey, 6, 0, Math.PI * 2); c.fill(); });
+    c.fillStyle = INK; for (let r = 0; r < 3; r++) for (let k = -2; k <= 2; k++) { c.beginPath(); c.arc(mx0 + k * 18 + (r % 2) * 9, my0 + 40 + r * 16, 4, 0, Math.PI * 2); c.fill(); }
+    c.restore(); }
   // ---- hats / hair
   c.fillStyle = INK; c.lineWidth = 9;
   if (isB) {
@@ -190,7 +203,8 @@ export const drawStick = (c: CanvasRenderingContext2D, costume: Costume, p: Pose
     else { c.beginPath(); c.moveTo(headX - 74 + lk, headY + 40); c.quadraticCurveTo(headX + lk, headY + 170, headX + 74 + lk, headY + 40); c.lineTo(headX + 50 + lk, headY + 60); c.quadraticCurveTo(headX + lk, headY + 130, headX - 50 + lk, headY + 60); c.closePath(); c.fill(); c.stroke(); }
   } else {
     const st = STY[costume]; c.fillStyle = st.hatCol;
-    if (st.hat === "cap") { c.beginPath(); c.arc(headX, headY - 50, 84, Math.PI * 1.05, Math.PI * 1.95); c.closePath(); c.fill(); c.stroke(); c.beginPath(); c.ellipse(headX + 70, headY - 62, 52, 13, 0.1, 0, Math.PI * 2); c.fill(); c.stroke(); }
+    if (st.hat === "none") { c.beginPath(); c.arc(headX - 4, headY - 30, 90, Math.PI * 1.0, Math.PI * 1.93); c.quadraticCurveTo(headX + 20, headY - 70, headX - 40, headY - 60); c.closePath(); c.fill(); c.stroke(); }
+    else if (st.hat === "cap") { c.beginPath(); c.arc(headX, headY - 50, 84, Math.PI * 1.05, Math.PI * 1.95); c.closePath(); c.fill(); c.stroke(); c.beginPath(); c.ellipse(headX + 70, headY - 62, 52, 13, 0.1, 0, Math.PI * 2); c.fill(); c.stroke(); }
     else if (st.hat === "brim") { c.beginPath(); c.ellipse(headX, headY - 78, 150, 26, -0.04, 0, Math.PI * 2); c.fill(); c.stroke(); c.beginPath(); c.moveTo(headX - 60, headY - 84); c.lineTo(headX - 50, headY - 170); c.lineTo(headX + 52, headY - 170); c.lineTo(headX + 62, headY - 84); c.closePath(); c.fill(); c.stroke(); c.fillStyle = "#c9a43a"; c.fillRect(headX - 56, headY - 112, 114, 16); }
     else if (st.hat === "bonnet") { c.beginPath(); c.arc(headX - 6, headY - 10, 106, Math.PI * 0.85, Math.PI * 2.1); c.closePath(); c.fill(); c.stroke(); c.fillStyle = "#fbfaf5"; c.beginPath(); c.arc(headX + 10, headY + 4, 82, 0, Math.PI * 2); c.fill(); }
     else if (st.hat === "toque") { c.beginPath(); c.arc(headX, headY - 36, 90, Math.PI * 1.02, Math.PI * 1.98); c.closePath(); c.fill(); c.stroke(); c.beginPath(); c.moveTo(headX + 40, headY - 110); c.quadraticCurveTo(headX + 120, headY - 150, headX + 150, headY - 80); c.lineTo(headX + 70, headY - 70); c.closePath(); c.fill(); c.stroke(); c.fillStyle = "#fbf4e2"; c.beginPath(); c.arc(headX + 150, headY - 78, 20, 0, Math.PI * 2); c.fill(); c.stroke(); }

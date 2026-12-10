@@ -1,0 +1,698 @@
+[
+ {
+  "word": "Sticky",
+  "display": "Sticky",
+  "start": 0.292,
+  "end": 0.765,
+  "segment": "m01",
+  "keyword": true
+ },
+ {
+  "word": "swings",
+  "display": "swings.",
+  "start": 0.765,
+  "end": 1.237,
+  "segment": "m01",
+  "keyword": false
+ },
+ {
+  "word": "Pucky",
+  "display": "Pucky",
+  "start": 1.6,
+  "end": 1.975,
+  "segment": "m01",
+  "keyword": true
+ },
+ {
+  "word": "flies",
+  "display": "flies\u2026",
+  "start": 1.975,
+  "end": 2.444,
+  "segment": "m01",
+  "keyword": false
+ },
+ {
+  "word": "and",
+  "display": "and",
+  "start": 2.721,
+  "end": 2.967,
+  "segment": "m01",
+  "keyword": false
+ },
+ {
+  "word": "lands",
+  "display": "lands",
+  "start": 2.967,
+  "end": 3.376,
+  "segment": "m01",
+  "keyword": false
+ },
+ {
+  "word": "in",
+  "display": "in",
+  "start": 3.376,
+  "end": 3.54,
+  "segment": "m01",
+  "keyword": false
+ },
+ {
+  "word": "1959",
+  "display": "1959.",
+  "start": 3.54,
+  "end": 4.524,
+  "segment": "m01",
+  "keyword": true
+ },
+ {
+  "word": "Uh-oh",
+  "display": "Uh-oh.",
+  "start": 5.049,
+  "end": 5.413,
+  "segment": "m02",
+  "keyword": false
+ },
+ {
+  "word": "Madison",
+  "display": "Madison",
+  "start": 5.757,
+  "end": 6.153,
+  "segment": "m02",
+  "keyword": false
+ },
+ {
+  "word": "Square",
+  "display": "Square",
+  "start": 6.153,
+  "end": 6.435,
+  "segment": "m02",
+  "keyword": false
+ },
+ {
+  "word": "Garden",
+  "display": "Garden?",
+  "start": 6.435,
+  "end": 6.774,
+  "segment": "m02",
+  "keyword": true
+ },
+ {
+  "word": "November",
+  "display": "November",
+  "start": 7.351,
+  "end": 8.065,
+  "segment": "m03",
+  "keyword": false
+ },
+ {
+  "word": "first",
+  "display": "first.",
+  "start": 8.065,
+  "end": 8.422,
+  "segment": "m03",
+  "keyword": true
+ },
+ {
+  "word": "Montreal",
+  "display": "Montreal",
+  "start": 8.806,
+  "end": 9.473,
+  "segment": "m03",
+  "keyword": false
+ },
+ {
+  "word": "goalie",
+  "display": "goalie",
+  "start": 9.473,
+  "end": 9.95,
+  "segment": "m03",
+  "keyword": true
+ },
+ {
+  "word": "Jacques",
+  "display": "Jacques",
+  "start": 9.95,
+  "end": 10.236,
+  "segment": "m03",
+  "keyword": false
+ },
+ {
+  "word": "Plante",
+  "display": "Plante.",
+  "start": 10.236,
+  "end": 10.807,
+  "segment": "m03",
+  "keyword": true
+ },
+ {
+  "word": "A",
+  "display": "A",
+  "start": 11.134,
+  "end": 11.297,
+  "segment": "m03",
+  "keyword": false
+ },
+ {
+  "word": "shot",
+  "display": "shot",
+  "start": 11.297,
+  "end": 11.46,
+  "segment": "m03",
+  "keyword": false
+ },
+ {
+  "word": "from",
+  "display": "from",
+  "start": 11.46,
+  "end": 11.705,
+  "segment": "m03",
+  "keyword": false
+ },
+ {
+  "word": "Andy",
+  "display": "Andy",
+  "start": 11.705,
+  "end": 12.031,
+  "segment": "m03",
+  "keyword": false
+ },
+ {
+  "word": "Bathgate",
+  "display": "Bathgate\u2026",
+  "start": 12.031,
+  "end": 12.683,
+  "segment": "m03",
+  "keyword": true
+ },
+ {
+  "word": "right",
+  "display": "right",
+  "start": 12.975,
+  "end": 13.297,
+  "segment": "m03",
+  "keyword": false
+ },
+ {
+  "word": "in",
+  "display": "in",
+  "start": 13.297,
+  "end": 13.457,
+  "segment": "m03",
+  "keyword": false
+ },
+ {
+  "word": "the",
+  "display": "the",
+  "start": 13.457,
+  "end": 13.618,
+  "segment": "m03",
+  "keyword": false
+ },
+ {
+  "word": "face",
+  "display": "face.",
+  "start": 13.618,
+  "end": 13.94,
+  "segment": "m03",
+  "keyword": true
+ },
+ {
+  "word": "Pucky",
+  "display": "Pucky!",
+  "start": 14.476,
+  "end": 14.955,
+  "segment": "m04",
+  "keyword": true
+ },
+ {
+  "word": "That",
+  "display": "That",
+  "start": 15.313,
+  "end": 15.639,
+  "segment": "m04",
+  "keyword": false
+ },
+ {
+  "word": "was",
+  "display": "was",
+  "start": 15.639,
+  "end": 15.966,
+  "segment": "m04",
+  "keyword": false
+ },
+ {
+  "word": "you",
+  "display": "you!",
+  "start": 15.966,
+  "end": 16.184,
+  "segment": "m04",
+  "keyword": false
+ },
+ {
+  "word": "I",
+  "display": "I",
+  "start": 16.71,
+  "end": 16.822,
+  "segment": "m05",
+  "keyword": false
+ },
+ {
+  "word": "was",
+  "display": "was",
+  "start": 16.822,
+  "end": 16.989,
+  "segment": "m05",
+  "keyword": false
+ },
+ {
+  "word": "just",
+  "display": "just",
+  "start": 16.989,
+  "end": 17.269,
+  "segment": "m05",
+  "keyword": false
+ },
+ {
+  "word": "doing",
+  "display": "doing",
+  "start": 17.269,
+  "end": 17.493,
+  "segment": "m05",
+  "keyword": false
+ },
+ {
+  "word": "my",
+  "display": "my",
+  "start": 17.493,
+  "end": 17.66,
+  "segment": "m05",
+  "keyword": false
+ },
+ {
+  "word": "job",
+  "display": "job!",
+  "start": 17.66,
+  "end": 17.828,
+  "segment": "m05",
+  "keyword": false
+ },
+ {
+  "word": "Plante",
+  "display": "Plante",
+  "start": 18.397,
+  "end": 18.728,
+  "segment": "m06",
+  "keyword": true
+ },
+ {
+  "word": "gets",
+  "display": "gets",
+  "start": 18.728,
+  "end": 18.948,
+  "segment": "m06",
+  "keyword": false
+ },
+ {
+  "word": "stitched",
+  "display": "stitched",
+  "start": 18.948,
+  "end": 19.279,
+  "segment": "m06",
+  "keyword": false
+ },
+ {
+  "word": "up",
+  "display": "up\u2026",
+  "start": 19.279,
+  "end": 19.389,
+  "segment": "m06",
+  "keyword": false
+ },
+ {
+  "word": "and",
+  "display": "and",
+  "start": 19.843,
+  "end": 20.034,
+  "segment": "m06",
+  "keyword": false
+ },
+ {
+  "word": "comes",
+  "display": "comes",
+  "start": 20.034,
+  "end": 20.288,
+  "segment": "m06",
+  "keyword": false
+ },
+ {
+  "word": "back",
+  "display": "back",
+  "start": 20.288,
+  "end": 20.479,
+  "segment": "m06",
+  "keyword": false
+ },
+ {
+  "word": "wearing",
+  "display": "wearing",
+  "start": 20.479,
+  "end": 20.86,
+  "segment": "m06",
+  "keyword": false
+ },
+ {
+  "word": "a",
+  "display": "a",
+  "start": 20.86,
+  "end": 20.987,
+  "segment": "m06",
+  "keyword": false
+ },
+ {
+  "word": "homemade",
+  "display": "homemade",
+  "start": 20.987,
+  "end": 21.495,
+  "segment": "m06",
+  "keyword": true
+ },
+ {
+  "word": "fibreglass",
+  "display": "fibreglass",
+  "start": 21.495,
+  "end": 22.194,
+  "segment": "m06",
+  "keyword": true
+ },
+ {
+  "word": "mask",
+  "display": "mask.",
+  "start": 22.194,
+  "end": 22.511,
+  "segment": "m06",
+  "keyword": true
+ },
+ {
+  "word": "Almost",
+  "display": "Almost",
+  "start": 22.905,
+  "end": 23.483,
+  "segment": "m06",
+  "keyword": false
+ },
+ {
+  "word": "no",
+  "display": "no",
+  "start": 23.483,
+  "end": 23.731,
+  "segment": "m06",
+  "keyword": false
+ },
+ {
+  "word": "goalie",
+  "display": "goalie",
+  "start": 23.731,
+  "end": 24.144,
+  "segment": "m06",
+  "keyword": true
+ },
+ {
+  "word": "wore",
+  "display": "wore",
+  "start": 24.144,
+  "end": 24.391,
+  "segment": "m06",
+  "keyword": false
+ },
+ {
+  "word": "one",
+  "display": "one",
+  "start": 24.391,
+  "end": 24.557,
+  "segment": "m06",
+  "keyword": false
+ },
+ {
+  "word": "back",
+  "display": "back",
+  "start": 24.557,
+  "end": 24.804,
+  "segment": "m06",
+  "keyword": false
+ },
+ {
+  "word": "then",
+  "display": "then.",
+  "start": 24.804,
+  "end": 25.052,
+  "segment": "m06",
+  "keyword": false
+ },
+ {
+  "word": "Montreal",
+  "display": "Montreal",
+  "start": 25.586,
+  "end": 26.261,
+  "segment": "m07",
+  "keyword": false
+ },
+ {
+  "word": "wins",
+  "display": "wins,",
+  "start": 26.261,
+  "end": 26.647,
+  "segment": "m07",
+  "keyword": false
+ },
+ {
+  "word": "three",
+  "display": "three",
+  "start": 26.861,
+  "end": 27.153,
+  "segment": "m07",
+  "keyword": true
+ },
+ {
+  "word": "to",
+  "display": "to",
+  "start": 27.153,
+  "end": 27.349,
+  "segment": "m07",
+  "keyword": false
+ },
+ {
+  "word": "one",
+  "display": "one.",
+  "start": 27.349,
+  "end": 27.544,
+  "segment": "m07",
+  "keyword": false
+ },
+ {
+  "word": "And",
+  "display": "And",
+  "start": 27.872,
+  "end": 28.079,
+  "segment": "m07",
+  "keyword": false
+ },
+ {
+  "word": "Plante",
+  "display": "Plante",
+  "start": 28.079,
+  "end": 28.492,
+  "segment": "m07",
+  "keyword": true
+ },
+ {
+  "word": "keeps",
+  "display": "keeps",
+  "start": 28.492,
+  "end": 28.768,
+  "segment": "m07",
+  "keyword": false
+ },
+ {
+  "word": "the",
+  "display": "the",
+  "start": 28.768,
+  "end": 28.906,
+  "segment": "m07",
+  "keyword": false
+ },
+ {
+  "word": "mask",
+  "display": "mask.",
+  "start": 28.906,
+  "end": 29.251,
+  "segment": "m07",
+  "keyword": true
+ },
+ {
+  "word": "So",
+  "display": "So\u2026",
+  "start": 29.871,
+  "end": 30.066,
+  "segment": "m08",
+  "keyword": false
+ },
+ {
+  "word": "you",
+  "display": "you",
+  "start": 30.066,
+  "end": 30.197,
+  "segment": "m08",
+  "keyword": false
+ },
+ {
+  "word": "invented",
+  "display": "invented",
+  "start": 30.197,
+  "end": 30.718,
+  "segment": "m08",
+  "keyword": false
+ },
+ {
+  "word": "the",
+  "display": "the",
+  "start": 30.718,
+  "end": 30.848,
+  "segment": "m08",
+  "keyword": false
+ },
+ {
+  "word": "goalie",
+  "display": "goalie",
+  "start": 30.848,
+  "end": 31.173,
+  "segment": "m08",
+  "keyword": true
+ },
+ {
+  "word": "mask",
+  "display": "mask?",
+  "start": 31.173,
+  "end": 31.499,
+  "segment": "m08",
+  "keyword": true
+ },
+ {
+  "word": "I",
+  "display": "I",
+  "start": 32.11,
+  "end": 32.226,
+  "segment": "m09",
+  "keyword": false
+ },
+ {
+  "word": "inspired",
+  "display": "inspired",
+  "start": 32.226,
+  "end": 32.69,
+  "segment": "m09",
+  "keyword": true
+ },
+ {
+  "word": "it",
+  "display": "it.",
+  "start": 32.69,
+  "end": 32.806,
+  "segment": "m09",
+  "keyword": false
+ },
+ {
+  "word": "Big",
+  "display": "Big",
+  "start": 33.193,
+  "end": 33.402,
+  "segment": "m09",
+  "keyword": false
+ },
+ {
+  "word": "difference",
+  "display": "difference.",
+  "start": 33.402,
+  "end": 33.89,
+  "segment": "m09",
+  "keyword": false
+ },
+ {
+  "word": "By",
+  "display": "By",
+  "start": 34.435,
+  "end": 34.699,
+  "segment": "m10",
+  "keyword": false
+ },
+ {
+  "word": "1975",
+  "display": "1975,",
+  "start": 34.699,
+  "end": 35.756,
+  "segment": "m10",
+  "keyword": true
+ },
+ {
+  "word": "every",
+  "display": "every",
+  "start": 36.073,
+  "end": 36.415,
+  "segment": "m10",
+  "keyword": false
+ },
+ {
+  "word": "NHL",
+  "display": "NHL",
+  "start": 36.415,
+  "end": 37.099,
+  "segment": "m10",
+  "keyword": false
+ },
+ {
+  "word": "goalie",
+  "display": "goalie",
+  "start": 37.099,
+  "end": 37.527,
+  "segment": "m10",
+  "keyword": true
+ },
+ {
+  "word": "wore",
+  "display": "wore",
+  "start": 37.527,
+  "end": 37.784,
+  "segment": "m10",
+  "keyword": false
+ },
+ {
+  "word": "one",
+  "display": "one.",
+  "start": 37.784,
+  "end": 37.955,
+  "segment": "m10",
+  "keyword": false
+ },
+ {
+  "word": "You're",
+  "display": "You're",
+  "start": 38.492,
+  "end": 38.671,
+  "segment": "m11",
+  "keyword": false
+ },
+ {
+  "word": "welcome",
+  "display": "welcome,",
+  "start": 38.671,
+  "end": 39.028,
+  "segment": "m11",
+  "keyword": true
+ },
+ {
+  "word": "faces",
+  "display": "faces.",
+  "start": 39.028,
+  "end": 39.385,
+  "segment": "m11",
+  "keyword": true
+ }
+]

@@ -20,7 +20,7 @@ from kokoro_onnx import Kokoro
 MODEL = "/home/user/kokoro-models/kokoro-v1.0.onnx"
 VOICES = "/home/user/kokoro-models/voices-v1.0.bin"
 SR = 24000
-GAP_SENT, GAP_PARA, GAP_CHAP = 0.32, float(os.environ.get('GAP_PARA', 0.55)), 1.9
+GAP_SENT, GAP_PARA, GAP_CHAP = float(os.environ.get("GAP_SENT", 0.32)), float(os.environ.get('GAP_PARA', 0.55)), 1.9
 BEAT_AFTER = float(os.environ.get('BEAT_MISHAP', 0))  # extra pause after 'Mishap number …' sentences
 KEYWORDS = {"bertha", "karl", "benz", "cugnot", "ford", "daimler", "maybach", "getaway", "pharmacy", "hatpin", "garter",
             "shoemaker", "telegram", "ligroin", "wiesloch", "pforzheim", "mannheim", "patent", "horse", "horses", "manure",
@@ -38,7 +38,7 @@ def year(m) -> str:
 # pronunciation respellings (spoken text only; captions keep the real spelling)
 SAY = {"Cugnot": "Coon-yo", "Nicolas-Joseph": "Nicola Joseph", "Pforzheim": "Fortz-hime", "Wiesloch": "Veess-lock",
        "Patent-Motorwagen": "Patent Motor-vahgen", "Motorwagen": "Motor-vahgen", "Eugen": "Oy-gain", "Daimler": "Dime-ler",
-       "Maybach": "My-bahk", "Mannheim": "Mann-hime", "ligroin": "lig-roh-in", "Velo": "Vay-lo", "Bohlin": "Boo-leen", "DeLorean": "Deh-Lorian", "EV1": "E V one", "GM": "G M", "A-Class": "A Class", "Driscoll": "Driss-coll", "Nader": "Nay-der", "Prius": "Pree-us", "robotaxis": "robo-taxis", "Paddock": "Paddock", "AI": "A.I.", "Hmph": "Hmmf"}
+       "Maybach": "My-bahk", "Mannheim": "Mann-hime", "ligroin": "lig-roh-in", "Velo": "Vay-lo", "Bohlin": "Boo-leen", "DeLorean": "Deh-Lorian", "EV1": "E V one", "GM": "G M", "A-Class": "A Class", "Driscoll": "Driss-coll", "Nader": "Nay-der", "Prius": "Pree-us", "robotaxis": "robo-taxis", "Paddock": "Paddock", "AI": "A.I.", "Hmph": "Hmmf", "Plante": "Plahnt", "NHL": "N H L", "fibreglass": "fiberglass"}
 def say(s: str) -> str:
     s = re.sub(r"\b1[0-9]{3}\b", year, s)
     for a, b in SAY.items(): s = re.sub(rf"\b{re.escape(a)}\b", b, s)

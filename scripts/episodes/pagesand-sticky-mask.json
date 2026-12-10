@@ -1,0 +1,94 @@
+{
+ "chapters": [
+  {
+   "id": "m",
+   "title": "A",
+   "start": 0.25,
+   "voice": "bm_george",
+   "end": 39.933
+  }
+ ],
+ "segments": [
+  {
+   "id": "m01",
+   "start": 0.25,
+   "end": 4.834,
+   "text": "Sticky swings. Pucky flies\u2026 and lands in 1959.",
+   "voice": "bm_george"
+  },
+  {
+   "id": "m02",
+   "start": 5.014,
+   "end": 7.145,
+   "text": "Uh-oh. Madison Square Garden?",
+   "voice": "am_puck"
+  },
+  {
+   "id": "m03",
+   "start": 7.325,
+   "end": 14.243,
+   "text": "November first. Montreal goalie Jacques Plante. A shot from Andy Bathgate\u2026 right in the face.",
+   "voice": "bm_george"
+  },
+  {
+   "id": "m04",
+   "start": 14.423,
+   "end": 16.49,
+   "text": "Pucky! That was you!",
+   "voice": "am_liam"
+  },
+  {
+   "id": "m05",
+   "start": 16.67,
+   "end": 18.173,
+   "text": "I was just doing my job!",
+   "voice": "am_puck"
+  },
+  {
+   "id": "m06",
+   "start": 18.353,
+   "end": 25.369,
+   "text": "Plante gets stitched up\u2026 and comes back wearing a homemade fibreglass mask. Almost no goalie wore one back then.",
+   "voice": "bm_george"
+  },
+  {
+   "id": "m07",
+   "start": 25.549,
+   "end": 29.663,
+   "text": "Montreal wins, three to one. And Plante keeps the mask.",
+   "voice": "bm_george"
+  },
+  {
+   "id": "m08",
+   "start": 29.843,
+   "end": 31.901,
+   "text": "So\u2026 you invented the goalie mask?",
+   "voice": "am_liam"
+  },
+  {
+   "id": "m09",
+   "start": 32.081,
+   "end": 34.211,
+   "text": "I inspired it. Big difference.",
+   "voice": "am_puck"
+  },
+  {
+   "id": "m10",
+   "start": 34.391,
+   "end": 38.283,
+   "text": "By 1975, every NHL goalie wore one.",
+   "voice": "bm_george"
+  },
+  {
+   "id": "m11",
+   "start": 38.463,
+   "end": 39.753,
+   "text": "You're welcome, faces.",
+   "voice": "am_puck"
+  }
+ ],
+ "total": 40.533,
+ "voice": "bm_george",
+ "tts": "kokoro-v1.0 (Apache-2.0)",
+ "tail": 0.6
+}
