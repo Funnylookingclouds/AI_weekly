@@ -4,8 +4,8 @@ import React, { useLayoutEffect, useMemo } from "react";
 import * as THREE from "three";
 
 export const INK = "#1f1b16";
-export type Costume = "bertha" | "boy1" | "boy2" | "sticky" | "caveman" | "dutch" | "dutchw" | "red75" | "blue75" | "ref" | "worker" | "driver" | "goalie59" | "blue59" | "red59";
-type Sty = { torso: string; pants: string; hat: "cap" | "brim" | "bonnet" | "toque" | "bowler" | "none"; hatCol: string; stripe?: string; collar?: boolean; skirt?: string; apron?: string; boot?: string };
+export type Costume = "bertha" | "boy1" | "boy2" | "sticky" | "caveman" | "dutch" | "dutchw" | "red75" | "blue75" | "ref" | "worker" | "driver" | "goalie59" | "blue59" | "red59" | "plain" | "shadow";
+type Sty = { torso: string; pants: string; hat: "cap" | "brim" | "bonnet" | "toque" | "bowler" | "none" | "bare"; hatCol: string; stripe?: string; collar?: boolean; skirt?: string; apron?: string; boot?: string };
 const STY: Record<string, Sty> = {
   boy1: { torso: "#7a5a3a", pants: "#3d3a36", hat: "cap", hatCol: "#3a3a44" }, boy2: { torso: "#6b7a5a", pants: "#3d3a36", hat: "cap", hatCol: "#5a3a28" },
   dutch: { torso: "#3a3530", pants: "#6a5640", hat: "brim", hatCol: "#2a2522", collar: true, boot: "#3b2a1c" },
@@ -17,6 +17,7 @@ const STY: Record<string, Sty> = {
   driver: { torso: "#6f8f6a", pants: "#3e5a4a", hat: "cap", hatCol: "#c43a2e" },
   goalie59: { torso: "#c43a2e", pants: "#c43a2e", hat: "none", hatCol: "#3b2618", stripe: "#2f5d9a", boot: "#1f1b16" },
   red59: { torso: "#c43a2e", pants: "#c43a2e", hat: "none", hatCol: "#3b2618", stripe: "#fbf4e2", boot: "#1f1b16" },
+  plain: { torso: "", pants: "", hat: "bare", hatCol: "" }, shadow: { torso: "", pants: "", hat: "bare", hatCol: "" },
   blue59: { torso: "#2f5d9a", pants: "#2f5d9a", hat: "none", hatCol: "#5a3a28", stripe: "#fbf4e2", boot: "#1f1b16" },
 };
 const BLADES = new Set(["dutch", "dutchw", "red75", "blue75", "ref", "goalie59", "blue59", "red59"]);
@@ -47,7 +48,7 @@ export type Pose = {
 };
 
 const CH = 900, K = 1.5;
-const cwOf = (c: Costume) => (["sticky", "caveman", "dutch", "dutchw", "red75", "blue75", "ref", "goalie59", "blue59", "red59"].includes(c) ? 1000 : 600);    // logical canvas, drawn at 1.5× for close-ups
+const cwOf = (c: Costume) => (["sticky", "caveman", "dutch", "dutchw", "red75", "blue75", "ref", "goalie59", "blue59", "red59", "plain", "shadow"].includes(c) ? 1000 : 600);    // logical canvas, drawn at 1.5× for close-ups
 
 const limb = (c: CanvasRenderingContext2D, x: number, y: number, a1: number, l1: number, a2: number, l2: number, w = 15) => {
   const kx = x + Math.sin(a1) * l1, ky = y + Math.cos(a1) * l1;
@@ -116,6 +117,8 @@ export const drawStick = (c: CanvasRenderingContext2D, costume: Costume, p: Pose
     c.beginPath(); c.moveTo(neckX - 46, neckY + 30); c.lineTo(neckX + 30, neckY + 10); c.lineTo(cx + 70, hipY + 40);
     for (let i = 0; i <= 8; i++) c.lineTo(cx + 70 - i * 17.5, hipY + (i % 2 ? 70 : 40)); c.closePath(); c.fill(); c.stroke();
     c.fillStyle = "#6e4826"; [[-20, 0], [20, 40], [-30, 80], [25, 120]].forEach(([dx, dy]) => { c.beginPath(); c.ellipse((neckX + cx) / 2 + dx, neckY + 80 + dy, 12, 6, 0.5, 0, Math.PI * 2); c.fill(); });
+  } else if (costume === "plain" || costume === "shadow") {
+    c.lineWidth = 16; c.beginPath(); c.moveTo(neckX, neckY); c.lineTo(cx + Math.sin(lean) * 10, hipY); c.stroke(); c.lineWidth = 9;
   } else {
     const st = STY[costume]; const lx = Math.sin(lean) * 40;
     if (st.skirt) { c.fillStyle = st.skirt; c.beginPath(); c.moveTo(cx - 50 + lx * 0.5, hipY - 10); c.lineTo(cx + 50 + lx * 0.5, hipY - 10); c.lineTo(cx + 110 + lx, hipY + 150); c.lineTo(cx - 110 + lx, hipY + 150); c.closePath(); c.fill(); c.stroke(); }
@@ -229,6 +232,7 @@ export const drawStick = (c: CanvasRenderingContext2D, costume: Costume, p: Pose
   if ((p.cup ?? 0) > 0.01) { c.lineWidth = 7; [[0, 1], [12, 0.6]].forEach(([o, a]) => { c.globalAlpha = a; c.beginPath(); c.arc(headX + lk + 80 + o * 4, headY + 30, 30 + o * 3, -0.7, 0.7); c.stroke(); }); c.globalAlpha = 1; }
   if (sh > 0.6) { c.lineWidth = 12; c.beginPath(); c.moveTo(hx, hy); c.lineTo(hx + 4, hy - 40); c.stroke(); }
   if (p.knife !== undefined) { c.strokeStyle = "#5a3a22"; c.lineWidth = 16; c.beginPath(); c.moveTo(hx - 20, hy + 6); c.lineTo(hx + 20, hy - 6); c.stroke(); c.fillStyle = "#d8dde3"; c.strokeStyle = INK; c.lineWidth = 5; c.beginPath(); c.moveTo(hx + 18, hy - 14); c.lineTo(hx + 130, hy - 30); c.quadraticCurveTo(hx + 120, hy, hx + 18, hy + 4); c.closePath(); c.fill(); c.stroke(); }
+  if (costume === "shadow") { c.globalCompositeOperation = "source-atop"; c.fillStyle = "rgba(150,95,255,0.88)"; c.fillRect(-3000, -3000, 6000, 6000); c.globalCompositeOperation = "source-over"; }
   c.restore();
 };
 
