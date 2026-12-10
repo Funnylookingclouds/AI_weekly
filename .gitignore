@@ -8,3 +8,4 @@ pagesand/temp/**/*.wav
 .cache/
 .remotion/
 __pycache__/
+pagesand/temp/*/render.log
