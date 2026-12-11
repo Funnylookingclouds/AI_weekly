@@ -25,7 +25,7 @@ import { StickClubStyle } from "./stickclub/StyleFrame";
 import { Joke7, JOKE7_DURATION } from "./stickclub/Joke7";
 import { StickyMask, MASK_DURATION } from "./pagesand/sticky/StickyMask";
 import { StairsPilot, STAIRS_DURATION } from "./stairs/StairsPilot";
-import { FactKidney, FactRoblox, KIDNEY_DURATION, ROBLOX_DURATION } from "./facts/Facts";
+import { FactKidney, FactRoblox, FactSecurity, FactMath, KIDNEY_DURATION, ROBLOX_DURATION, SECURITY_DURATION, MATH_DURATION } from "./facts/Facts";
 import { Car3DTest, DURATION_3D } from "./pagesand/car3d/Car3DTest";
 import { StickTest, STICK_DURATION } from "./pagesand/car3d/StickTest";
 import { StickyPilot, STICKY_PILOT_DURATION } from "./pagesand/sticky/StickyPilot";
@@ -50,6 +50,8 @@ export const Root: React.FC = () => (
     <Composition id="StairsPilot" component={StairsPilot} durationInFrames={STAIRS_DURATION} fps={60} width={1080} height={1920} />
     <Composition id="FactKidney" component={FactKidney} durationInFrames={KIDNEY_DURATION} fps={60} width={1080} height={1920} />
     <Composition id="FactRoblox" component={FactRoblox} durationInFrames={ROBLOX_DURATION} fps={60} width={1080} height={1920} />
+    <Composition id="FactSecurity" component={FactSecurity} durationInFrames={SECURITY_DURATION} fps={60} width={1080} height={1920} />
+    <Composition id="FactMath" component={FactMath} durationInFrames={MATH_DURATION} fps={60} width={1080} height={1920} />
     <Still id="StickClubStyleA" component={StickClubStyle} width={1080} height={1920} defaultProps={{ variant: 0 }} />
     <Still id="StickClubStyleB" component={StickClubStyle} width={1080} height={1920} defaultProps={{ variant: 1 }} />
     <Still id="PagesandStickyThumbA" component={StickyThumbA} width={1280} height={720} />

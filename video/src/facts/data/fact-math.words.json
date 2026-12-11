@@ -1,0 +1,290 @@
+[
+ {
+  "word": "OpenAI",
+  "display": "OpenAI",
+  "start": 0.273,
+  "end": 0.979,
+  "segment": "o1",
+  "keyword": false
+ },
+ {
+  "word": "claims",
+  "display": "claims",
+  "start": 0.979,
+  "end": 1.449,
+  "segment": "o1",
+  "keyword": true
+ },
+ {
+  "word": "its",
+  "display": "its",
+  "start": 1.449,
+  "end": 1.684,
+  "segment": "o1",
+  "keyword": false
+ },
+ {
+  "word": "AI",
+  "display": "AI",
+  "start": 1.684,
+  "end": 1.997,
+  "segment": "o1",
+  "keyword": false
+ },
+ {
+  "word": "just",
+  "display": "just",
+  "start": 1.997,
+  "end": 2.389,
+  "segment": "o1",
+  "keyword": false
+ },
+ {
+  "word": "broke",
+  "display": "broke",
+  "start": 2.389,
+  "end": 2.781,
+  "segment": "o1",
+  "keyword": false
+ },
+ {
+  "word": "a",
+  "display": "a",
+  "start": 2.781,
+  "end": 2.938,
+  "segment": "o1",
+  "keyword": false
+ },
+ {
+  "word": "famous",
+  "display": "famous",
+  "start": 2.938,
+  "end": 3.408,
+  "segment": "o1",
+  "keyword": true
+ },
+ {
+  "word": "math",
+  "display": "math",
+  "start": 3.408,
+  "end": 3.643,
+  "segment": "o1",
+  "keyword": true
+ },
+ {
+  "word": "problem",
+  "display": "problem.",
+  "start": 3.643,
+  "end": 4.113,
+  "segment": "o1",
+  "keyword": false
+ },
+ {
+  "word": "It",
+  "display": "It",
+  "start": 4.612,
+  "end": 4.75,
+  "segment": "o2",
+  "keyword": false
+ },
+ {
+  "word": "says",
+  "display": "says",
+  "start": 4.75,
+  "end": 4.957,
+  "segment": "o2",
+  "keyword": false
+ },
+ {
+  "word": "it",
+  "display": "it",
+  "start": 4.957,
+  "end": 5.095,
+  "segment": "o2",
+  "keyword": false
+ },
+ {
+  "word": "found",
+  "display": "found",
+  "start": 5.095,
+  "end": 5.44,
+  "segment": "o2",
+  "keyword": false
+ },
+ {
+  "word": "infinitely",
+  "display": "infinitely",
+  "start": 5.44,
+  "end": 6.061,
+  "segment": "o2",
+  "keyword": true
+ },
+ {
+  "word": "many",
+  "display": "many",
+  "start": 6.061,
+  "end": 6.337,
+  "segment": "o2",
+  "keyword": false
+ },
+ {
+  "word": "fake",
+  "display": "\"fake\"",
+  "start": 6.337,
+  "end": 6.613,
+  "segment": "o2",
+  "keyword": true
+ },
+ {
+  "word": "spheres",
+  "display": "spheres",
+  "start": 6.613,
+  "end": 7.027,
+  "segment": "o2",
+  "keyword": true
+ },
+ {
+  "word": "in",
+  "display": "in",
+  "start": 7.027,
+  "end": 7.165,
+  "segment": "o2",
+  "keyword": false
+ },
+ {
+  "word": "four",
+  "display": "four",
+  "start": 7.165,
+  "end": 7.372,
+  "segment": "o2",
+  "keyword": true
+ },
+ {
+  "word": "dimensions",
+  "display": "dimensions.",
+  "start": 7.372,
+  "end": 7.993,
+  "segment": "o2",
+  "keyword": true
+ },
+ {
+  "word": "The",
+  "display": "The",
+  "start": 8.616,
+  "end": 8.769,
+  "segment": "o3",
+  "keyword": false
+ },
+ {
+  "word": "proof",
+  "display": "proof:",
+  "start": 8.769,
+  "end": 9.076,
+  "segment": "o3",
+  "keyword": true
+ },
+ {
+  "word": "one",
+  "display": "one",
+  "start": 9.329,
+  "end": 9.503,
+  "segment": "o3",
+  "keyword": false
+ },
+ {
+  "word": "hundred",
+  "display": "hundred",
+  "start": 9.503,
+  "end": 9.908,
+  "segment": "o3",
+  "keyword": true
+ },
+ {
+  "word": "seventy-seven",
+  "display": "seventy-seven",
+  "start": 9.908,
+  "end": 10.604,
+  "segment": "o3",
+  "keyword": false
+ },
+ {
+  "word": "pages",
+  "display": "pages.",
+  "start": 10.604,
+  "end": 11.009,
+  "segment": "o3",
+  "keyword": false
+ },
+ {
+  "word": "Nobody",
+  "display": "Nobody",
+  "start": 11.605,
+  "end": 12.032,
+  "segment": "o4",
+  "keyword": true
+ },
+ {
+  "word": "has",
+  "display": "has",
+  "start": 12.032,
+  "end": 12.246,
+  "segment": "o4",
+  "keyword": false
+ },
+ {
+  "word": "verified",
+  "display": "verified",
+  "start": 12.246,
+  "end": 12.815,
+  "segment": "o4",
+  "keyword": true
+ },
+ {
+  "word": "it",
+  "display": "it",
+  "start": 12.815,
+  "end": 12.958,
+  "segment": "o4",
+  "keyword": false
+ },
+ {
+  "word": "yet",
+  "display": "yet.",
+  "start": 12.958,
+  "end": 13.171,
+  "segment": "o4",
+  "keyword": false
+ },
+ {
+  "word": "Would",
+  "display": "Would",
+  "start": 13.709,
+  "end": 13.916,
+  "segment": "o5",
+  "keyword": false
+ },
+ {
+  "word": "you",
+  "display": "you",
+  "start": 13.916,
+  "end": 14.055,
+  "segment": "o5",
+  "keyword": false
+ },
+ {
+  "word": "trust",
+  "display": "trust",
+  "start": 14.055,
+  "end": 14.401,
+  "segment": "o5",
+  "keyword": true
+ },
+ {
+  "word": "it",
+  "display": "it?",
+  "start": 14.401,
+  "end": 14.539,
+  "segment": "o5",
+  "keyword": false
+ }
+]

@@ -1,0 +1,66 @@
+{
+ "chapters": [
+  {
+   "id": "m1",
+   "title": "A",
+   "start": 0.25,
+   "voice": "am_michael",
+   "end": 5.079
+  },
+  {
+   "id": "m2",
+   "title": "B",
+   "start": 5.179,
+   "voice": "am_michael",
+   "end": 8.089
+  },
+  {
+   "id": "m3",
+   "title": "C",
+   "start": 8.239,
+   "voice": "am_michael",
+   "end": 10.295
+  },
+  {
+   "id": "m4",
+   "title": "D",
+   "start": 10.395,
+   "voice": "am_michael",
+   "end": 14.521
+  }
+ ],
+ "segments": [
+  {
+   "id": "m1",
+   "start": 0.25,
+   "end": 5.029,
+   "text": "Microsoft let AI agents hunt for hidden bugs in Windows and Linux.",
+   "voice": "am_michael"
+  },
+  {
+   "id": "m2",
+   "start": 5.179,
+   "end": 8.039,
+   "text": "They found two hundred sixty-six security holes.",
+   "voice": "am_michael"
+  },
+  {
+   "id": "m3",
+   "start": 8.239,
+   "end": 10.245,
+   "text": "Most rated critical or high.",
+   "voice": "am_michael"
+  },
+  {
+   "id": "m4",
+   "start": 10.395,
+   "end": 14.471,
+   "text": "Good news? All patched. So... update your computer.",
+   "voice": "am_michael"
+  }
+ ],
+ "total": 14.571,
+ "voice": "bm_george",
+ "tts": "kokoro-v1.0 (Apache-2.0)",
+ "tail": 0.6
+}

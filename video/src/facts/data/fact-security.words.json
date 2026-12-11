@@ -1,0 +1,258 @@
+[
+ {
+  "word": "Microsoft",
+  "display": "Microsoft",
+  "start": 0.303,
+  "end": 0.996,
+  "segment": "m1",
+  "keyword": false
+ },
+ {
+  "word": "let",
+  "display": "let",
+  "start": 0.996,
+  "end": 1.227,
+  "segment": "m1",
+  "keyword": false
+ },
+ {
+  "word": "AI",
+  "display": "AI",
+  "start": 1.227,
+  "end": 1.535,
+  "segment": "m1",
+  "keyword": true
+ },
+ {
+  "word": "agents",
+  "display": "agents",
+  "start": 1.535,
+  "end": 2.151,
+  "segment": "m1",
+  "keyword": true
+ },
+ {
+  "word": "hunt",
+  "display": "hunt",
+  "start": 2.151,
+  "end": 2.46,
+  "segment": "m1",
+  "keyword": false
+ },
+ {
+  "word": "for",
+  "display": "for",
+  "start": 2.46,
+  "end": 2.691,
+  "segment": "m1",
+  "keyword": false
+ },
+ {
+  "word": "hidden",
+  "display": "hidden",
+  "start": 2.691,
+  "end": 3.076,
+  "segment": "m1",
+  "keyword": false
+ },
+ {
+  "word": "bugs",
+  "display": "bugs",
+  "start": 3.076,
+  "end": 3.384,
+  "segment": "m1",
+  "keyword": false
+ },
+ {
+  "word": "in",
+  "display": "in",
+  "start": 3.384,
+  "end": 3.538,
+  "segment": "m1",
+  "keyword": false
+ },
+ {
+  "word": "Windows",
+  "display": "Windows",
+  "start": 3.538,
+  "end": 4.077,
+  "segment": "m1",
+  "keyword": true
+ },
+ {
+  "word": "and",
+  "display": "and",
+  "start": 4.077,
+  "end": 4.308,
+  "segment": "m1",
+  "keyword": false
+ },
+ {
+  "word": "Linux",
+  "display": "Linux.",
+  "start": 4.308,
+  "end": 4.77,
+  "segment": "m1",
+  "keyword": false
+ },
+ {
+  "word": "They",
+  "display": "They",
+  "start": 5.235,
+  "end": 5.405,
+  "segment": "m2",
+  "keyword": false
+ },
+ {
+  "word": "found",
+  "display": "found",
+  "start": 5.405,
+  "end": 5.688,
+  "segment": "m2",
+  "keyword": false
+ },
+ {
+  "word": "two",
+  "display": "two",
+  "start": 5.688,
+  "end": 5.801,
+  "segment": "m2",
+  "keyword": true
+ },
+ {
+  "word": "hundred",
+  "display": "hundred",
+  "start": 5.801,
+  "end": 6.197,
+  "segment": "m2",
+  "keyword": true
+ },
+ {
+  "word": "sixty-six",
+  "display": "sixty-six",
+  "start": 6.197,
+  "end": 6.763,
+  "segment": "m2",
+  "keyword": false
+ },
+ {
+  "word": "security",
+  "display": "security",
+  "start": 6.763,
+  "end": 7.329,
+  "segment": "m2",
+  "keyword": true
+ },
+ {
+  "word": "holes",
+  "display": "holes.",
+  "start": 7.329,
+  "end": 7.612,
+  "segment": "m2",
+  "keyword": true
+ },
+ {
+  "word": "Most",
+  "display": "Most",
+  "start": 8.297,
+  "end": 8.593,
+  "segment": "m3",
+  "keyword": false
+ },
+ {
+  "word": "rated",
+  "display": "rated",
+  "start": 8.593,
+  "end": 8.949,
+  "segment": "m3",
+  "keyword": false
+ },
+ {
+  "word": "critical",
+  "display": "critical",
+  "start": 8.949,
+  "end": 9.424,
+  "segment": "m3",
+  "keyword": true
+ },
+ {
+  "word": "or",
+  "display": "or",
+  "start": 9.424,
+  "end": 9.543,
+  "segment": "m3",
+  "keyword": false
+ },
+ {
+  "word": "high",
+  "display": "high.",
+  "start": 9.543,
+  "end": 9.72,
+  "segment": "m3",
+  "keyword": false
+ },
+ {
+  "word": "Good",
+  "display": "Good",
+  "start": 10.452,
+  "end": 10.783,
+  "segment": "m4",
+  "keyword": false
+ },
+ {
+  "word": "news",
+  "display": "news?",
+  "start": 10.783,
+  "end": 11.114,
+  "segment": "m4",
+  "keyword": false
+ },
+ {
+  "word": "All",
+  "display": "All",
+  "start": 11.567,
+  "end": 11.735,
+  "segment": "m4",
+  "keyword": false
+ },
+ {
+  "word": "patched",
+  "display": "patched.",
+  "start": 11.735,
+  "end": 12.154,
+  "segment": "m4",
+  "keyword": true
+ },
+ {
+  "word": "So",
+  "display": "So...",
+  "start": 12.653,
+  "end": 12.85,
+  "segment": "m4",
+  "keyword": false
+ },
+ {
+  "word": "update",
+  "display": "update",
+  "start": 12.85,
+  "end": 13.245,
+  "segment": "m4",
+  "keyword": true
+ },
+ {
+  "word": "your",
+  "display": "your",
+  "start": 13.245,
+  "end": 13.443,
+  "segment": "m4",
+  "keyword": false
+ },
+ {
+  "word": "computer",
+  "display": "computer.",
+  "start": 13.443,
+  "end": 13.969,
+  "segment": "m4",
+  "keyword": false
+ }
+]

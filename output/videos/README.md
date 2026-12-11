@@ -28,6 +28,8 @@ Alla färdiga videor (Studio v3 / Comedy Club, poster-intro + outro med jingel).
 |---|---|---|---|---|
 | 1 | [fact_1_kidney-cancer-13-of-13.mp4](fact_1_kidney-cancer-13-of-13.mp4) | AI Checked 4,000 People for Cancer. It Found All 13. 🤯 | Vecka 50: Cambridges RADAR hittade alla 13 njurcancerfall bland ~4 000 screenade (Nature Health), även ett som screeningen missade. Räknare, 4 000 figurer, loop. | ~14 s |
 | 2 | [fact_2_roblox-ai-game-builder.mp4](fact_2_roblox-ai-game-builder.mp4) | Type 1 Sentence, Get a Playable Game 🎮🤯 | Vecka 50: Roblox Build (text → spel) lanseras i USA. Promptruta skriver, spelvärlden byggs, "DONE ✓", loop. | ~12.5 s |
+| 3 | [fact_3_ai-finds-266-security-holes.mp4](fact_3_ai-finds-266-security-holes.mp4) | AI Just Found 266 Hidden Holes in Windows & Linux 😳 | Vecka 50: Microsofts AI-agenter (Hyenas) hittade 266 säkerhetshål (225 Windows + 41 Linux/öppen källkod), 196 kritiska/höga, alla lagade. Räknare, uppdateringsbar, loop. | ~14.4 s |
+| 4 | [fact_4_openai-math-claim.mp4](fact_4_openai-math-claim.mp4) | OpenAI Claims Its AI Broke a Famous Math Problem 🤯 | Vecka 50 (PÅSTÅENDE): OpenAI hävdar oändligt många exotiska 4D-sfärer, 177 sidors bevis, ej verifierat. Sfärer förökar sig till ∞, NOT VERIFIED-stämpel, ja/nej-omröstning, loop. | ~15 s |
 
 Övrigt: special 7 = [special_7_ai-wont-replace-you.mp4](special_7_ai-wont-replace-you.mp4) – musikpilot "AI Won't Replace You" (neon-trappa, 23 s).
 

@@ -1,0 +1,80 @@
+{
+ "chapters": [
+  {
+   "id": "o1",
+   "title": "A",
+   "start": 0.25,
+   "voice": "am_michael",
+   "end": 4.482
+  },
+  {
+   "id": "o2",
+   "title": "B",
+   "start": 4.582,
+   "voice": "am_michael",
+   "end": 8.473
+  },
+  {
+   "id": "o3",
+   "title": "C",
+   "start": 8.573,
+   "voice": "am_michael",
+   "end": 11.461
+  },
+  {
+   "id": "o4",
+   "title": "D",
+   "start": 11.561,
+   "voice": "am_michael",
+   "end": 13.553
+  },
+  {
+   "id": "o5",
+   "title": "E",
+   "start": 13.653,
+   "voice": "am_michael",
+   "end": 15.005
+  }
+ ],
+ "segments": [
+  {
+   "id": "o1",
+   "start": 0.25,
+   "end": 4.432,
+   "text": "OpenAI claims its AI just broke a famous math problem.",
+   "voice": "am_michael"
+  },
+  {
+   "id": "o2",
+   "start": 4.582,
+   "end": 8.423,
+   "text": "It says it found infinitely many \"fake\" spheres in four dimensions.",
+   "voice": "am_michael"
+  },
+  {
+   "id": "o3",
+   "start": 8.573,
+   "end": 11.411,
+   "text": "The proof: one hundred seventy-seven pages.",
+   "voice": "am_michael"
+  },
+  {
+   "id": "o4",
+   "start": 11.561,
+   "end": 13.503,
+   "text": "Nobody has verified it yet.",
+   "voice": "am_michael"
+  },
+  {
+   "id": "o5",
+   "start": 13.653,
+   "end": 14.955,
+   "text": "Would you trust it?",
+   "voice": "am_michael"
+  }
+ ],
+ "total": 15.005,
+ "voice": "bm_george",
+ "tts": "kokoro-v1.0 (Apache-2.0)",
+ "tail": 0.6
+}
