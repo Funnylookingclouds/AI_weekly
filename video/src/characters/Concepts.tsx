@@ -11,10 +11,11 @@ const rad = (d: number) => (d * Math.PI) / 180;
 const seg = (x: number, y: number, a: number, l: number) => [x + Math.sin(rad(a)) * l, y + Math.cos(rad(a)) * l] as const;
 const limbPath = (x: number, y: number, [a1, a2]: Limb, l1: number, l2: number) => { const [kx, ky] = seg(x, y, a1, l1); const [ex, ey] = seg(kx, ky, a1 + a2, l2); return { d: `M${x} ${y} L${kx} ${ky} L${ex} ${ey}`, end: [ex, ey] as const }; };
 
-const Face: React.FC<{ mood: Mood2D; look?: number }> = ({ mood, look = 0 }) => <g>
+const Face: React.FC<{ mood: Mood2D; look?: number; open?: number }> = ({ mood, look = 0, open = 0 }) => <g>
   {mood === "shock" ? <><circle cx={-26 + look * 8} cy={-8} r={14} fill="#fff" stroke="#000" strokeWidth={6} /><circle cx={26 + look * 8} cy={-8} r={14} fill="#fff" stroke="#000" strokeWidth={6} /><circle cx={-26 + look * 12} cy={-8} r={5} /><circle cx={26 + look * 12} cy={-8} r={5} /><ellipse cx={0} cy={36} rx={14} ry={18} fill="#000" /></>
     : <><ellipse cx={-26 + look * 8} cy={-6} rx={9} ry={mood === "smug" ? 5 : 12} /><ellipse cx={26 + look * 8} cy={-6} rx={9} ry={mood === "smug" ? 5 : 12} />
-      {mood === "determined" ? <path d="M-30 32 L30 30" stroke="#000" strokeWidth={8} strokeLinecap="round" />
+      {open > 0.05 ? <ellipse cx={4} cy={34} rx={20 + 6 * open} ry={5 + 20 * open} fill="#000" />
+        : mood === "determined" ? <path d="M-30 32 L30 30" stroke="#000" strokeWidth={8} strokeLinecap="round" />
         : mood === "smug" ? <path d="M-24 30 Q6 44 32 22" stroke="#000" strokeWidth={8} fill="none" strokeLinecap="round" />
         : <path d="M-34 24 Q0 66 34 24 Z" fill="#000" />}
       {mood === "determined" && <><path d="M-44 -32 L-12 -22" stroke="#000" strokeWidth={8} strokeLinecap="round" /><path d="M44 -32 L12 -22" stroke="#000" strokeWidth={8} strokeLinecap="round" /></>}
@@ -22,7 +23,7 @@ const Face: React.FC<{ mood: Mood2D; look?: number }> = ({ mood, look = 0 }) => 
 </g>;
 
 /** 2D stickman with outfit layers. Origin = feet centre; ~640 px tall at scale 1. */
-export const Stick2D: React.FC<{ x: number; y: number; s?: number; pose: Pose2D; mood: Mood2D; outfit: "sheriff" | "dash" | "stan"; look?: number; flip?: boolean }> = ({ x, y, s = 1, pose, mood, outfit, look = 0, flip }) => {
+export const Stick2D: React.FC<{ x: number; y: number; s?: number; pose: Pose2D; mood: Mood2D; outfit: "sheriff" | "dash" | "stan"; look?: number; flip?: boolean; open?: number; hatTip?: number }> = ({ x, y, s = 1, pose, mood, outfit, look = 0, flip, open = 0, hatTip = 0 }) => {
   const HEAD = -540, NECK = -455, SH = -420, HIP = -230;
   const lean = pose.lean ?? 0;
   const aL = limbPath(-6, SH, pose.armL, 120, 115), aR = limbPath(6, SH, pose.armR, 120, 115);
@@ -60,8 +61,8 @@ export const Stick2D: React.FC<{ x: number; y: number; s?: number; pose: Pose2D;
     {/* head */}
     {outfit === "dash" && <path d={`M-96 ${HEAD + 10} Q-100 ${HEAD - 110} 0 ${HEAD - 112} Q100 ${HEAD - 110} 96 ${HEAD + 10} L90 ${HEAD + 70} L-90 ${HEAD + 70} Z`} fill="#1bb3cc" stroke="#111" strokeWidth={10} />}
     <circle cx={0} cy={HEAD} r={84} fill="#fff" stroke="#111" strokeWidth={14} />
-    <g transform={`translate(0 ${HEAD})`}><Face mood={mood} look={look} /></g>
-    {outfit === "sheriff" && <g transform={`translate(0 ${HEAD - 62}) rotate(-6)`}>
+    <g transform={`translate(0 ${HEAD})`}><Face mood={mood} look={look} open={open} /></g>
+    {outfit === "sheriff" && <g transform={`translate(${hatTip * 10} ${HEAD - 62 - hatTip * 40}) rotate(${-6 - hatTip * 14})`}>
       <path d="M-170 10 Q-120 -26 0 -18 Q120 -26 170 10 Q150 34 0 26 Q-150 34 -170 10 Z" fill="#a8672f" stroke="#111" strokeWidth={11} strokeLinejoin="round" />
       <path d="M-82 -8 Q-90 -120 -30 -118 Q0 -96 30 -118 Q90 -120 82 -8 Z" fill="#c8873e" stroke="#111" strokeWidth={11} strokeLinejoin="round" />
       <path d="M-80 -24 Q0 -12 80 -24 L82 -8 Q0 4 -82 -8 Z" fill="#5a3214" stroke="#111" strokeWidth={6} /></g>}
@@ -85,8 +86,9 @@ const Sheet: React.FC<{ bg: React.ReactNode; name: string; tag: string; color: s
     </div>
   </AbsoluteFill>;
 
-export const ConceptSheriff: React.FC = () => <Sheet name="SHERIFF BYTE" tag={'"Facts first, partner."'} color="#f2c14e"
-  bg={<AbsoluteFill style={{ background: "linear-gradient(#ff8a3d 0%, #ff5e7a 38%, #7a3a6a 62%, #3a1f3a 100%)" }}>
+/** Bounce Gulch backdrop (sunset, mesas, saloon, cactus). */
+export const WesternBG: React.FC<{ poster?: boolean; tumble?: boolean }> = ({ poster = true, tumble = true }) =>
+  <AbsoluteFill style={{ background: "linear-gradient(#ff8a3d 0%, #ff5e7a 38%, #7a3a6a 62%, #3a1f3a 100%)" }}>
     <svg width={1080} height={1920} style={{ position: "absolute" }}>
       <circle cx={760} cy={560} r={150} fill="#ffd36b" opacity={0.9} />
       <path d="M0 900 L120 760 L260 760 L330 880 L520 880 L560 800 L700 800 L760 900 L1080 900 L1080 1920 L0 1920 Z" fill="#8a3a4a" />
@@ -95,13 +97,16 @@ export const ConceptSheriff: React.FC = () => <Sheet name="SHERIFF BYTE" tag={'"
       <g transform="translate(560 700)"><rect x={0} y={0} width={480} height={560} fill="#8a5a2b" stroke="#111" strokeWidth={10} />{[...Array(9)].map((_, i) => <path key={i} d={`M0 ${60 * i + 40} L480 ${60 * i + 40}`} stroke="#6b4420" strokeWidth={6} />)}
         <rect x={-20} y={-90} width={520} height={120} fill="#a8672f" stroke="#111" strokeWidth={10} /><text x={240} y={-14} textAnchor="middle" fontFamily="Alfa Slab One" fontSize={58} fill="#f2c14e" stroke="#111" strokeWidth={3}>SALOON</text>
         <rect x={160} y={300} width={160} height={260} fill="#3a2414" /><path d="M170 360 L235 360 L235 470 L170 470 Z M245 360 L310 360 L310 470 L245 470 Z" fill="#c8873e" stroke="#111" strokeWidth={6} />
-        <g transform="translate(26 110) rotate(-3)"><rect x={0} y={0} width={190} height={250} fill="#f3ead6" stroke="#111" strokeWidth={6} /><text x={95} y={52} textAnchor="middle" fontFamily="Alfa Slab One" fontSize={40} fill="#2b2622">WANTED</text>
+        {poster && <g transform="translate(26 110) rotate(-3)"><rect x={0} y={0} width={190} height={250} fill="#f3ead6" stroke="#111" strokeWidth={6} /><text x={95} y={52} textAnchor="middle" fontFamily="Alfa Slab One" fontSize={40} fill="#2b2622">WANTED</text>
           <text x={95} y={110} textAnchor="middle" fontFamily="Space Grotesk" fontWeight={700} fontSize={20} fill="#b33">UNVERIFIED</text><text x={95} y={136} textAnchor="middle" fontFamily="Space Grotesk" fontWeight={700} fontSize={20} fill="#b33">CLAIMS</text>
-          <text x={95} y={196} textAnchor="middle" fontFamily="Space Grotesk" fontSize={17} fill="#2b2622">REWARD:</text><text x={95} y={222} textAnchor="middle" fontFamily="Alfa Slab One" fontSize={22} fill="#2b2622">SOURCES</text></g></g>
+          <text x={95} y={196} textAnchor="middle" fontFamily="Space Grotesk" fontSize={17} fill="#2b2622">REWARD:</text><text x={95} y={222} textAnchor="middle" fontFamily="Alfa Slab One" fontSize={22} fill="#2b2622">SOURCES</text></g>}</g>
       {/* cactus + tumbleweed */}
       <g transform="translate(110 1250)"><path d="M0 0 L0 -300" stroke="#2f7a3a" strokeWidth={70} strokeLinecap="round" /><path d="M0 -150 L-70 -150 L-70 -230" stroke="#2f7a3a" strokeWidth={46} strokeLinecap="round" fill="none" /><path d="M0 -190 L60 -190 L60 -260" stroke="#2f7a3a" strokeWidth={46} strokeLinecap="round" fill="none" /></g>
-      <g transform="translate(900 1330)"><circle r={60} fill="none" stroke="#8a5a2b" strokeWidth={8} /><path d="M-50 -20 Q0 40 50 -30 M-40 30 Q0 -40 45 25 M-55 5 Q0 0 55 0" stroke="#8a5a2b" strokeWidth={6} fill="none" /></g>
-    </svg></AbsoluteFill>}
+      {tumble && <g transform="translate(900 1330)"><circle r={60} fill="none" stroke="#8a5a2b" strokeWidth={8} /><path d="M-50 -20 Q0 40 50 -30 M-40 30 Q0 -40 45 25 M-55 5 Q0 0 55 0" stroke="#8a5a2b" strokeWidth={6} fill="none" /></g>}
+    </svg></AbsoluteFill>;
+
+export const ConceptSheriff: React.FC = () => <Sheet name="SHERIFF BYTE" tag={'"Facts first, partner."'} color="#f2c14e"
+  bg={<WesternBG />}
   rows={[["WORLD", "Bounce Gulch – Wild West town (stickman + western = stands out in a crowded stickman feed)"], ["ROLE", "Fact sheriff: arrests hype, pins WANTED posters on unverified claims, stamps VERIFIED ✓ on real ones"], ["SIGNATURE", "High-noon duel: FACT vs MYTH – quickdraw with a magnifying glass"], ["VOICE", "Kokoro am_fenrir (deep drawl), speed 0.95–1.05"], ["FITS", "Our 'claims must be labelled' rule becomes the show's comedy"]]}>
   <Stick2D x={360} y={1330} s={1.25} outfit="sheriff" mood="smug" look={0.4} pose={{ armL: [-25, 40], armR: [-120, -40], legL: [-14, 8], legR: [18, -4] }} />
 </Sheet>;

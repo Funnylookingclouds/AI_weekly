@@ -32,6 +32,12 @@ Alla färdiga videor (Studio v3 / Comedy Club, poster-intro + outro med jingel).
 | 3 | [fact_3_ai-finds-266-security-holes.mp4](fact_3_ai-finds-266-security-holes.mp4) | AI Just Found 266 Hidden Holes in Windows & Linux 😳 | Vecka 50: Microsofts AI-agenter (Hyenas) hittade 266 säkerhetshål (225 Windows + 41 Linux/öppen källkod), 196 kritiska/höga, alla lagade. Räknare, uppdateringsbar, loop. | ~14.4 s |
 | 4 | [fact_4_openai-math-claim.mp4](fact_4_openai-math-claim.mp4) | OpenAI Claims Its AI Broke a Famous Math Problem 🤯 | Vecka 50 (PÅSTÅENDE): OpenAI hävdar oändligt många exotiska 4D-sfärer, 177 sidors bevis, ej verifierat. Sfärer förökar sig till ∞, NOT VERIFIED-stämpel, ja/nej-omröstning, loop. | ~15 s |
 
+## Sheriff Byte (stickman-sheriff i Bounce Gulch, ≤ 15 s, loop)
+
+| # | Fil | Titel (YouTube) | Kort beskrivning | Längd |
+|---|---|---|---|---|
+| 1 | [sheriff_1_wanted-math-proof.mp4](sheriff_1_wanted-math-proof.mp4) | WANTED: One Unverified AI Math Proof 🤠 | Ny serie: Sheriff Byte (röst Kokoro am_fenrir) sätter upp en WANTED-affisch för OpenAI:s 4D-sfär-påstående: CLAIM-stämpel, sfärer → ∞, 177 sidor på en kärra, NOT VERIFIED, belöning "1 brave mathematician", loop. | ~15 s |
+
 Övrigt: special 7 = [special_7_ai-wont-replace-you.mp4](special_7_ai-wont-replace-you.mp4) – musikpilot "AI Won't Replace You" (neon-trappa, 23 s).
 
 ## AI Bounce Docs (16:9, via GitHub Releases)

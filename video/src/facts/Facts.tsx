@@ -20,7 +20,7 @@ export const KIDNEY_DURATION = Math.ceil(((kidneyWords as Wd[])[(kidneyWords as 
 export const ROBLOX_DURATION = Math.ceil(((robloxWords as Wd[])[(robloxWords as Wd[]).length - 1].end - OFF + 0.9) * FPS);
 
 // ---------------------------------------------------------------- shared pieces
-const Captions: React.FC<{ words: Wd[]; accent: string; top?: number }> = ({ words, accent, top = 1215 }) => {
+export const Captions: React.FC<{ words: Wd[]; accent: string; top?: number }> = ({ words, accent, top = 1215 }) => {
   const f = useCurrentFrame(); const t = f / FPS + OFF;
   // chunk into groups of ≤3 words, breaking at punctuation
   const groups: Wd[][] = []; let g: Wd[] = [];
@@ -37,12 +37,12 @@ const Chip: React.FC<{ text: string; color: string }> = ({ text, color }) =>
     <span style={{ background: color, color: "#000", padding: "6px 14px", borderRadius: 8 }}>{text}</span><span style={{ opacity: 0.75 }}>AI BOUNCE · WK 50</span>
   </div>;
 const Source: React.FC<{ text: string }> = ({ text }) => <div style={{ position: "absolute", left: 50, top: 1150, fontFamily: FONT.grot, fontSize: 26, color: "#fff", opacity: 0.55, letterSpacing: 1 }}>{text}</div>;
-const Stamp: React.FC<{ at: number; text: string; color: string; x: number; y: number; rot?: number; size?: number }> = ({ at, text, color, x, y, rot = -8, size = 64 }) => {
+export const Stamp: React.FC<{ at: number; text: string; color: string; x: number; y: number; rot?: number; size?: number }> = ({ at, text, color, x, y, rot = -8, size = 64 }) => {
   const f = useCurrentFrame() - at; if (f < 0) return null; const s = spring({ frame: f, fps: FPS, config: { damping: 9, stiffness: 300 } });
   return <div style={{ position: "absolute", left: x, top: y, transform: `translate(-50%,-50%) rotate(${rot}deg) scale(${2.2 - 1.2 * s})`, opacity: Math.min(1, f / 4), border: `8px solid ${color}`, color, borderRadius: 14, padding: "6px 22px", fontFamily: FONT.grot, fontWeight: 700, fontSize: size, letterSpacing: 4, whiteSpace: "nowrap", background: "rgba(7,6,17,0.75)", boxShadow: `0 0 30px ${color}66` }}>{text}</div>;
 };
-const Flash: React.FC<{ at: number; color?: string }> = ({ at, color = "#fff" }) => { const f = useCurrentFrame() - at; if (f < 0 || f > 14) return null; return <AbsoluteFill style={{ background: color, opacity: 0.45 * (1 - f / 14), mixBlendMode: "screen" }} />; };
-const Burst: React.FC<{ at: number; x: number; y: number; colors?: string[]; n?: number }> = ({ at, x, y, colors = [C.cyan, C.pink, C.gold, C.purple], n = 40 }) => {
+export const Flash: React.FC<{ at: number; color?: string }> = ({ at, color = "#fff" }) => { const f = useCurrentFrame() - at; if (f < 0 || f > 14) return null; return <AbsoluteFill style={{ background: color, opacity: 0.45 * (1 - f / 14), mixBlendMode: "screen" }} />; };
+export const Burst: React.FC<{ at: number; x: number; y: number; colors?: string[]; n?: number }> = ({ at, x, y, colors = [C.cyan, C.pink, C.gold, C.purple], n = 40 }) => {
   const f = useCurrentFrame() - at; if (f < 0 || f > 70) return null;
   return <>{[...Array(n)].map((_, i) => { const a = random(`a${at}${i}`) * Math.PI * 2, v = 10 + random(`v${at}${i}`) * 18; const px = x + Math.cos(a) * v * f, py = y + Math.sin(a) * v * f + 0.25 * f * f;
     return <div key={i} style={{ position: "absolute", left: px, top: py, width: 16, height: 10, background: colors[i % colors.length], transform: `rotate(${f * 12 + i * 40}deg)`, opacity: 1 - f / 70 }} />; })}</>;
@@ -82,7 +82,7 @@ const PeopleGrid: React.FC<{ f: number; scan: number; reds: number; found: numbe
   return <canvas ref={ref} width={1080} height={1920} style={{ position: "absolute", inset: 0 }} />;
 };
 
-const Counter: React.FC<{ label: string; value: string; color: string; y: number; big?: number }> = ({ label, value, color, y, big = 1 }) =>
+export const Counter: React.FC<{ label: string; value: string; color: string; y: number; big?: number }> = ({ label, value, color, y, big = 1 }) =>
   <div style={{ position: "absolute", left: 0, right: 0, top: y, textAlign: "center" }}>
     <div style={{ fontFamily: FONT.grot, fontWeight: 700, fontSize: 30, letterSpacing: 6, color: "#fff", opacity: 0.8 }}>{label}</div>
     <div style={{ fontFamily: FONT.orb, fontWeight: 900, fontSize: 120 * big, lineHeight: 1, color, textShadow: `0 0 30px ${color}aa, 0 8px 0 #000` }}>{value}</div>
@@ -293,7 +293,7 @@ export const FactSecurity: React.FC = () => {
 // ================================================================ 4) MATH – OpenAI claims "fake" 4D spheres (unverified)
 const MW = mathWords as Wd[];
 export const MATH_DURATION = Math.ceil((MW[MW.length - 1].end - OFF + 0.8) * FPS);
-const Sphere: React.FC<{ f: number; r: number; x: number; y: number; warp?: number; color?: string; o?: number }> = ({ f, r, x, y, warp = 0, color = C.purple, o = 1 }) => {
+export const Sphere: React.FC<{ f: number; r: number; x: number; y: number; warp?: number; color?: string; o?: number }> = ({ f, r, x, y, warp = 0, color = C.purple, o = 1 }) => {
   const rot = f / 50; const lines: string[] = [];
   for (let la = -75; la <= 75; la += 25) { const pts: string[] = []; for (let lo = 0; lo <= 360; lo += 10) { const a = lo * Math.PI / 180 + rot, b = la * Math.PI / 180; const w = 1 + warp * 0.18 * Math.sin(3 * a + f / 9) * Math.cos(2 * b); const X = Math.cos(b) * Math.sin(a) * r * w, Y = Math.sin(b) * r * w * 0.95 + Math.cos(b) * Math.cos(a) * r * 0.2; pts.push(`${X.toFixed(1)},${Y.toFixed(1)}`); } lines.push(pts.join(" ")); }
   for (let lo = 0; lo < 180; lo += 30) { const pts: string[] = []; for (let la = -90; la <= 270; la += 10) { const a = lo * Math.PI / 180 + rot, b = la * Math.PI / 180; const w = 1 + warp * 0.18 * Math.sin(3 * a + f / 9) * Math.cos(2 * b); const X = Math.cos(b) * Math.sin(a) * r * w, Y = Math.sin(b) * r * w * 0.95 + Math.cos(b) * Math.cos(a) * r * 0.2; pts.push(`${X.toFixed(1)},${Y.toFixed(1)}`); } lines.push(pts.join(" ")); }
