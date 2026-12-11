@@ -1,0 +1,80 @@
+{
+ "chapters": [
+  {
+   "id": "g1",
+   "title": "A",
+   "start": 0.25,
+   "voice": "am_puck",
+   "end": 2.456
+  },
+  {
+   "id": "g2",
+   "title": "B",
+   "start": 2.556,
+   "voice": "am_puck",
+   "end": 6.255
+  },
+  {
+   "id": "g3",
+   "title": "C",
+   "start": 6.355,
+   "voice": "am_puck",
+   "end": 7.536
+  },
+  {
+   "id": "g4",
+   "title": "D",
+   "start": 7.686,
+   "voice": "am_puck",
+   "end": 11.001
+  },
+  {
+   "id": "g5",
+   "title": "E",
+   "start": 11.101,
+   "voice": "am_puck",
+   "end": 12.837
+  }
+ ],
+ "segments": [
+  {
+   "id": "g1",
+   "start": 0.25,
+   "end": 2.406,
+   "text": "I'm a game. Nobody coded me.",
+   "voice": "am_puck"
+  },
+  {
+   "id": "g2",
+   "start": 2.556,
+   "end": 6.205,
+   "text": "Somebody typed one sentence: \"Zombie dodgeball on the moon.\"",
+   "voice": "am_puck"
+  },
+  {
+   "id": "g3",
+   "start": 6.355,
+   "end": 7.486,
+   "text": "And... here I am!",
+   "voice": "am_puck"
+  },
+  {
+   "id": "g4",
+   "start": 7.686,
+   "end": 10.951,
+   "text": "Roblox's AI game builder just launched in the US.",
+   "voice": "am_puck"
+  },
+  {
+   "id": "g5",
+   "start": 11.101,
+   "end": 12.787,
+   "text": "So... what should I become next?",
+   "voice": "am_puck"
+  }
+ ],
+ "total": 12.837,
+ "voice": "bm_george",
+ "tts": "kokoro-v1.0 (Apache-2.0)",
+ "tail": 0.6
+}

@@ -7,6 +7,7 @@ import { F as FONT, Vignette } from "../pagesand/car/core";
 import { Bouncy } from "../presenter/Bouncy";
 import kidneyWords from "./data/fact-kidney.words.json";
 import robloxWords from "./data/fact-roblox.words.json";
+import roblox2Words from "./data/fact-roblox2.words.json";
 import securityWords from "./data/fact-security.words.json";
 import mathWords from "./data/fact-math.words.json";
 
@@ -19,7 +20,7 @@ export const KIDNEY_DURATION = Math.ceil(((kidneyWords as Wd[])[(kidneyWords as 
 export const ROBLOX_DURATION = Math.ceil(((robloxWords as Wd[])[(robloxWords as Wd[]).length - 1].end - OFF + 0.9) * FPS);
 
 // ---------------------------------------------------------------- shared pieces
-const Captions: React.FC<{ words: Wd[]; accent: string }> = ({ words, accent }) => {
+const Captions: React.FC<{ words: Wd[]; accent: string; top?: number }> = ({ words, accent, top = 1215 }) => {
   const f = useCurrentFrame(); const t = f / FPS + OFF;
   // chunk into groups of ≤3 words, breaking at punctuation
   const groups: Wd[][] = []; let g: Wd[] = [];
@@ -27,7 +28,7 @@ const Captions: React.FC<{ words: Wd[]; accent: string }> = ({ words, accent }) 
   const gi = groups.findIndex((gr, i) => t >= gr[0].start - 0.05 && (i === groups.length - 1 || t < groups[i + 1][0].start - 0.05));
   if (gi < 0) return null; const gr = groups[gi]; if (t > gr[gr.length - 1].end + 0.6) return null;
   const pop = spring({ frame: f - (gr[0].start - OFF - 0.05) * FPS, fps: FPS, config: { damping: 14, stiffness: 260 } });
-  return <div style={{ position: "absolute", left: 60, right: 170, top: 1215, display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "0 22px", transform: `scale(${0.85 + 0.15 * pop})` }}>
+  return <div style={{ position: "absolute", left: 60, right: 170, top, display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "0 22px", transform: `scale(${0.85 + 0.15 * pop})` }}>
     {gr.map((w, i) => { const on = t >= w.start - 0.03; return <span key={i} style={{ fontFamily: FONT.fred, fontWeight: 700, fontSize: 92, lineHeight: 1.08, color: w.keyword ? accent : "#fff", opacity: on ? 1 : 0.35, WebkitTextStroke: "10px #000", paintOrder: "stroke fill", textShadow: "0 8px 0 #000", textTransform: "uppercase" }}>{w.display.replace(/["…]/g, "").replace(/\.\.\.$/, "…")}</span>; })}
   </div>;
 };
@@ -338,5 +339,130 @@ export const FactMath: React.FC = () => {
     <Audio src={staticFile("facts/bed_math.mp3")} volume={(fr) => interpolate(fr, [0, END - 20, END], [0.32, 0.32, 0], cl)} />
     {[...Array(10)].map((_, i) => sfx(tThe + i * ((tPages + 10 - tThe) / 10), "key", 0.35))}
     {sfx(tInf + 40, "reveal", 0.45)}{sfx(tFake, "stamp", 0.35)}{sfx(tVer, "stamp", 0.55)}
+  </AbsoluteFill>;
+};
+
+// ================================================================ 2b) ROBLOX v2 – "talking object" POV (the game speaks) + split-screen gameplay
+// Layout from the Dec 2026 trend scan: talking-object POV (fastest-growing faceless format) on top,
+// non-stop "gameplay" underneath (split-screen retention trick), 2-word karaoke captions on the seam.
+const GW2 = roblox2Words as Wd[];
+export const ROBLOX2_DURATION = Math.ceil((GW2[GW2.length - 1].end - OFF + 0.8) * FPS);
+const mouthAt = (words: Wd[], f: number) => { const t = f / FPS + OFF; const w = words.find((x) => t >= x.start && t <= x.end + 0.02); return w ? 0.35 + 0.65 * Math.abs(Math.sin((t - w.start) * 17)) : 0; };
+
+const GameCube: React.FC<{ f: number; open: number; look: number; spin: number; brow: number; size?: number }> = ({ f, open, look, spin, brow, size = 440 }) => {
+  const s = size, d = s * 0.28;                                   // depth offset for the fake-3D top/side faces
+  const blink = (f + 60) % 170 < 7;
+  const arm = Math.sin(f / 9) * 14 + open * 18;
+  return <div style={{ position: "relative", width: s + d, height: s + d, transform: `rotate(${spin}deg)` }}>
+    <svg width={s + d + 200} height={s + d + 40} viewBox={`-100 -20 ${s + d + 200} ${s + d + 40}`} style={{ position: "absolute", left: -100, top: -20, overflow: "visible" }}>
+      <defs>
+        <linearGradient id="gcFront" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stopColor="#8a6bff" /><stop offset="100%" stopColor="#ff4fb3" /></linearGradient>
+        <linearGradient id="gcTop" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stopColor="#7ff0ff" /><stop offset="100%" stopColor="#28d7f0" /></linearGradient>
+      </defs>
+      {/* arms */}
+      <g transform={`translate(-10 ${d + s * 0.55}) rotate(${-30 - arm})`}><rect x={-90} y={-26} width={100} height={52} rx={10} fill="#6b4fe0" stroke="#000" strokeWidth={8} /></g>
+      <g transform={`translate(${s + d * 0.9} ${d + s * 0.55}) rotate(${30 + arm})`}><rect x={-10} y={-26} width={100} height={52} rx={10} fill="#c33d93" stroke="#000" strokeWidth={8} /></g>
+      {/* cube faces */}
+      <polygon points={`0,${d} ${d},0 ${s + d},0 ${s},${d}`} fill="url(#gcTop)" stroke="#000" strokeWidth={10} strokeLinejoin="round" />
+      <polygon points={`${s},${d} ${s + d},0 ${s + d},${s} ${s},${s + d}`} fill="#4b2fb0" stroke="#000" strokeWidth={10} strokeLinejoin="round" />
+      <rect x={0} y={d} width={s} height={s} rx={18} fill="url(#gcFront)" stroke="#000" strokeWidth={10} />
+      {/* pixel sparkle grid on the front */}
+      {[...Array(6)].map((_, i) => <rect key={i} x={30 + (i % 3) * 22} y={d + 30 + Math.floor(i / 3) * 22} width={14} height={14} fill="#fff" opacity={0.25 + 0.2 * Math.sin(f / 10 + i)} />)}
+      {/* face */}
+      {[-1, 1].map((k) => <g key={k} transform={`translate(${s / 2 + k * s * 0.2} ${d + s * 0.4})`}>
+        <rect x={-50} y={-66 - brow * 18} width={100} height={18} rx={9} fill="#000" transform={`rotate(${-k * (6 + brow * 4)})`} />
+        {blink ? <rect x={-44} y={-6} width={88} height={12} rx={6} fill="#000" /> : <><rect x={-44} y={-44} width={88} height={88} rx={22} fill="#fff" stroke="#000" strokeWidth={8} />
+          <rect x={-18 + look * 18} y={-18} width={36} height={40} rx={10} fill="#000" /><rect x={-10 + look * 18} y={-12} width={12} height={12} rx={4} fill="#fff" /></>}
+      </g>)}
+      <g transform={`translate(${s / 2} ${d + s * 0.72})`}>
+        <rect x={-80} y={-14 - open * 34} width={160} height={28 + open * 68} rx={22} fill="#1a0b1f" stroke="#000" strokeWidth={8} />
+        {open > 0.3 && <rect x={-45} y={open * 14} width={90} height={22 * open} rx={11} fill="#ff6b9e" />}
+      </g>
+      <circle cx={s * 0.16} cy={d + s * 0.62} r={26} fill="#ff8fc8" opacity={0.6} /><circle cx={s * 0.84} cy={d + s * 0.62} r={26} fill="#ff8fc8" opacity={0.6} />
+    </svg>
+  </div>;
+};
+
+/** endless zombie-dodgeball "gameplay" (our own illustration), score climbs on every hit */
+const Gameplay: React.FC<{ f: number; w: number; h: number }> = ({ f, w, h }) => {
+  const P = 52, ground = h - 120;
+  const hits = Math.max(0, Math.floor((f - 40) / P) + 1);
+  const ks = [...Array(5)].map((_, i) => Math.floor((f - 40) / P) - 1 + i).filter((k) => k >= 0 || k >= -2);
+  return <div style={{ position: "absolute", inset: 0, overflow: "hidden", background: "linear-gradient(#0b0a2a, #241a5c)" }}>
+    {[...Array(30)].map((_, i) => <div key={i} style={{ position: "absolute", left: (random(`gs${i}`) * w - f * 0.6 + w * 4) % w, top: random(`gt${i}`) * (ground - 60), width: 4, height: 4, background: "#fff", opacity: 0.25 + 0.6 * random(`go${i}`) }} />)}
+    <div style={{ position: "absolute", left: w - 230, top: 40, width: 120, height: 120, borderRadius: "50%", background: "radial-gradient(circle at 35% 35%, #7fc8ff, #2a6bd8)", border: "5px solid #000", opacity: 0.85 }} />
+    {/* moon ground, scrolling craters */}
+    <div style={{ position: "absolute", left: 0, top: ground, width: w, height: 140, background: "#b9b3c9", borderTop: "6px solid #000" }}>
+      {[...Array(8)].map((_, i) => <div key={i} style={{ position: "absolute", left: ((i * 190 - f * 2) % (w + 190) + w + 190) % (w + 190) - 90, top: 26 + (i % 3) * 22, width: 90 - (i % 3) * 20, height: 22, borderRadius: "50%", background: "#8d86a3" }} />)}
+    </div>
+    {/* thrower */}
+    {(() => { const ph = ((f - 40) % P + P) % P; const throwA = ph > P - 26 ? -110 : ph < 8 ? 40 : 0; return <div style={{ position: "absolute", left: 90, top: ground - 170, width: 90, height: 170 }}>
+      <div style={{ position: "absolute", left: 15, top: 0, width: 60, height: 60, background: "#ffcf3f", border: "5px solid #000", borderRadius: 8 }}><div style={{ position: "absolute", left: 30, top: 18, width: 10, height: 12, background: "#000" }} /><div style={{ position: "absolute", left: 44, top: 18, width: 10, height: 12, background: "#000" }} /></div>
+      <div style={{ position: "absolute", left: 20, top: 60, width: 50, height: 60, background: C.cyan, border: "5px solid #000" }} />
+      <div style={{ position: "absolute", left: 50, top: 64, width: 56, height: 16, background: "#ffcf3f", border: "4px solid #000", transformOrigin: "0 50%", transform: `rotate(${throwA}deg)` }} />
+      <div style={{ position: "absolute", left: 22, top: 118, width: 20, height: 50, background: "#3b3b52", border: "4px solid #000" }} /><div style={{ position: "absolute", left: 48, top: 118, width: 20, height: 50, background: "#3b3b52", border: "4px solid #000" }} />
+    </div>; })()}
+    {ks.map((k) => { const H = 40 + k * P; const zx = w + 60 - (f - (H - 120)) * 4.4; if (f < H - 140 || f > H + 40) return null;
+      const bx = interpolate(f, [H - 24, H], [190, zx + 30], cl), by = ground - 150 - Math.sin(interpolate(f, [H - 24, H], [0, Math.PI], cl)) * 170 + interpolate(f, [H - 24, H], [0, 40], cl);
+      return <React.Fragment key={k}>
+        <Zombie x={f < H ? zx : w + 60 - 120 * 4.4} y={ground - 168} f={f} at={H - 140} hit={H} />
+        {f >= H - 24 && f < H && <div style={{ position: "absolute", left: bx, top: by, width: 50, height: 50, borderRadius: 25, background: `radial-gradient(circle at 35% 35%, #ff9ad5, ${C.pink})`, border: "5px solid #000" }} />}
+        {f >= H && f < H + 22 && <div style={{ position: "absolute", left: zx - 30, top: ground - 250 - (f - H) * 2, fontFamily: FONT.fred, fontWeight: 700, fontSize: 54, color: C.gold, WebkitTextStroke: "8px #000", paintOrder: "stroke fill", transform: `scale(${1 + (f - H) / 30})`, opacity: 1 - (f - H) / 22 }}>BONK!</div>}
+      </React.Fragment>; })}
+    {/* HUD */}
+    <div style={{ position: "absolute", left: 24, top: 20, fontFamily: FONT.orb, fontWeight: 900, fontSize: 44, color: "#fff", textShadow: "0 4px 0 #000" }}>SCORE <span style={{ color: C.gold }}>{(hits * 100).toLocaleString("en-US")}</span></div>
+    <div style={{ position: "absolute", left: 24, top: 78, fontFamily: FONT.grot, fontWeight: 700, fontSize: 26, color: "#fff", opacity: 0.8 }}>ZOMBIE DODGEBALL · MOON</div>
+    <div style={{ position: "absolute", left: 24, bottom: 14, fontFamily: FONT.grot, fontWeight: 700, fontSize: 22, color: "#000", opacity: 0.6, letterSpacing: 2 }}>ILLUSTRATION · NOT THE REAL APP</div>
+  </div>;
+};
+
+export const FactRobloxTalk: React.FC = () => {
+  const f = useCurrentFrame(); const W = GW2; const END = ROBLOX2_DURATION;
+  const tNobody = tw(W, "nobody"), tTyped = tw(W, "typed"), tZ = tw(W, "zombie"), tMoon = tw(W, "moon"), tHere = tw(W, "here"), tBuilder = tw(W, "builder"), tUS = tw(W, "us"), tSo = tw(W, "so"), tNext = tw(W, "next");
+  const open = mouthAt(W, f);
+  const spawn = f >= tHere ? spring({ frame: f - tHere, fps: FPS, config: { damping: 9, stiffness: 160 } }) : 0;
+  const spin = f >= tHere && f < tHere + 40 ? (1 - spawn) * -360 : 0;
+  const hop = f >= tHere ? Math.max(0, Math.sin(Math.min(1, (f - tHere) / 30) * Math.PI)) * 90 : 0;
+  const bob = Math.sin(f / 7) * 6 + open * 8;
+  const look = f >= tSo ? 0 : f >= tTyped && f < tHere ? -0.8 : Math.sin(f / 50) * 0.6;
+  const brow = f >= tSo ? 1 : f >= tHere && f < tHere + 60 ? 1 : f >= tNobody && f < tTyped ? 0.6 : 0;
+  const PROMPT2 = "zombie dodgeball on the moon";
+  const typed = Math.floor(interpolate(f, [tZ - 4, tMoon + 18], [0, PROMPT2.length], cl));
+  const promptO = interpolate(f, [tTyped - 6, tTyped + 6, tHere - 2, tHere + 6], [0, 1, 1, 0], cl);
+  const opts = ["RACING?", "DRAGONS?", "COOKING?"];
+  const opt = opts[Math.floor(Math.max(0, f - tSo) / 22) % 3];
+  const TOP = 1000;                                               // split line
+  return <AbsoluteFill style={{ background: C.bg, overflow: "hidden" }}>
+    {/* ---------- top: the talking game ---------- */}
+    <div style={{ position: "absolute", left: 0, top: 0, width: 1080, height: TOP, overflow: "hidden", background: `radial-gradient(ellipse 80% 60% at 50% 55%, ${C.purple}55, ${C.bg} 75%)` }}>
+      {[...Array(40)].map((_, i) => <div key={i} style={{ position: "absolute", left: random(`ts${i}`) * 1080, top: random(`tt${i}`) * 800, width: 5, height: 5, background: "#fff", opacity: (0.3 + 0.7 * random(`to${i}`)) * (0.6 + 0.4 * Math.sin(f / 12 + i)) }} />)}
+      <div style={{ position: "absolute", left: -200, top: 840, width: 1480, height: 600, borderRadius: "50%", background: "radial-gradient(ellipse at 50% 20%, #cfc8de, #8d86a3)", border: "8px solid #000" }} />
+      <div style={{ position: "absolute", left: 540 - 230, top: 845, width: 460, height: 50, borderRadius: "50%", background: "rgba(0,0,0,0.35)", transform: `scale(${1 - hop / 300})` }} />
+      <div style={{ position: "absolute", left: 540 - 283, top: 360 - bob - hop, transform: `scaleY(${1 - open * 0.04}) scaleX(${1 + open * 0.03})`, transformOrigin: "50% 100%" }}>
+        <GameCube f={f} open={open} look={look} spin={spin} brow={brow} />
+      </div>
+      {/* the sentence being typed, above the cube */}
+      {promptO > 0.01 && <div style={{ position: "absolute", left: 90, width: 900, top: 205, opacity: promptO, transform: `scale(${0.9 + 0.1 * promptO})`, background: "#14122b", border: `6px solid ${C.cyan}`, borderRadius: 24, padding: "20px 28px", boxShadow: `0 0 36px ${C.cyan}77`, fontFamily: FONT.grot, fontWeight: 700, fontSize: 44, color: "#fff", whiteSpace: "nowrap", overflow: "hidden" }}>
+        ✨ {PROMPT2.slice(0, typed)}<span style={{ color: C.cyan, opacity: Math.floor(f / 16) % 2 ? 0 : 1 }}>|</span></div>}
+      {f >= tHere && f < tBuilder && <Stamp at={tHere + 8} text="SPAWNED ✓" color={C.green} x={540} y={270} size={72} rot={-5} />}
+      {f >= tUS && f < tSo && <Stamp at={tUS} text="NOW IN THE US" color={C.gold} x={540} y={270} size={64} rot={4} />}
+      {f >= tSo && <div style={{ position: "absolute", right: 70, top: 230, background: "#fff", color: "#000", border: "6px solid #000", borderRadius: 40, padding: "14px 30px", fontFamily: FONT.fred, fontWeight: 700, fontSize: 52, transform: `scale(${spring({ frame: (f - tSo) % 22, fps: FPS, config: { damping: 12, stiffness: 300 } })})` }}>{opt}</div>}
+      {f >= tNext && <div style={{ position: "absolute", left: 60, top: 250, fontFamily: FONT.fred, fontWeight: 700, fontSize: 50, color: C.gold, WebkitTextStroke: "8px #000", paintOrder: "stroke fill", transform: `rotate(-6deg) translateY(${Math.sin(f / 6) * 8}px)` }}>COMMENT 👇</div>}
+      <Burst at={tHere} x={540} y={600} />
+    </div>
+    {/* ---------- bottom: non-stop gameplay ---------- */}
+    <div style={{ position: "absolute", left: 0, top: TOP + 80, width: 1080, height: 640, borderTop: `6px solid ${C.purple}` }}><Gameplay f={f} w={1080} h={640} /></div>
+    {/* seam band for captions */}
+    <div style={{ position: "absolute", left: 0, top: TOP - 6, width: 1080, height: 92, background: "linear-gradient(90deg, #28d7f0, #7a5cff, #ff4fb3)", opacity: 0.9 }} />
+    <Captions words={W} accent={C.gold} top={TOP - 70} />
+    <Chip text="GAMING" color={C.purple} />
+    <div style={{ position: "absolute", left: 50, top: 122, fontFamily: FONT.grot, fontSize: 24, color: "#fff", opacity: 0.55 }}>Roblox Build · U.S. launch · TechCrunch · Dec 8, 2026</div>
+    <Flash at={tHere} color={C.cyan} />
+    <Vignette a={0.4} />
+    <Audio src={staticFile("facts/vo_roblox2.mp3")} startFrom={Math.round(OFF * FPS)} />
+    <Audio src={staticFile("facts/bed_roblox.mp3")} volume={(fr) => interpolate(fr, [0, END - 20, END], [0.28, 0.28, 0], cl)} />
+    {[...Array(PROMPT2.length)].filter((_, i) => i % 2 === 0).map((_, i) => sfx(tZ - 4 + i * 2 * ((tMoon + 18 - tZ + 4) / PROMPT2.length), "key", 0.35))}
+    {[...Array(12)].map((_, k) => sfx(40 + k * 52, "tick", 0.22))}
+    {sfx(tHere, "build", 0.5)}{sfx(tHere + 8, "stamp", 0.4)}{sfx(tUS, "stamp", 0.4)}{sfx(tHere, "reveal", 0.35)}
   </AbsoluteFill>;
 };

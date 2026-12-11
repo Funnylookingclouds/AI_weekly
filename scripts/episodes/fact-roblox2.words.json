@@ -1,0 +1,274 @@
+[
+ {
+  "word": "I'm",
+  "display": "I'm",
+  "start": 0.281,
+  "end": 0.464,
+  "segment": "g1",
+  "keyword": false
+ },
+ {
+  "word": "a",
+  "display": "a",
+  "start": 0.464,
+  "end": 0.587,
+  "segment": "g1",
+  "keyword": false
+ },
+ {
+  "word": "game",
+  "display": "game.",
+  "start": 0.587,
+  "end": 0.832,
+  "segment": "g1",
+  "keyword": true
+ },
+ {
+  "word": "Nobody",
+  "display": "Nobody",
+  "start": 1.155,
+  "end": 1.544,
+  "segment": "g1",
+  "keyword": true
+ },
+ {
+  "word": "coded",
+  "display": "coded",
+  "start": 1.544,
+  "end": 1.932,
+  "segment": "g1",
+  "keyword": true
+ },
+ {
+  "word": "me",
+  "display": "me.",
+  "start": 1.932,
+  "end": 2.062,
+  "segment": "g1",
+  "keyword": false
+ },
+ {
+  "word": "Somebody",
+  "display": "Somebody",
+  "start": 2.598,
+  "end": 3.03,
+  "segment": "g2",
+  "keyword": false
+ },
+ {
+  "word": "typed",
+  "display": "typed",
+  "start": 3.03,
+  "end": 3.391,
+  "segment": "g2",
+  "keyword": false
+ },
+ {
+  "word": "one",
+  "display": "one",
+  "start": 3.391,
+  "end": 3.607,
+  "segment": "g2",
+  "keyword": true
+ },
+ {
+  "word": "sentence",
+  "display": "sentence:",
+  "start": 3.607,
+  "end": 4.112,
+  "segment": "g2",
+  "keyword": true
+ },
+ {
+  "word": "Zombie",
+  "display": "\"Zombie",
+  "start": 4.241,
+  "end": 4.596,
+  "segment": "g2",
+  "keyword": true
+ },
+ {
+  "word": "dodgeball",
+  "display": "dodgeball",
+  "start": 4.596,
+  "end": 5.127,
+  "segment": "g2",
+  "keyword": false
+ },
+ {
+  "word": "on",
+  "display": "on",
+  "start": 5.127,
+  "end": 5.304,
+  "segment": "g2",
+  "keyword": false
+ },
+ {
+  "word": "the",
+  "display": "the",
+  "start": 5.304,
+  "end": 5.481,
+  "segment": "g2",
+  "keyword": false
+ },
+ {
+  "word": "moon",
+  "display": "moon.\"",
+  "start": 5.481,
+  "end": 5.747,
+  "segment": "g2",
+  "keyword": true
+ },
+ {
+  "word": "And",
+  "display": "And...",
+  "start": 6.387,
+  "end": 6.59,
+  "segment": "g3",
+  "keyword": false
+ },
+ {
+  "word": "here",
+  "display": "here",
+  "start": 6.59,
+  "end": 6.86,
+  "segment": "g3",
+  "keyword": true
+ },
+ {
+  "word": "I",
+  "display": "I",
+  "start": 6.86,
+  "end": 6.995,
+  "segment": "g3",
+  "keyword": false
+ },
+ {
+  "word": "am",
+  "display": "am!",
+  "start": 6.995,
+  "end": 7.131,
+  "segment": "g3",
+  "keyword": false
+ },
+ {
+  "word": "Roblox's",
+  "display": "Roblox's",
+  "start": 7.717,
+  "end": 8.222,
+  "segment": "g4",
+  "keyword": false
+ },
+ {
+  "word": "AI",
+  "display": "AI",
+  "start": 8.222,
+  "end": 8.511,
+  "segment": "g4",
+  "keyword": false
+ },
+ {
+  "word": "game",
+  "display": "game",
+  "start": 8.511,
+  "end": 8.8,
+  "segment": "g4",
+  "keyword": true
+ },
+ {
+  "word": "builder",
+  "display": "builder",
+  "start": 8.8,
+  "end": 9.161,
+  "segment": "g4",
+  "keyword": false
+ },
+ {
+  "word": "just",
+  "display": "just",
+  "start": 9.161,
+  "end": 9.523,
+  "segment": "g4",
+  "keyword": false
+ },
+ {
+  "word": "launched",
+  "display": "launched",
+  "start": 9.523,
+  "end": 9.956,
+  "segment": "g4",
+  "keyword": false
+ },
+ {
+  "word": "in",
+  "display": "in",
+  "start": 9.956,
+  "end": 10.1,
+  "segment": "g4",
+  "keyword": false
+ },
+ {
+  "word": "the",
+  "display": "the",
+  "start": 10.1,
+  "end": 10.245,
+  "segment": "g4",
+  "keyword": false
+ },
+ {
+  "word": "US",
+  "display": "US.",
+  "start": 10.245,
+  "end": 10.534,
+  "segment": "g4",
+  "keyword": true
+ },
+ {
+  "word": "So",
+  "display": "So...",
+  "start": 11.159,
+  "end": 11.331,
+  "segment": "g5",
+  "keyword": false
+ },
+ {
+  "word": "what",
+  "display": "what",
+  "start": 11.331,
+  "end": 11.502,
+  "segment": "g5",
+  "keyword": false
+ },
+ {
+  "word": "should",
+  "display": "should",
+  "start": 11.502,
+  "end": 11.674,
+  "segment": "g5",
+  "keyword": false
+ },
+ {
+  "word": "I",
+  "display": "I",
+  "start": 11.674,
+  "end": 11.788,
+  "segment": "g5",
+  "keyword": false
+ },
+ {
+  "word": "become",
+  "display": "become",
+  "start": 11.788,
+  "end": 12.074,
+  "segment": "g5",
+  "keyword": false
+ },
+ {
+  "word": "next",
+  "display": "next?",
+  "start": 12.074,
+  "end": 12.36,
+  "segment": "g5",
+  "keyword": true
+ }
+]
