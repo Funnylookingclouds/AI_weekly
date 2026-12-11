@@ -159,7 +159,7 @@ const World: React.FC<{ f: number }> = ({ f }) => {
 
 // ---------------------------------------------------------------- 2D overlays
 const Label: React.FC<{ x: number; y: number; text: string; color?: string; o: number; size?: number }> = ({ x, y, text, color = "#f2f0ff", o, size = 34 }) =>
-  o <= 0.01 ? null : <div style={{ position: "absolute", left: Math.min(1040 - text.length * size * 0.36, Math.max(40 + text.length * size * 0.36, x)), top: Math.max(150, y), transform: "translate(-50%,-100%)", fontFamily: FONT.grot, fontWeight: 700, fontSize: size, letterSpacing: 4, color, opacity: o, whiteSpace: "nowrap", textShadow: `0 0 18px ${color}88, 0 3px 0 #000` }}>{text}</div>;
+  o <= 0.01 ? null : <div style={{ position: "absolute", left: x, top: y, transform: "translate(-50%,-100%)", fontFamily: FONT.grot, fontWeight: 700, fontSize: size, letterSpacing: 4, color, opacity: o, whiteSpace: "nowrap", background: "rgba(8,5,18,0.6)", padding: "2px 10px 0", borderRadius: 8, textShadow: `0 0 18px ${color}88, 0 3px 0 #000` }}>{text}</div>;
 const Flash: React.FC<{ x: number; y: number; age: number; color?: string; size?: number }> = ({ x, y, age, color = "#ffffff", size = 1 }) => {
   if (age < 0 || age > 18) return null; const k = age / 18;
   return <svg width={1080} height={1920} style={{ position: "absolute", inset: 0, mixBlendMode: "screen" }}><g transform={`translate(${x} ${y}) scale(${size * (0.6 + k * 0.9)})`} opacity={1 - k}>
@@ -198,10 +198,24 @@ export const StairsPilot: React.FC = () => {
     <AbsoluteFill style={{ background: "radial-gradient(ellipse at 60% 45%, rgba(255,79,179,0.0) 30%, rgba(255,79,179,0.28))", opacity: tint }} />
     <SpeedLines k={sprint} f={f} />
     {/* labels follow the characters */}
-    {f < bf(24) && <Label x={yh.x} y={yh.y} text="YOU" o={interpolate(f, [4, 16], [0, 1], clamp)} />}
-    {FOES.map((foe) => { if (f < bf(foe.from) || f >= bf(foe.hit)) return null; const hp = P(foeHead(foe, f)); return <Label key={foe.id} x={hp.x} y={hp.y - 70} text={foe.label} color="#c9b2ff" o={interpolate(f, [bf(foe.from) + 6, bf(foe.from) + 18], [0, 1], clamp)} />; })}
-    {f >= bf(8) && f < bf(HITS.phone) && (() => { const q = phonePos(f); const pp = P([q[0], q[1] + 0.7, q[2]]); return <Label x={pp.x} y={pp.y} text="DOOMSCROLL" color="#ff9ad5" o={interpolate(f, [bf(8) + 8, bf(8) + 20], [0, 1], clamp)} />; })()}
-    {bs.pos[1] < 90 && f >= bf(13) && f < bf(24) && <Label x={bp.x} y={bp.y - 10} text="AI" color="#7ff0ff" size={44} o={interpolate(f, [bf(13), bf(13) + 10], [0, 1], clamp)} />}
+    {(() => {
+      // collect labels (priority order), then push overlapping ones apart so they never collide
+      const L: { k: string; x: number; y: number; text: string; color?: string; o: number; size?: number }[] = [];
+      if (f < bf(24)) L.push({ k: "you", x: yh.x, y: yh.y, text: "YOU", o: interpolate(f, [4, 16], [0, 1], clamp) });
+      if (bs.pos[1] < 90 && f >= bf(13) && f < bf(24)) L.push({ k: "ai", x: bp.x, y: bp.y - 10, text: "AI", color: "#7ff0ff", size: 44, o: interpolate(f, [bf(13), bf(13) + 10], [0, 1], clamp) });
+      FOES.forEach((foe) => { if (f < bf(foe.from) || f >= bf(foe.hit)) return; const hp = P(foeHead(foe, f)); L.push({ k: foe.id, x: hp.x, y: hp.y - 70, text: foe.label, color: "#c9b2ff", o: interpolate(f, [bf(foe.from) + 6, bf(foe.from) + 18], [0, 1], clamp) }); });
+      if (f >= bf(8) && f < bf(HITS.phone)) { const q = phonePos(f); const pp = P([q[0], q[1] + 0.7, q[2]]); L.push({ k: "phone", x: pp.x, y: pp.y, text: "DOOMSCROLL", color: "#ff9ad5", o: interpolate(f, [bf(8) + 8, bf(8) + 20], [0, 1], clamp) }); }
+      const box = L.map((l) => { const sz = l.size ?? 34, w = l.text.length * sz * 0.72 + 24, h = sz * 1.25; const x = Math.min(1040 - w / 2, Math.max(40 + w / 2, l.x)); return { ...l, x, y: Math.max(150 + h, l.y), w, h }; });
+      // greedy: place in priority order; each label takes the free slot closest to where it wants to be
+      const placed: typeof box = [];
+      const hits = (l: (typeof box)[0], y: number) => placed.some((q) => (l.w + q.w) / 2 - Math.abs(l.x - q.x) > 0 && Math.min(y, q.y) - Math.max(y - l.h, q.y - q.h) > -8);
+      for (const l of box) {
+        if (l.o < 0.05) continue;
+        const cands = [l.y, ...placed.flatMap((q) => [q.y - q.h - 10, q.y + l.h + 10])].filter((y) => y >= 150 + l.h && y <= 1450).sort((u, v) => Math.abs(u - l.y) - Math.abs(v - l.y));
+        l.y = cands.find((y) => !hits(l, y)) ?? l.y; placed.push(l);
+      }
+      return box.map((l) => <Label key={l.k} x={l.x} y={l.y} text={l.text} color={l.color} o={l.o} size={l.size} />);
+    })()}
     {/* impact flashes exactly on the beat */}
     {Object.entries(HITS).map(([k, h]) => { const tp = k === "fail" ? P([you[0] + 0.5, you[1] + 1.5, 0.2]) : k === "phone" ? P(phonePos(bf(HITS.phone))) : P(foeHead(FOES.find((x) => x.id === k)!, f)); return <Flash key={k} x={tp.x} y={tp.y} age={f - bf(h)} color={k === "phone" ? "#ffd0ee" : k === "fail" ? "#c9b2ff" : "#ffffff"} size={k === "fail" ? 0.6 : 1} />; })}
     <Flash x={bp.x} y={bp.y + 60} age={f - bf(13)} color="#bff6ff" size={1.3} />
