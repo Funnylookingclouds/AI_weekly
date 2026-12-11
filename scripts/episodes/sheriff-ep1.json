@@ -1,0 +1,94 @@
+{
+ "chapters": [
+  {
+   "id": "s1",
+   "title": "A",
+   "start": 0.25,
+   "voice": "am_fenrir",
+   "end": 1.615
+  },
+  {
+   "id": "s2",
+   "title": "B",
+   "start": 1.735,
+   "voice": "am_fenrir",
+   "end": 5.595
+  },
+  {
+   "id": "s3",
+   "title": "C",
+   "start": 5.695,
+   "voice": "am_fenrir",
+   "end": 8.14
+  },
+  {
+   "id": "s4",
+   "title": "D",
+   "start": 8.24,
+   "voice": "am_fenrir",
+   "end": 10.898
+  },
+  {
+   "id": "s5",
+   "title": "E",
+   "start": 11.048,
+   "voice": "am_fenrir",
+   "end": 12.767
+  },
+  {
+   "id": "s6",
+   "title": "F",
+   "start": 12.947,
+   "voice": "am_fenrir",
+   "end": 14.952
+  }
+ ],
+ "segments": [
+  {
+   "id": "s1",
+   "start": 0.25,
+   "end": 1.565,
+   "text": "Hold it right there, partner.",
+   "voice": "am_fenrir"
+  },
+  {
+   "id": "s2",
+   "start": 1.735,
+   "end": 5.545,
+   "text": "OpenAI claims its AI just broke a famous math problem.",
+   "voice": "am_fenrir"
+  },
+  {
+   "id": "s3",
+   "start": 5.695,
+   "end": 8.09,
+   "text": "Infinite \"fake\" spheres. In four dimensions.",
+   "voice": "am_fenrir"
+  },
+  {
+   "id": "s4",
+   "start": 8.24,
+   "end": 10.848,
+   "text": "The proof? One hundred seventy-seven pages.",
+   "voice": "am_fenrir"
+  },
+  {
+   "id": "s5",
+   "start": 11.048,
+   "end": 12.717,
+   "text": "Verified? Not yet.",
+   "voice": "am_fenrir"
+  },
+  {
+   "id": "s6",
+   "start": 12.947,
+   "end": 14.902,
+   "text": "Reward: one brave mathematician.",
+   "voice": "am_fenrir"
+  }
+ ],
+ "total": 14.952,
+ "voice": "bm_george",
+ "tts": "kokoro-v1.0 (Apache-2.0)",
+ "tail": 0.6
+}

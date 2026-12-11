@@ -1,0 +1,274 @@
+[
+ {
+  "word": "Hold",
+  "display": "Hold",
+  "start": 0.309,
+  "end": 0.564,
+  "segment": "s1",
+  "keyword": false
+ },
+ {
+  "word": "it",
+  "display": "it",
+  "start": 0.564,
+  "end": 0.666,
+  "segment": "s1",
+  "keyword": false
+ },
+ {
+  "word": "right",
+  "display": "right",
+  "start": 0.666,
+  "end": 0.87,
+  "segment": "s1",
+  "keyword": false
+ },
+ {
+  "word": "there",
+  "display": "there,",
+  "start": 0.87,
+  "end": 1.022,
+  "segment": "s1",
+  "keyword": false
+ },
+ {
+  "word": "partner",
+  "display": "partner.",
+  "start": 1.022,
+  "end": 1.328,
+  "segment": "s1",
+  "keyword": true
+ },
+ {
+  "word": "OpenAI",
+  "display": "OpenAI",
+  "start": 1.768,
+  "end": 2.421,
+  "segment": "s2",
+  "keyword": true
+ },
+ {
+  "word": "claims",
+  "display": "claims",
+  "start": 2.421,
+  "end": 2.856,
+  "segment": "s2",
+  "keyword": true
+ },
+ {
+  "word": "its",
+  "display": "its",
+  "start": 2.856,
+  "end": 3.073,
+  "segment": "s2",
+  "keyword": false
+ },
+ {
+  "word": "AI",
+  "display": "AI",
+  "start": 3.073,
+  "end": 3.363,
+  "segment": "s2",
+  "keyword": false
+ },
+ {
+  "word": "just",
+  "display": "just",
+  "start": 3.363,
+  "end": 3.726,
+  "segment": "s2",
+  "keyword": false
+ },
+ {
+  "word": "broke",
+  "display": "broke",
+  "start": 3.726,
+  "end": 4.088,
+  "segment": "s2",
+  "keyword": false
+ },
+ {
+  "word": "a",
+  "display": "a",
+  "start": 4.088,
+  "end": 4.233,
+  "segment": "s2",
+  "keyword": false
+ },
+ {
+  "word": "famous",
+  "display": "famous",
+  "start": 4.233,
+  "end": 4.668,
+  "segment": "s2",
+  "keyword": true
+ },
+ {
+  "word": "math",
+  "display": "math",
+  "start": 4.668,
+  "end": 4.886,
+  "segment": "s2",
+  "keyword": true
+ },
+ {
+  "word": "problem",
+  "display": "problem.",
+  "start": 4.886,
+  "end": 5.321,
+  "segment": "s2",
+  "keyword": false
+ },
+ {
+  "word": "Infinite",
+  "display": "Infinite",
+  "start": 5.722,
+  "end": 6.146,
+  "segment": "s3",
+  "keyword": true
+ },
+ {
+  "word": "fake",
+  "display": "\"fake\"",
+  "start": 6.146,
+  "end": 6.389,
+  "segment": "s3",
+  "keyword": true
+ },
+ {
+  "word": "spheres",
+  "display": "spheres.",
+  "start": 6.389,
+  "end": 6.753,
+  "segment": "s3",
+  "keyword": true
+ },
+ {
+  "word": "In",
+  "display": "In",
+  "start": 6.996,
+  "end": 7.122,
+  "segment": "s3",
+  "keyword": false
+ },
+ {
+  "word": "four",
+  "display": "four",
+  "start": 7.122,
+  "end": 7.312,
+  "segment": "s3",
+  "keyword": false
+ },
+ {
+  "word": "dimensions",
+  "display": "dimensions.",
+  "start": 7.312,
+  "end": 7.881,
+  "segment": "s3",
+  "keyword": false
+ },
+ {
+  "word": "The",
+  "display": "The",
+  "start": 8.283,
+  "end": 8.424,
+  "segment": "s4",
+  "keyword": false
+ },
+ {
+  "word": "proof",
+  "display": "proof?",
+  "start": 8.424,
+  "end": 8.707,
+  "segment": "s4",
+  "keyword": true
+ },
+ {
+  "word": "One",
+  "display": "One",
+  "start": 8.972,
+  "end": 9.145,
+  "segment": "s4",
+  "keyword": false
+ },
+ {
+  "word": "hundred",
+  "display": "hundred",
+  "start": 9.145,
+  "end": 9.548,
+  "segment": "s4",
+  "keyword": true
+ },
+ {
+  "word": "seventy-seven",
+  "display": "seventy-seven",
+  "start": 9.548,
+  "end": 10.24,
+  "segment": "s4",
+  "keyword": false
+ },
+ {
+  "word": "pages",
+  "display": "pages.",
+  "start": 10.24,
+  "end": 10.643,
+  "segment": "s4",
+  "keyword": false
+ },
+ {
+  "word": "Verified",
+  "display": "Verified?",
+  "start": 11.099,
+  "end": 11.667,
+  "segment": "s5",
+  "keyword": true
+ },
+ {
+  "word": "Not",
+  "display": "Not",
+  "start": 11.948,
+  "end": 12.167,
+  "segment": "s5",
+  "keyword": false
+ },
+ {
+  "word": "yet",
+  "display": "yet.",
+  "start": 12.167,
+  "end": 12.494,
+  "segment": "s5",
+  "keyword": true
+ },
+ {
+  "word": "Reward",
+  "display": "Reward:",
+  "start": 12.983,
+  "end": 13.378,
+  "segment": "s6",
+  "keyword": true
+ },
+ {
+  "word": "one",
+  "display": "one",
+  "start": 13.378,
+  "end": 13.575,
+  "segment": "s6",
+  "keyword": false
+ },
+ {
+  "word": "brave",
+  "display": "brave",
+  "start": 13.575,
+  "end": 13.904,
+  "segment": "s6",
+  "keyword": false
+ },
+ {
+  "word": "mathematician",
+  "display": "mathematician.",
+  "start": 13.904,
+  "end": 14.628,
+  "segment": "s6",
+  "keyword": true
+ }
+]
