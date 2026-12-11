@@ -1,0 +1,139 @@
+/** New-character concept sheets (Dec 2026 trend scan: stickman is the strongest Shorts character trend;
+ * a themed world makes ours stand out). Three 1080×1920 stills: Sheriff Byte (Wild West), Dash (neon city), Stan (survival / "what if"). */
+import React from "react";
+import { AbsoluteFill } from "remotion";
+import { F as FONT } from "../pagesand/car/core";
+
+type Limb = [number, number];                           // [upper angle, lower bend] in degrees, 0 = straight down, + = toward +x
+export type Pose2D = { armL: Limb; armR: Limb; legL: Limb; legR: Limb; lean?: number };
+export type Mood2D = "grin" | "smug" | "shock" | "determined" | "happy";
+const rad = (d: number) => (d * Math.PI) / 180;
+const seg = (x: number, y: number, a: number, l: number) => [x + Math.sin(rad(a)) * l, y + Math.cos(rad(a)) * l] as const;
+const limbPath = (x: number, y: number, [a1, a2]: Limb, l1: number, l2: number) => { const [kx, ky] = seg(x, y, a1, l1); const [ex, ey] = seg(kx, ky, a1 + a2, l2); return { d: `M${x} ${y} L${kx} ${ky} L${ex} ${ey}`, end: [ex, ey] as const }; };
+
+const Face: React.FC<{ mood: Mood2D; look?: number }> = ({ mood, look = 0 }) => <g>
+  {mood === "shock" ? <><circle cx={-26 + look * 8} cy={-8} r={14} fill="#fff" stroke="#000" strokeWidth={6} /><circle cx={26 + look * 8} cy={-8} r={14} fill="#fff" stroke="#000" strokeWidth={6} /><circle cx={-26 + look * 12} cy={-8} r={5} /><circle cx={26 + look * 12} cy={-8} r={5} /><ellipse cx={0} cy={36} rx={14} ry={18} fill="#000" /></>
+    : <><ellipse cx={-26 + look * 8} cy={-6} rx={9} ry={mood === "smug" ? 5 : 12} /><ellipse cx={26 + look * 8} cy={-6} rx={9} ry={mood === "smug" ? 5 : 12} />
+      {mood === "determined" ? <path d="M-30 32 L30 30" stroke="#000" strokeWidth={8} strokeLinecap="round" />
+        : mood === "smug" ? <path d="M-24 30 Q6 44 32 22" stroke="#000" strokeWidth={8} fill="none" strokeLinecap="round" />
+        : <path d="M-34 24 Q0 66 34 24 Z" fill="#000" />}
+      {mood === "determined" && <><path d="M-44 -32 L-12 -22" stroke="#000" strokeWidth={8} strokeLinecap="round" /><path d="M44 -32 L12 -22" stroke="#000" strokeWidth={8} strokeLinecap="round" /></>}
+      {mood === "smug" && <path d="M10 -30 L44 -38" stroke="#000" strokeWidth={8} strokeLinecap="round" />}</>}
+</g>;
+
+/** 2D stickman with outfit layers. Origin = feet centre; ~640 px tall at scale 1. */
+export const Stick2D: React.FC<{ x: number; y: number; s?: number; pose: Pose2D; mood: Mood2D; outfit: "sheriff" | "dash" | "stan"; look?: number; flip?: boolean }> = ({ x, y, s = 1, pose, mood, outfit, look = 0, flip }) => {
+  const HEAD = -540, NECK = -455, SH = -420, HIP = -230;
+  const lean = pose.lean ?? 0;
+  const aL = limbPath(-6, SH, pose.armL, 120, 115), aR = limbPath(6, SH, pose.armR, 120, 115);
+  const lL = limbPath(-8, HIP, pose.legL, 120, 115), lR = limbPath(8, HIP, pose.legR, 120, 115);
+  const ink = { stroke: "#111", strokeWidth: 26, strokeLinecap: "round" as const, strokeLinejoin: "round" as const, fill: "none" };
+  const col = outfit === "sheriff" ? "#c8873e" : outfit === "dash" ? "#28d7f0" : "#e9463f";
+  return <g transform={`translate(${x} ${y}) scale(${flip ? -s : s} ${s}) rotate(${lean} 0 ${HIP})`}>
+    <ellipse cx={0} cy={6} rx={150} ry={22} fill="rgba(0,0,0,0.25)" />
+    {/* back layers */}
+    {outfit === "dash" && <rect x={-70} y={-430} width={90} height={150} rx={26} fill="#ff4fb3" stroke="#111" strokeWidth={10} transform="rotate(-8)" />}
+    {outfit === "stan" && <><rect x={-80} y={-440} width={100} height={170} rx={22} fill="#5c7a3a" stroke="#111" strokeWidth={10} /><rect x={-70} y={-330} width={80} height={40} rx={10} fill="#3f5a28" stroke="#111" strokeWidth={8} /></>}
+    {/* legs */}
+    <path d={lL.d} {...ink} /><path d={lR.d} {...ink} />
+    {outfit === "sheriff" && [lL.end, lR.end].map(([ex, ey], i) => <path key={i} d={`M${ex - 26} ${ey - 50} L${ex - 22} ${ey + 6} L${ex + 46} ${ey + 6} Q${ex + 46} ${ey - 16} ${ex + 18} ${ey - 20} L${ex + 18} ${ey - 50} Z`} fill="#6b3f1f" stroke="#111" strokeWidth={9} strokeLinejoin="round" />)}
+    {outfit === "dash" && [lL.end, lR.end].map(([ex, ey], i) => <path key={i} d={`M${ex - 28} ${ey - 26} Q${ex - 30} ${ey + 8} ${ex - 10} ${ey + 8} L${ex + 50} ${ey + 8} Q${ex + 54} ${ey - 14} ${ex + 20} ${ey - 26} Z`} fill="#fff" stroke="#111" strokeWidth={9} strokeLinejoin="round" />)}
+    {outfit === "stan" && [lL.end, lR.end].map(([ex, ey], i) => <path key={i} d={`M${ex - 24} ${ey - 30} L${ex - 24} ${ey + 8} L${ex + 44} ${ey + 8} Q${ex + 44} ${ey - 14} ${ex + 16} ${ey - 30} Z`} fill="#4a3a2a" stroke="#111" strokeWidth={9} strokeLinejoin="round" />)}
+    {/* torso */}
+    <path d={`M0 ${NECK} L0 ${HIP}`} {...ink} />
+    {outfit === "sheriff" && <><path d={`M-62 ${SH - 6} L62 ${SH - 6} L54 ${HIP + 12} L-54 ${HIP + 12} Z`} fill="#d9a066" stroke="#111" strokeWidth={10} strokeLinejoin="round" />
+      <path d={`M-10 ${SH - 6} L-6 ${HIP + 12} M10 ${SH - 6} L6 ${HIP + 12}`} stroke="#111" strokeWidth={6} />
+      <rect x={-58} y={HIP - 6} width={116} height={24} fill="#4a2b14" stroke="#111" strokeWidth={6} /><rect x={-14} y={HIP - 8} width={28} height={28} fill="#f2c14e" stroke="#111" strokeWidth={5} />
+      <g transform={`translate(-34 ${SH + 60})`}><path d="M0 -30 L9 -9 L31 -9 L13 4 L20 26 L0 13 L-20 26 L-13 4 L-31 -9 L-9 -9 Z" fill="#f2c14e" stroke="#111" strokeWidth={5} /><text x={0} y={8} textAnchor="middle" fontFamily="Space Grotesk" fontWeight={700} fontSize={16}>AI</text></g>
+      <path d={`M-46 ${NECK - 6} L46 ${NECK - 6} L0 ${NECK + 50} Z`} fill="#d63a3a" stroke="#111" strokeWidth={8} strokeLinejoin="round" /></>}
+    {outfit === "dash" && <><path d={`M-70 ${SH - 10} Q0 ${SH - 40} 70 ${SH - 10} L62 ${HIP + 20} L-62 ${HIP + 20} Z`} fill="#28d7f0" stroke="#111" strokeWidth={10} strokeLinejoin="round" />
+      <path d={`M-40 ${HIP - 60} L40 ${HIP - 60} L34 ${HIP - 10} L-34 ${HIP - 10} Z`} fill="#1bb3cc" stroke="#111" strokeWidth={6} />
+      <text x={0} y={SH + 70} textAnchor="middle" fontFamily="Fredoka" fontWeight={700} fontSize={44} fill="#111">AI</text></>}
+    {outfit === "stan" && <path d={`M-12 ${SH} L48 ${HIP - 20} M12 ${SH} L-48 ${HIP - 20}`} stroke="#3f5a28" strokeWidth={14} strokeLinecap="round" />}
+    {/* arms */}
+    <path d={aL.d} {...ink} stroke={outfit === "dash" ? "#28d7f0" : "#111"} /><path d={aL.d} {...ink} strokeWidth={outfit === "dash" ? 10 : 0} />
+    <path d={aR.d} {...ink} stroke={outfit === "dash" ? "#28d7f0" : "#111"} /><path d={aR.d} {...ink} strokeWidth={outfit === "dash" ? 10 : 0} />
+    {[aL.end, aR.end].map(([ex, ey], i) => <circle key={i} cx={ex} cy={ey} r={20} fill="#fff" stroke="#111" strokeWidth={9} />)}
+    {outfit === "sheriff" && (() => { const [ex, ey] = aR.end; return <g transform={`translate(${ex + 10} ${ey - 10}) rotate(-30)`}><circle cx={0} cy={-60} r={44} fill="#bfe9ff" fillOpacity={0.5} stroke="#111" strokeWidth={10} /><rect x={-9} y={-18} width={18} height={70} rx={8} fill="#6b3f1f" stroke="#111" strokeWidth={7} /></g>; })()}
+    {outfit === "dash" && (() => { const [ex, ey] = aR.end; return <g transform={`translate(${ex} ${ey - 6}) rotate(10)`}><rect x={-26} y={-80} width={56} height={96} rx={10} fill="#111" /><rect x={-20} y={-72} width={44} height={70} rx={6} fill="#7a5cff" /><path d="M-10 -40 L10 -40" stroke="#fff" strokeWidth={5} /></g>; })()}
+    {outfit === "stan" && (() => { const [ex, ey] = aR.end; return <g transform={`translate(${ex} ${ey}) rotate(-20)`}><rect x={-8} y={-110} width={16} height={130} rx={6} fill="#8a5a2b" stroke="#111" strokeWidth={6} /><path d="M-6 -110 L-46 -150 L-20 -96 Z" fill="#ff8a1f" stroke="#111" strokeWidth={6} /><path d="M2 -104 Q-30 -170 6 -190 Q30 -150 2 -104" fill="#ffcf3f" stroke="#111" strokeWidth={6} /></g>; })()}
+    {/* head */}
+    {outfit === "dash" && <path d={`M-96 ${HEAD + 10} Q-100 ${HEAD - 110} 0 ${HEAD - 112} Q100 ${HEAD - 110} 96 ${HEAD + 10} L90 ${HEAD + 70} L-90 ${HEAD + 70} Z`} fill="#1bb3cc" stroke="#111" strokeWidth={10} />}
+    <circle cx={0} cy={HEAD} r={84} fill="#fff" stroke="#111" strokeWidth={14} />
+    <g transform={`translate(0 ${HEAD})`}><Face mood={mood} look={look} /></g>
+    {outfit === "sheriff" && <g transform={`translate(0 ${HEAD - 62}) rotate(-6)`}>
+      <path d="M-170 10 Q-120 -26 0 -18 Q120 -26 170 10 Q150 34 0 26 Q-150 34 -170 10 Z" fill="#a8672f" stroke="#111" strokeWidth={11} strokeLinejoin="round" />
+      <path d="M-82 -8 Q-90 -120 -30 -118 Q0 -96 30 -118 Q90 -120 82 -8 Z" fill="#c8873e" stroke="#111" strokeWidth={11} strokeLinejoin="round" />
+      <path d="M-80 -24 Q0 -12 80 -24 L82 -8 Q0 4 -82 -8 Z" fill="#5a3214" stroke="#111" strokeWidth={6} /></g>}
+    {outfit === "dash" && <><path d={`M-92 ${HEAD - 10} Q-96 ${HEAD - 100} 0 ${HEAD - 102} Q96 ${HEAD - 100} 92 ${HEAD - 10}`} fill="none" stroke="#111" strokeWidth={14} />
+      <rect x={-112} y={HEAD - 40} width={36} height={78} rx={16} fill="#ff4fb3" stroke="#111" strokeWidth={9} /><rect x={76} y={HEAD - 40} width={36} height={78} rx={16} fill="#ff4fb3" stroke="#111" strokeWidth={9} /></>}
+    {outfit === "stan" && <><path d={`M-82 ${HEAD - 40} Q0 ${HEAD - 70} 82 ${HEAD - 40}`} stroke={col} strokeWidth={24} fill="none" /><path d={`M78 ${HEAD - 44} L128 ${HEAD - 70} M78 ${HEAD - 40} L124 ${HEAD - 18}`} stroke={col} strokeWidth={14} strokeLinecap="round" />
+      <path d={`M60 ${HEAD - 10} Q70 ${HEAD + 14} 60 ${HEAD + 22} Q50 ${HEAD + 14} 60 ${HEAD - 10}`} fill="#7fd8ff" stroke="#111" strokeWidth={4} /></>}
+  </g>;
+};
+
+// ---------------------------------------------------------------- sheet layout
+const Sheet: React.FC<{ bg: React.ReactNode; name: string; tag: string; color: string; rows: [string, string][]; children: React.ReactNode; dark?: boolean }> = ({ bg, name, tag, color, rows, children, dark = true }) =>
+  <AbsoluteFill style={{ overflow: "hidden" }}>
+    {bg}
+    <svg width={1080} height={1920} style={{ position: "absolute", inset: 0 }}>{children}</svg>
+    <div style={{ position: "absolute", left: 50, top: 60, fontFamily: FONT.grot, fontWeight: 700, fontSize: 28, letterSpacing: 6, color: dark ? "#fff" : "#2b2622", opacity: 0.8 }}>AI BOUNCE · NEW CHARACTER CONCEPT</div>
+    <div style={{ position: "absolute", left: 50, top: 100, fontFamily: FONT.fred, fontWeight: 700, fontSize: 120, lineHeight: 1, color, WebkitTextStroke: "10px #111", paintOrder: "stroke fill", textShadow: "0 10px 0 #111" }}>{name}</div>
+    <div style={{ position: "absolute", left: 56, top: 240, fontFamily: FONT.brush, fontSize: 58, color: dark ? "#fff" : "#2b2622" }}>{tag}</div>
+    <div style={{ position: "absolute", left: 40, right: 40, top: 1370, background: "rgba(10,8,20,0.86)", border: `5px solid ${color}`, borderRadius: 26, padding: "26px 32px" }}>
+      {rows.map(([k, v]) => <div key={k} style={{ display: "flex", gap: 18, marginBottom: 12, fontFamily: FONT.grot, fontSize: 27, color: "#fff", lineHeight: 1.22 }}><span style={{ minWidth: 220, fontWeight: 700, color, letterSpacing: 2 }}>{k}</span><span>{v}</span></div>)}
+    </div>
+  </AbsoluteFill>;
+
+export const ConceptSheriff: React.FC = () => <Sheet name="SHERIFF BYTE" tag={'"Facts first, partner."'} color="#f2c14e"
+  bg={<AbsoluteFill style={{ background: "linear-gradient(#ff8a3d 0%, #ff5e7a 38%, #7a3a6a 62%, #3a1f3a 100%)" }}>
+    <svg width={1080} height={1920} style={{ position: "absolute" }}>
+      <circle cx={760} cy={560} r={150} fill="#ffd36b" opacity={0.9} />
+      <path d="M0 900 L120 760 L260 760 L330 880 L520 880 L560 800 L700 800 L760 900 L1080 900 L1080 1920 L0 1920 Z" fill="#8a3a4a" />
+      <rect x={0} y={1240} width={1080} height={680} fill="#d9905a" /><path d="M0 1240 L1080 1240" stroke="#111" strokeWidth={8} />
+      {/* saloon */}
+      <g transform="translate(560 700)"><rect x={0} y={0} width={480} height={560} fill="#8a5a2b" stroke="#111" strokeWidth={10} />{[...Array(9)].map((_, i) => <path key={i} d={`M0 ${60 * i + 40} L480 ${60 * i + 40}`} stroke="#6b4420" strokeWidth={6} />)}
+        <rect x={-20} y={-90} width={520} height={120} fill="#a8672f" stroke="#111" strokeWidth={10} /><text x={240} y={-14} textAnchor="middle" fontFamily="Alfa Slab One" fontSize={58} fill="#f2c14e" stroke="#111" strokeWidth={3}>SALOON</text>
+        <rect x={160} y={300} width={160} height={260} fill="#3a2414" /><path d="M170 360 L235 360 L235 470 L170 470 Z M245 360 L310 360 L310 470 L245 470 Z" fill="#c8873e" stroke="#111" strokeWidth={6} />
+        <g transform="translate(26 110) rotate(-3)"><rect x={0} y={0} width={190} height={250} fill="#f3ead6" stroke="#111" strokeWidth={6} /><text x={95} y={52} textAnchor="middle" fontFamily="Alfa Slab One" fontSize={40} fill="#2b2622">WANTED</text>
+          <text x={95} y={110} textAnchor="middle" fontFamily="Space Grotesk" fontWeight={700} fontSize={20} fill="#b33">UNVERIFIED</text><text x={95} y={136} textAnchor="middle" fontFamily="Space Grotesk" fontWeight={700} fontSize={20} fill="#b33">CLAIMS</text>
+          <text x={95} y={196} textAnchor="middle" fontFamily="Space Grotesk" fontSize={17} fill="#2b2622">REWARD:</text><text x={95} y={222} textAnchor="middle" fontFamily="Alfa Slab One" fontSize={22} fill="#2b2622">SOURCES</text></g></g>
+      {/* cactus + tumbleweed */}
+      <g transform="translate(110 1250)"><path d="M0 0 L0 -300" stroke="#2f7a3a" strokeWidth={70} strokeLinecap="round" /><path d="M0 -150 L-70 -150 L-70 -230" stroke="#2f7a3a" strokeWidth={46} strokeLinecap="round" fill="none" /><path d="M0 -190 L60 -190 L60 -260" stroke="#2f7a3a" strokeWidth={46} strokeLinecap="round" fill="none" /></g>
+      <g transform="translate(900 1330)"><circle r={60} fill="none" stroke="#8a5a2b" strokeWidth={8} /><path d="M-50 -20 Q0 40 50 -30 M-40 30 Q0 -40 45 25 M-55 5 Q0 0 55 0" stroke="#8a5a2b" strokeWidth={6} fill="none" /></g>
+    </svg></AbsoluteFill>}
+  rows={[["WORLD", "Bounce Gulch – Wild West town (stickman + western = stands out in a crowded stickman feed)"], ["ROLE", "Fact sheriff: arrests hype, pins WANTED posters on unverified claims, stamps VERIFIED ✓ on real ones"], ["SIGNATURE", "High-noon duel: FACT vs MYTH – quickdraw with a magnifying glass"], ["VOICE", "Kokoro am_fenrir (deep drawl), speed 0.95–1.05"], ["FITS", "Our 'claims must be labelled' rule becomes the show's comedy"]]}>
+  <Stick2D x={360} y={1330} s={1.25} outfit="sheriff" mood="smug" look={0.4} pose={{ armL: [-25, 40], armR: [-120, -40], legL: [-14, 8], legR: [18, -4] }} />
+</Sheet>;
+
+export const ConceptDash: React.FC = () => <Sheet name="DASH" tag={'"Keep up!"'} color="#28d7f0"
+  bg={<AbsoluteFill style={{ background: "linear-gradient(#0b0820 0%, #241a5c 55%, #3b1d5e 100%)" }}>
+    <svg width={1080} height={1920} style={{ position: "absolute" }}>
+      {[...Array(60)].map((_, i) => <circle key={i} cx={(i * 173) % 1080} cy={(i * 97) % 600} r={2 + (i % 3)} fill="#fff" opacity={0.5} />)}
+      {[[0, 520, 160, "#2a2160"], [140, 420, 130, "#31276e"], [250, 600, 200, "#2a2160"], [430, 380, 150, "#382d80"], [560, 480, 180, "#2a2160"], [720, 340, 140, "#31276e"], [840, 560, 240, "#2a2160"]].map(([x, h, w, c], i) =>
+        <g key={i}><rect x={x as number} y={1320 - (h as number) - 300} width={w as number} height={(h as number) + 300} fill={c as string} stroke="#111" strokeWidth={6} />
+          {[...Array(30)].map((_, j) => <rect key={j} x={(x as number) + 18 + (j % 4) * ((w as number) - 30) / 4} y={1320 - (h as number) - 270 + Math.floor(j / 4) * 70} width={18} height={30} fill={(i * 7 + j) % 5 ? "#ffd36b" : "#111"} opacity={0.75} />)}</g>)}
+      <g transform="translate(560 420) rotate(4) scale(0.95)"><rect x={0} y={0} width={420} height={170} rx={16} fill="#111" stroke="#ff4fb3" strokeWidth={8} /><text x={210} y={70} textAnchor="middle" fontFamily="Fredoka" fontWeight={700} fontSize={52} fill="#ff4fb3">AI NEWS 24/7</text><text x={210} y={135} textAnchor="middle" fontFamily="Space Grotesk" fontWeight={700} fontSize={34} fill="#28d7f0">266 BUGS FOUND ↗</text></g>
+      <rect x={0} y={1300} width={1080} height={620} fill="#1a1440" /><path d="M0 1300 L1080 1300" stroke="#28d7f0" strokeWidth={8} />
+      <g transform="translate(820 1300)"><rect x={-60} y={-220} width={120} height={150} rx={20} fill="#5a4a9a" stroke="#111" strokeWidth={8} /><path d="M-50 -70 L-60 0 M50 -70 L60 0" stroke="#111" strokeWidth={10} /></g>
+      {[...Array(12)].map((_, i) => <path key={i} d={`M${60 + i * 30} ${900 + i * 30} L${-120 + i * 30} ${900 + i * 30}`} stroke={i % 2 ? "#28d7f0" : "#ff4fb3"} strokeWidth={6} strokeLinecap="round" opacity={0.6} />)}
+    </svg></AbsoluteFill>}
+  rows={[["WORLD", "Neon city rooftops at night – every news story is a billboard he runs past"], ["ROLE", "AI-news courier: parkours across the city to deliver the week's news before it goes stale"], ["SIGNATURE", "Endless rooftop run = built-in 'gameplay' layer (split-screen retention) + KEEP UP = channel tagline"], ["VOICE", "Kokoro am_liam (young, quick), speed 1.15"], ["FITS", "Directly brands 'KEEP UP WITH AI'; runner motion never stops"]]}>
+  <Stick2D x={520} y={1310} s={1.2} outfit="dash" mood="grin" look={0.6} pose={{ armL: [-70, -60], armR: [80, 60], legL: [-50, 70], legR: [40, 10], lean: 12 }} />
+</Sheet>;
+
+export const ConceptStan: React.FC = () => <Sheet name="STAN" tag={'"Day 1 with an AI house…"'} color="#7ed957"
+  bg={<AbsoluteFill style={{ background: "linear-gradient(#7fc8ff 0%, #bfe6ff 50%, #8fcf6a 50.1%, #5c9a3a 100%)" }}>
+    <svg width={1080} height={1920} style={{ position: "absolute" }}>
+      {[[120, 600], [300, 520], [880, 560], [980, 640]].map(([x, y], i) => <g key={i} transform={`translate(${x} ${y + 360})`}><rect x={-14} y={0} width={28} height={120} fill="#6b4420" /><circle cx={0} cy={-20} r={80} fill="#3f7a2a" stroke="#111" strokeWidth={6} /></g>)}
+      <g transform="translate(620 640)"><path d="M0 220 L0 0 L170 -140 L340 0 L340 220 Z" fill="#f3ead6" stroke="#111" strokeWidth={10} strokeLinejoin="round" /><rect x={130} y={100} width={80} height={120} fill="#7a5cff" stroke="#111" strokeWidth={8} />
+        <rect x={30} y={40} width={70} height={60} fill="#28d7f0" stroke="#111" strokeWidth={8} /><rect x={240} y={40} width={70} height={60} fill="#28d7f0" stroke="#111" strokeWidth={8} />
+        <circle cx={170} cy={-30} r={34} fill="#111" /><circle cx={170} cy={-30} r={18} fill="#ff3b5c" /><text x={170} y={-80} textAnchor="middle" fontFamily="Space Grotesk" fontWeight={700} fontSize={26} fill="#111">SMART HOME</text></g>
+      {/* survival HUD */}
+      <g transform="translate(50 330)">{[["HEALTH", 0.8, "#ff3b5c"], ["BATTERY", 0.35, "#ffcf3f"], ["SANITY", 0.55, "#7a5cff"]].map(([k, v, c], i) => <g key={i} transform={`translate(0 ${i * 70})`}><text x={0} y={34} fontFamily="Space Grotesk" fontWeight={700} fontSize={30} fill="#111">{k as string}</text><rect x={190} y={8} width={360} height={34} rx={8} fill="#fff" stroke="#111" strokeWidth={6} /><rect x={190} y={8} width={360 * (v as number)} height={34} rx={8} fill={c as string} stroke="#111" strokeWidth={6} /></g>)}</g>
+      <g transform="translate(700 330) rotate(4)"><rect x={0} y={0} width={320} height={110} rx={14} fill="#111" /><text x={160} y={74} textAnchor="middle" fontFamily="Orbitron" fontWeight={900} fontSize={60} fill="#7ed957">DAY 1</text></g>
+    </svg></AbsoluteFill>}
+  dark={false}
+  rows={[["WORLD", "Survival / 'what if' scenarios – the hottest stickman lane on Shorts right now"], ["ROLE", "Everyman who tests AI in real life: 'What if AI ran my house for 24 hours?'"], ["SIGNATURE", "Survival HUD (health, battery, sanity) + DAY counter = the number you wait for"], ["VOICE", "Kokoro am_michael (narrator) + Stan am_echo (nervous), speed 1.15"], ["FITS", "Turns each AI tool/news into a relatable test; endless episode ideas"]]}>
+  <Stick2D x={360} y={1250} s={1.2} outfit="stan" mood="shock" look={0.8} pose={{ armL: [-150, 30], armR: [-60, -50], legL: [-20, 10], legR: [24, -6] }} />
+</Sheet>;
