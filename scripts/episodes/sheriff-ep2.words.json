@@ -1,0 +1,258 @@
+[
+ {
+  "word": "Forty-eight",
+  "display": "Forty-eight",
+  "start": 0.317,
+  "end": 0.827,
+  "segment": "s1",
+  "keyword": false
+ },
+ {
+  "word": "AI",
+  "display": "AI",
+  "start": 0.827,
+  "end": 1.082,
+  "segment": "s1",
+  "keyword": false
+ },
+ {
+  "word": "agents",
+  "display": "agents.",
+  "start": 1.082,
+  "end": 1.593,
+  "segment": "s1",
+  "keyword": true
+ },
+ {
+  "word": "Seventy-two",
+  "display": "Seventy-two",
+  "start": 1.867,
+  "end": 2.467,
+  "segment": "s1",
+  "keyword": false
+ },
+ {
+  "word": "hours",
+  "display": "hours.",
+  "start": 2.467,
+  "end": 2.734,
+  "segment": "s1",
+  "keyword": true
+ },
+ {
+  "word": "One",
+  "display": "One",
+  "start": 2.978,
+  "end": 3.176,
+  "segment": "s1",
+  "keyword": false
+ },
+ {
+  "word": "lost",
+  "display": "lost",
+  "start": 3.176,
+  "end": 3.439,
+  "segment": "s1",
+  "keyword": true
+ },
+ {
+  "word": "Maya",
+  "display": "Maya",
+  "start": 3.439,
+  "end": 3.702,
+  "segment": "s1",
+  "keyword": false
+ },
+ {
+  "word": "site",
+  "display": "site...",
+  "start": 3.702,
+  "end": 3.965,
+  "segment": "s1",
+  "keyword": false
+ },
+ {
+  "word": "found",
+  "display": "found!",
+  "start": 4.173,
+  "end": 4.491,
+  "segment": "s1",
+  "keyword": true
+ },
+ {
+  "word": "They",
+  "display": "They",
+  "start": 4.923,
+  "end": 5.103,
+  "segment": "s2",
+  "keyword": false
+ },
+ {
+  "word": "scanned",
+  "display": "scanned",
+  "start": 5.103,
+  "end": 5.403,
+  "segment": "s2",
+  "keyword": false
+ },
+ {
+  "word": "NASA",
+  "display": "NASA",
+  "start": 5.403,
+  "end": 5.643,
+  "segment": "s2",
+  "keyword": true
+ },
+ {
+  "word": "laser",
+  "display": "laser",
+  "start": 5.643,
+  "end": 5.943,
+  "segment": "s2",
+  "keyword": true
+ },
+ {
+  "word": "maps",
+  "display": "maps",
+  "start": 5.943,
+  "end": 6.182,
+  "segment": "s2",
+  "keyword": false
+ },
+ {
+  "word": "under",
+  "display": "under",
+  "start": 6.182,
+  "end": 6.422,
+  "segment": "s2",
+  "keyword": false
+ },
+ {
+  "word": "the",
+  "display": "the",
+  "start": 6.422,
+  "end": 6.542,
+  "segment": "s2",
+  "keyword": false
+ },
+ {
+  "word": "jungle",
+  "display": "jungle.",
+  "start": 6.542,
+  "end": 6.962,
+  "segment": "s2",
+  "keyword": false
+ },
+ {
+  "word": "Then",
+  "display": "Then",
+  "start": 7.397,
+  "end": 7.601,
+  "segment": "s3",
+  "keyword": false
+ },
+ {
+  "word": "the",
+  "display": "the",
+  "start": 7.601,
+  "end": 7.736,
+  "segment": "s3",
+  "keyword": false
+ },
+ {
+  "word": "twist",
+  "display": "twist...",
+  "start": 7.736,
+  "end": 8.076,
+  "segment": "s3",
+  "keyword": true
+ },
+ {
+  "word": "archaeologists",
+  "display": "archaeologists",
+  "start": 8.076,
+  "end": 8.89,
+  "segment": "s3",
+  "keyword": false
+ },
+ {
+  "word": "mapped",
+  "display": "mapped",
+  "start": 8.89,
+  "end": 9.161,
+  "segment": "s3",
+  "keyword": true
+ },
+ {
+  "word": "it",
+  "display": "it.",
+  "start": 9.161,
+  "end": 9.297,
+  "segment": "s3",
+  "keyword": false
+ },
+ {
+  "word": "Last",
+  "display": "Last",
+  "start": 9.566,
+  "end": 9.858,
+  "segment": "s3",
+  "keyword": false
+ },
+ {
+  "word": "year",
+  "display": "year.",
+  "start": 9.858,
+  "end": 10.092,
+  "segment": "s3",
+  "keyword": true
+ },
+ {
+  "word": "Lost",
+  "display": "Lost",
+  "start": 10.52,
+  "end": 10.809,
+  "segment": "s4",
+  "keyword": true
+ },
+ {
+  "word": "temple",
+  "display": "temple?",
+  "start": 10.809,
+  "end": 11.243,
+  "segment": "s4",
+  "keyword": false
+ },
+ {
+  "word": "More",
+  "display": "More",
+  "start": 11.495,
+  "end": 11.708,
+  "segment": "s4",
+  "keyword": false
+ },
+ {
+  "word": "like",
+  "display": "like...",
+  "start": 11.708,
+  "end": 11.991,
+  "segment": "s4",
+  "keyword": false
+ },
+ {
+  "word": "lost",
+  "display": "lost",
+  "start": 11.991,
+  "end": 12.275,
+  "segment": "s4",
+  "keyword": true
+ },
+ {
+  "word": "footnote",
+  "display": "footnote.",
+  "start": 12.275,
+  "end": 12.771,
+  "segment": "s4",
+  "keyword": true
+ }
+]

@@ -23,7 +23,7 @@ const Face: React.FC<{ mood: Mood2D; look?: number; open?: number }> = ({ mood, 
 </g>;
 
 /** 2D stickman with outfit layers. Origin = feet centre; ~640 px tall at scale 1. */
-export const Stick2D: React.FC<{ x: number; y: number; s?: number; pose: Pose2D; mood: Mood2D; outfit: "sheriff" | "dash" | "stan"; look?: number; flip?: boolean; open?: number; hatTip?: number }> = ({ x, y, s = 1, pose, mood, outfit, look = 0, flip, open = 0, hatTip = 0 }) => {
+export const Stick2D: React.FC<{ x: number; y: number; s?: number; pose: Pose2D; mood: Mood2D; outfit: "sheriff" | "dash" | "stan" | "explorer"; look?: number; flip?: boolean; open?: number; hatTip?: number; fl?: number }> = ({ x, y, s = 1, pose, mood, outfit, look = 0, flip, open = 0, hatTip = 0, fl = 0 }) => {
   const HEAD = -540, NECK = -455, SH = -420, HIP = -230;
   const lean = pose.lean ?? 0;
   const aL = limbPath(-6, SH, pose.armL, 120, 115), aR = limbPath(6, SH, pose.armR, 120, 115);
@@ -37,7 +37,7 @@ export const Stick2D: React.FC<{ x: number; y: number; s?: number; pose: Pose2D;
     {outfit === "stan" && <><rect x={-80} y={-440} width={100} height={170} rx={22} fill="#5c7a3a" stroke="#111" strokeWidth={10} /><rect x={-70} y={-330} width={80} height={40} rx={10} fill="#3f5a28" stroke="#111" strokeWidth={8} /></>}
     {/* legs */}
     <path d={lL.d} {...ink} /><path d={lR.d} {...ink} />
-    {outfit === "sheriff" && [lL.end, lR.end].map(([ex, ey], i) => <path key={i} d={`M${ex - 26} ${ey - 50} L${ex - 22} ${ey + 6} L${ex + 46} ${ey + 6} Q${ex + 46} ${ey - 16} ${ex + 18} ${ey - 20} L${ex + 18} ${ey - 50} Z`} fill="#6b3f1f" stroke="#111" strokeWidth={9} strokeLinejoin="round" />)}
+    {(outfit === "sheriff" || outfit === "explorer") && [lL.end, lR.end].map(([ex, ey], i) => <path key={i} d={`M${ex - 26} ${ey - 50} L${ex - 22} ${ey + 6} L${ex + 46} ${ey + 6} Q${ex + 46} ${ey - 16} ${ex + 18} ${ey - 20} L${ex + 18} ${ey - 50} Z`} fill="#6b3f1f" stroke="#111" strokeWidth={9} strokeLinejoin="round" />)}
     {outfit === "dash" && [lL.end, lR.end].map(([ex, ey], i) => <path key={i} d={`M${ex - 28} ${ey - 26} Q${ex - 30} ${ey + 8} ${ex - 10} ${ey + 8} L${ex + 50} ${ey + 8} Q${ex + 54} ${ey - 14} ${ex + 20} ${ey - 26} Z`} fill="#fff" stroke="#111" strokeWidth={9} strokeLinejoin="round" />)}
     {outfit === "stan" && [lL.end, lR.end].map(([ex, ey], i) => <path key={i} d={`M${ex - 24} ${ey - 30} L${ex - 24} ${ey + 8} L${ex + 44} ${ey + 8} Q${ex + 44} ${ey - 14} ${ex + 16} ${ey - 30} Z`} fill="#4a3a2a" stroke="#111" strokeWidth={9} strokeLinejoin="round" />)}
     {/* torso */}
@@ -47,6 +47,14 @@ export const Stick2D: React.FC<{ x: number; y: number; s?: number; pose: Pose2D;
       <rect x={-58} y={HIP - 6} width={116} height={24} fill="#4a2b14" stroke="#111" strokeWidth={6} /><rect x={-14} y={HIP - 8} width={28} height={28} fill="#f2c14e" stroke="#111" strokeWidth={5} />
       <g transform={`translate(-34 ${SH + 60})`}><path d="M0 -30 L9 -9 L31 -9 L13 4 L20 26 L0 13 L-20 26 L-13 4 L-31 -9 L-9 -9 Z" fill="#f2c14e" stroke="#111" strokeWidth={5} /><text x={0} y={8} textAnchor="middle" fontFamily="Space Grotesk" fontWeight={700} fontSize={16}>AI</text></g>
       <path d={`M-46 ${NECK - 6} L46 ${NECK - 6} L0 ${NECK + 50} Z`} fill="#d63a3a" stroke="#111" strokeWidth={8} strokeLinejoin="round" /></>}
+    {outfit === "explorer" && <><path d={`M-64 ${SH - 6} L64 ${SH - 6} L58 ${HIP + 14} L-58 ${HIP + 14} Z`} fill="#c9b27c" stroke="#111" strokeWidth={10} strokeLinejoin="round" />
+      <path d={`M-28 ${SH - 6} L0 ${SH + 30} L28 ${SH - 6}`} fill="#fff" stroke="#111" strokeWidth={7} strokeLinejoin="round" />
+      <rect x={14} y={SH + 50} width={36} height={40} fill="#b59a62" stroke="#111" strokeWidth={5} />
+      <path d={`M-58 ${SH} L58 ${HIP - 10}`} stroke="#6b3f1f" strokeWidth={14} />
+      <rect x={30} y={HIP - 40} width={70} height={58} rx={8} fill="#8a5a2b" stroke="#111" strokeWidth={7} /><path d={`M30 ${HIP - 24} L100 ${HIP - 24}`} stroke="#111" strokeWidth={5} />
+      <rect x={-58} y={HIP - 6} width={116} height={22} fill="#4a2b14" stroke="#111" strokeWidth={6} />
+      <g transform={`translate(-34 ${SH + 64}) scale(0.8)`}><path d="M0 -30 L9 -9 L31 -9 L13 4 L20 26 L0 13 L-20 26 L-13 4 L-31 -9 L-9 -9 Z" fill="#f2c14e" stroke="#111" strokeWidth={5} /><text x={0} y={8} textAnchor="middle" fontFamily="Space Grotesk" fontWeight={700} fontSize={16}>AI</text></g>
+      <path d={`M-40 ${NECK - 6} L40 ${NECK - 6} L0 ${NECK + 40} Z`} fill="#2f7a3a" stroke="#111" strokeWidth={8} strokeLinejoin="round" /></>}
     {outfit === "dash" && <><path d={`M-70 ${SH - 10} Q0 ${SH - 40} 70 ${SH - 10} L62 ${HIP + 20} L-62 ${HIP + 20} Z`} fill="#28d7f0" stroke="#111" strokeWidth={10} strokeLinejoin="round" />
       <path d={`M-40 ${HIP - 60} L40 ${HIP - 60} L34 ${HIP - 10} L-34 ${HIP - 10} Z`} fill="#1bb3cc" stroke="#111" strokeWidth={6} />
       <text x={0} y={SH + 70} textAnchor="middle" fontFamily="Fredoka" fontWeight={700} fontSize={44} fill="#111">AI</text></>}
@@ -56,6 +64,9 @@ export const Stick2D: React.FC<{ x: number; y: number; s?: number; pose: Pose2D;
     <path d={aR.d} {...ink} stroke={outfit === "dash" ? "#28d7f0" : "#111"} /><path d={aR.d} {...ink} strokeWidth={outfit === "dash" ? 10 : 0} />
     {[aL.end, aR.end].map(([ex, ey], i) => <circle key={i} cx={ex} cy={ey} r={20} fill="#fff" stroke="#111" strokeWidth={9} />)}
     {outfit === "sheriff" && (() => { const [ex, ey] = aR.end; return <g transform={`translate(${ex + 10} ${ey - 10}) rotate(-30)`}><circle cx={0} cy={-60} r={44} fill="#bfe9ff" fillOpacity={0.5} stroke="#111" strokeWidth={10} /><rect x={-9} y={-18} width={18} height={70} rx={8} fill="#6b3f1f" stroke="#111" strokeWidth={7} /></g>; })()}
+    {outfit === "explorer" && (() => { const [ex, ey] = aR.end; const k = Math.sin(fl * 0.9) * 0.15 + Math.sin(fl * 2.3) * 0.1; return <g transform={`translate(${ex} ${ey}) rotate(-10)`}>
+      <circle cx={0} cy={-150} r={110} fill="#ffb347" opacity={0.18} /><rect x={-10} y={-90} width={20} height={120} rx={6} fill="#6b3f1f" stroke="#111" strokeWidth={6} /><rect x={-16} y={-100} width={32} height={22} fill="#8a6a3a" stroke="#111" strokeWidth={5} />
+      <path d={`M-26 -100 Q-34 ${-150 - k * 40} 0 ${-190 - k * 30} Q34 ${-150 + k * 40} 26 -100 Z`} fill="#ff8a1f" stroke="#111" strokeWidth={5} /><path d={`M-12 -102 Q-12 ${-136 + k * 20} 0 ${-156 - k * 20} Q12 -136 12 -102 Z`} fill="#ffe066" /></g>; })()}
     {outfit === "dash" && (() => { const [ex, ey] = aR.end; return <g transform={`translate(${ex} ${ey - 6}) rotate(10)`}><rect x={-26} y={-80} width={56} height={96} rx={10} fill="#111" /><rect x={-20} y={-72} width={44} height={70} rx={6} fill="#7a5cff" /><path d="M-10 -40 L10 -40" stroke="#fff" strokeWidth={5} /></g>; })()}
     {outfit === "stan" && (() => { const [ex, ey] = aR.end; return <g transform={`translate(${ex} ${ey}) rotate(-20)`}><rect x={-8} y={-110} width={16} height={130} rx={6} fill="#8a5a2b" stroke="#111" strokeWidth={6} /><path d="M-6 -110 L-46 -150 L-20 -96 Z" fill="#ff8a1f" stroke="#111" strokeWidth={6} /><path d="M2 -104 Q-30 -170 6 -190 Q30 -150 2 -104" fill="#ffcf3f" stroke="#111" strokeWidth={6} /></g>; })()}
     {/* head */}
@@ -66,6 +77,10 @@ export const Stick2D: React.FC<{ x: number; y: number; s?: number; pose: Pose2D;
       <path d="M-170 10 Q-120 -26 0 -18 Q120 -26 170 10 Q150 34 0 26 Q-150 34 -170 10 Z" fill="#a8672f" stroke="#111" strokeWidth={11} strokeLinejoin="round" />
       <path d="M-82 -8 Q-90 -120 -30 -118 Q0 -96 30 -118 Q90 -120 82 -8 Z" fill="#c8873e" stroke="#111" strokeWidth={11} strokeLinejoin="round" />
       <path d="M-80 -24 Q0 -12 80 -24 L82 -8 Q0 4 -82 -8 Z" fill="#5a3214" stroke="#111" strokeWidth={6} /></g>}
+    {outfit === "explorer" && <g transform={`translate(${hatTip * 10} ${HEAD - 50 - hatTip * 40}) rotate(${-4 - hatTip * 14})`}>
+      <path d="M-150 14 Q-110 -14 0 -10 Q110 -14 150 14 Q120 34 0 30 Q-120 34 -150 14 Z" fill="#d9c58f" stroke="#111" strokeWidth={10} strokeLinejoin="round" />
+      <path d="M-92 -2 Q-96 -112 0 -116 Q96 -112 92 -2 Z" fill="#e8dcb0" stroke="#111" strokeWidth={10} strokeLinejoin="round" />
+      <path d="M-90 -20 Q0 -8 90 -20 L92 -2 Q0 8 -92 -2 Z" fill="#6b3f1f" stroke="#111" strokeWidth={5} /><circle cx={0} cy={-114} r={10} fill="#d9c58f" stroke="#111" strokeWidth={5} /></g>}
     {outfit === "dash" && <><path d={`M-92 ${HEAD - 10} Q-96 ${HEAD - 100} 0 ${HEAD - 102} Q96 ${HEAD - 100} 92 ${HEAD - 10}`} fill="none" stroke="#111" strokeWidth={14} />
       <rect x={-112} y={HEAD - 40} width={36} height={78} rx={16} fill="#ff4fb3" stroke="#111" strokeWidth={9} /><rect x={76} y={HEAD - 40} width={36} height={78} rx={16} fill="#ff4fb3" stroke="#111" strokeWidth={9} /></>}
     {outfit === "stan" && <><path d={`M-82 ${HEAD - 40} Q0 ${HEAD - 70} 82 ${HEAD - 40}`} stroke={col} strokeWidth={24} fill="none" /><path d={`M78 ${HEAD - 44} L128 ${HEAD - 70} M78 ${HEAD - 40} L124 ${HEAD - 18}`} stroke={col} strokeWidth={14} strokeLinecap="round" />
