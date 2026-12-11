@@ -1,0 +1,108 @@
+{
+ "chapters": [
+  {
+   "id": "hook",
+   "title": "H",
+   "start": 0.25,
+   "voice": "am_fenrir",
+   "end": 5.547
+  },
+  {
+   "id": "c1a",
+   "title": "C1",
+   "start": 5.897,
+   "voice": "am_fenrir",
+   "end": 8.285
+  },
+  {
+   "id": "quote",
+   "title": "Q",
+   "start": 8.405,
+   "voice": "am_michael",
+   "end": 10.595
+  },
+  {
+   "id": "c1b",
+   "title": "C1b",
+   "start": 10.895,
+   "voice": "am_fenrir",
+   "end": 24.304
+  },
+  {
+   "id": "c2",
+   "title": "C2",
+   "start": 24.654,
+   "voice": "am_fenrir",
+   "end": 37.743
+  },
+  {
+   "id": "c3",
+   "title": "C3",
+   "start": 38.093,
+   "voice": "am_fenrir",
+   "end": 48.956
+  },
+  {
+   "id": "end",
+   "title": "E",
+   "start": 49.306,
+   "voice": "am_fenrir",
+   "end": 53.316
+  }
+ ],
+ "segments": [
+  {
+   "id": "hook",
+   "start": 0.25,
+   "end": 5.497,
+   "text": "This week, AI went looking for one thing. And found three others. One got locked in a vault.",
+   "voice": "am_fenrir"
+  },
+  {
+   "id": "c1a",
+   "start": 5.897,
+   "end": 8.235,
+   "text": "Case one. A student asked Claude:",
+   "voice": "am_fenrir"
+  },
+  {
+   "id": "quote",
+   "start": 8.405,
+   "end": 10.545,
+   "text": "\"Please find Planet Nine.\"",
+   "voice": "am_michael"
+  },
+  {
+   "id": "c1b",
+   "start": 10.895,
+   "end": 24.254,
+   "text": "It searched NASA telescope images. No Planet Nine. But in under five hours, a moving dot. A possible dwarf planet, up to nine hundred kilometres wide. The twist? MIT had spotted it too. Now he's a co-author.",
+   "voice": "am_fenrir"
+  },
+  {
+   "id": "c2",
+   "start": 24.654,
+   "end": 37.693,
+   "text": "Case two. OpenAI and Anthropic tested secret new models. They found weak spots in the math that protects the internet. Which locks? Nobody's saying. The findings are locked away. No immediate threat, they say.",
+   "voice": "am_fenrir"
+  },
+  {
+   "id": "c3",
+   "start": 38.093,
+   "end": 48.906,
+   "text": "Case three. Four thousand people scanned. Thirteen had kidney cancer. AI found all thirteen. Even one the first screening missed. Most early kidney cancers have no symptoms.",
+   "voice": "am_fenrir"
+  },
+  {
+   "id": "end",
+   "start": 49.306,
+   "end": 53.266,
+   "text": "A planet, a padlock, and thirteen patients. Facts first, partner.",
+   "voice": "am_fenrir"
+  }
+ ],
+ "total": 53.316,
+ "voice": "bm_george",
+ "tts": "kokoro-v1.0 (Apache-2.0)",
+ "tail": 0.6
+}

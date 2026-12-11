@@ -23,7 +23,7 @@ const Face: React.FC<{ mood: Mood2D; look?: number; open?: number }> = ({ mood, 
 </g>;
 
 /** 2D stickman with outfit layers. Origin = feet centre; ~640 px tall at scale 1. */
-export const Stick2D: React.FC<{ x: number; y: number; s?: number; pose: Pose2D; mood: Mood2D; outfit: "sheriff" | "dash" | "stan" | "explorer"; look?: number; flip?: boolean; open?: number; hatTip?: number; fl?: number }> = ({ x, y, s = 1, pose, mood, outfit, look = 0, flip, open = 0, hatTip = 0, fl = 0 }) => {
+export const Stick2D: React.FC<{ x: number; y: number; s?: number; pose: Pose2D; mood: Mood2D; outfit: "sheriff" | "dash" | "stan" | "explorer" | "astro" | "guard" | "doctor"; look?: number; flip?: boolean; open?: number; hatTip?: number; fl?: number }> = ({ x, y, s = 1, pose, mood, outfit, look = 0, flip, open = 0, hatTip = 0, fl = 0 }) => {
   const HEAD = -540, NECK = -455, SH = -420, HIP = -230;
   const lean = pose.lean ?? 0;
   const aL = limbPath(-6, SH, pose.armL, 120, 115), aR = limbPath(6, SH, pose.armR, 120, 115);
@@ -33,11 +33,12 @@ export const Stick2D: React.FC<{ x: number; y: number; s?: number; pose: Pose2D;
   return <g transform={`translate(${x} ${y}) scale(${flip ? -s : s} ${s}) rotate(${lean} 0 ${HIP})`}>
     <ellipse cx={0} cy={6} rx={150} ry={22} fill="rgba(0,0,0,0.25)" />
     {/* back layers */}
+    {outfit === "astro" && <rect x={-96} y={-440} width={70} height={190} rx={20} fill="#9aa3b5" stroke="#111" strokeWidth={9} />}
     {outfit === "dash" && <rect x={-70} y={-430} width={90} height={150} rx={26} fill="#ff4fb3" stroke="#111" strokeWidth={10} transform="rotate(-8)" />}
     {outfit === "stan" && <><rect x={-80} y={-440} width={100} height={170} rx={22} fill="#5c7a3a" stroke="#111" strokeWidth={10} /><rect x={-70} y={-330} width={80} height={40} rx={10} fill="#3f5a28" stroke="#111" strokeWidth={8} /></>}
     {/* legs */}
     <path d={lL.d} {...ink} /><path d={lR.d} {...ink} />
-    {(outfit === "sheriff" || outfit === "explorer") && [lL.end, lR.end].map(([ex, ey], i) => <path key={i} d={`M${ex - 26} ${ey - 50} L${ex - 22} ${ey + 6} L${ex + 46} ${ey + 6} Q${ex + 46} ${ey - 16} ${ex + 18} ${ey - 20} L${ex + 18} ${ey - 50} Z`} fill="#6b3f1f" stroke="#111" strokeWidth={9} strokeLinejoin="round" />)}
+    {["sheriff", "explorer", "astro", "guard", "doctor"].includes(outfit) && [lL.end, lR.end].map(([ex, ey], i) => <path key={i} d={`M${ex - 26} ${ey - 50} L${ex - 22} ${ey + 6} L${ex + 46} ${ey + 6} Q${ex + 46} ${ey - 16} ${ex + 18} ${ey - 20} L${ex + 18} ${ey - 50} Z`} fill={outfit === "astro" ? "#e8ecf4" : outfit === "guard" ? "#222" : "#6b3f1f"} stroke="#111" strokeWidth={9} strokeLinejoin="round" />)}
     {outfit === "dash" && [lL.end, lR.end].map(([ex, ey], i) => <path key={i} d={`M${ex - 28} ${ey - 26} Q${ex - 30} ${ey + 8} ${ex - 10} ${ey + 8} L${ex + 50} ${ey + 8} Q${ex + 54} ${ey - 14} ${ex + 20} ${ey - 26} Z`} fill="#fff" stroke="#111" strokeWidth={9} strokeLinejoin="round" />)}
     {outfit === "stan" && [lL.end, lR.end].map(([ex, ey], i) => <path key={i} d={`M${ex - 24} ${ey - 30} L${ex - 24} ${ey + 8} L${ex + 44} ${ey + 8} Q${ex + 44} ${ey - 14} ${ex + 16} ${ey - 30} Z`} fill="#4a3a2a" stroke="#111" strokeWidth={9} strokeLinejoin="round" />)}
     {/* torso */}
@@ -55,6 +56,18 @@ export const Stick2D: React.FC<{ x: number; y: number; s?: number; pose: Pose2D;
       <rect x={-58} y={HIP - 6} width={116} height={22} fill="#4a2b14" stroke="#111" strokeWidth={6} />
       <g transform={`translate(-34 ${SH + 64}) scale(0.8)`}><path d="M0 -30 L9 -9 L31 -9 L13 4 L20 26 L0 13 L-20 26 L-13 4 L-31 -9 L-9 -9 Z" fill="#f2c14e" stroke="#111" strokeWidth={5} /><text x={0} y={8} textAnchor="middle" fontFamily="Space Grotesk" fontWeight={700} fontSize={16}>AI</text></g>
       <path d={`M-40 ${NECK - 6} L40 ${NECK - 6} L0 ${NECK + 40} Z`} fill="#2f7a3a" stroke="#111" strokeWidth={8} strokeLinejoin="round" /></>}
+    {outfit === "astro" && <><path d={`M-70 ${SH - 14} Q0 ${SH - 34} 70 ${SH - 14} L64 ${HIP + 22} L-64 ${HIP + 22} Z`} fill="#eef1f7" stroke="#111" strokeWidth={10} strokeLinejoin="round" />
+      <rect x={-34} y={SH + 40} width={68} height={50} rx={8} fill="#cfd6e4" stroke="#111" strokeWidth={6} /><circle cx={-16} cy={SH + 65} r={7} fill="#ff4f6d" /><circle cx={4} cy={SH + 65} r={7} fill="#3ff0e0" /><circle cx={22} cy={SH + 65} r={7} fill="#f2c14e" />
+      <g transform={`translate(-40 ${SH + 20}) scale(0.6)`}><path d="M0 -30 L9 -9 L31 -9 L13 4 L20 26 L0 13 L-20 26 L-13 4 L-31 -9 L-9 -9 Z" fill="#f2c14e" stroke="#111" strokeWidth={5} /><text x={0} y={8} textAnchor="middle" fontFamily="Space Grotesk" fontWeight={700} fontSize={16}>AI</text></g><rect x={-62} y={HIP - 4} width={124} height={20} fill="#9aa3b5" stroke="#111" strokeWidth={6} /></>}
+    {outfit === "guard" && <><path d={`M-64 ${SH - 6} L64 ${SH - 6} L58 ${HIP + 14} L-58 ${HIP + 14} Z`} fill="#2c3e66" stroke="#111" strokeWidth={10} strokeLinejoin="round" />
+      <path d={`M0 ${SH - 6} L0 ${HIP + 14}`} stroke="#111" strokeWidth={5} /><rect x={20} y={SH + 30} width={34} height={14} fill="#c9a227" stroke="#111" strokeWidth={4} />
+      <g transform={`translate(-34 ${SH + 58}) scale(0.8)`}><path d="M0 -30 L9 -9 L31 -9 L13 4 L20 26 L0 13 L-20 26 L-13 4 L-31 -9 L-9 -9 Z" fill="#f2c14e" stroke="#111" strokeWidth={5} /><text x={0} y={8} textAnchor="middle" fontFamily="Space Grotesk" fontWeight={700} fontSize={16}>AI</text></g><rect x={-58} y={HIP - 6} width={116} height={22} fill="#111" /><rect x={-12} y={HIP - 8} width={24} height={26} fill="#c9a227" stroke="#111" strokeWidth={4} />
+      <path d={`M-30 ${NECK - 4} L0 ${NECK + 30} L30 ${NECK - 4}`} fill="#dfe6f5" stroke="#111" strokeWidth={6} /></>}
+    {outfit === "doctor" && <><path d={`M-68 ${SH - 6} L68 ${SH - 6} L74 ${HIP + 70} L-74 ${HIP + 70} Z`} fill="#fbfbfb" stroke="#111" strokeWidth={10} strokeLinejoin="round" />
+      <path d={`M-22 ${SH - 6} L0 ${SH + 70} L22 ${SH - 6}`} fill="#7fc8a9" stroke="#111" strokeWidth={6} strokeLinejoin="round" /><path d={`M0 ${SH + 70} L0 ${HIP + 70}`} stroke="#111" strokeWidth={5} />
+      <path d={`M-34 ${NECK + 6} Q-46 ${SH + 90} -6 ${SH + 110} Q30 ${SH + 120} 34 ${NECK + 6}`} stroke="#333" strokeWidth={7} fill="none" /><circle cx={-6} cy={SH + 112} r={13} fill="#aab" stroke="#111" strokeWidth={5} />
+      <rect x={20} y={SH + 40} width={36} height={44} fill="#fff" stroke="#111" strokeWidth={5} /><rect x={30} y={SH + 30} width={6} height={30} fill="#3a6df0" />
+      <g transform={`translate(-38 ${SH + 140}) scale(0.7)`}><path d="M0 -30 L9 -9 L31 -9 L13 4 L20 26 L0 13 L-20 26 L-13 4 L-31 -9 L-9 -9 Z" fill="#f2c14e" stroke="#111" strokeWidth={5} /><text x={0} y={8} textAnchor="middle" fontFamily="Space Grotesk" fontWeight={700} fontSize={16}>AI</text></g></>}
     {outfit === "dash" && <><path d={`M-70 ${SH - 10} Q0 ${SH - 40} 70 ${SH - 10} L62 ${HIP + 20} L-62 ${HIP + 20} Z`} fill="#28d7f0" stroke="#111" strokeWidth={10} strokeLinejoin="round" />
       <path d={`M-40 ${HIP - 60} L40 ${HIP - 60} L34 ${HIP - 10} L-34 ${HIP - 10} Z`} fill="#1bb3cc" stroke="#111" strokeWidth={6} />
       <text x={0} y={SH + 70} textAnchor="middle" fontFamily="Fredoka" fontWeight={700} fontSize={44} fill="#111">AI</text></>}
@@ -67,6 +80,7 @@ export const Stick2D: React.FC<{ x: number; y: number; s?: number; pose: Pose2D;
     {outfit === "explorer" && (() => { const [ex, ey] = aR.end; const k = Math.sin(fl * 0.9) * 0.15 + Math.sin(fl * 2.3) * 0.1; return <g transform={`translate(${ex} ${ey}) rotate(-10)`}>
       <circle cx={0} cy={-150} r={110} fill="#ffb347" opacity={0.18} /><rect x={-10} y={-90} width={20} height={120} rx={6} fill="#6b3f1f" stroke="#111" strokeWidth={6} /><rect x={-16} y={-100} width={32} height={22} fill="#8a6a3a" stroke="#111" strokeWidth={5} />
       <path d={`M-26 -100 Q-34 ${-150 - k * 40} 0 ${-190 - k * 30} Q34 ${-150 + k * 40} 26 -100 Z`} fill="#ff8a1f" stroke="#111" strokeWidth={5} /><path d={`M-12 -102 Q-12 ${-136 + k * 20} 0 ${-156 - k * 20} Q12 -136 12 -102 Z`} fill="#ffe066" /></g>; })()}
+    {outfit === "guard" && (() => { const [ex, ey] = aR.end; return <g transform={`translate(${ex} ${ey}) rotate(-70)`}><path d="M0 -40 L-70 -420 L70 -420 Z" fill="#fff6c2" opacity={0.18} /><rect x={-14} y={-46} width={28} height={70} rx={6} fill="#333" stroke="#111" strokeWidth={5} /><rect x={-20} y={-56} width={40} height={16} rx={4} fill="#ffe680" stroke="#111" strokeWidth={5} /></g>; })()}
     {outfit === "dash" && (() => { const [ex, ey] = aR.end; return <g transform={`translate(${ex} ${ey - 6}) rotate(10)`}><rect x={-26} y={-80} width={56} height={96} rx={10} fill="#111" /><rect x={-20} y={-72} width={44} height={70} rx={6} fill="#7a5cff" /><path d="M-10 -40 L10 -40" stroke="#fff" strokeWidth={5} /></g>; })()}
     {outfit === "stan" && (() => { const [ex, ey] = aR.end; return <g transform={`translate(${ex} ${ey}) rotate(-20)`}><rect x={-8} y={-110} width={16} height={130} rx={6} fill="#8a5a2b" stroke="#111" strokeWidth={6} /><path d="M-6 -110 L-46 -150 L-20 -96 Z" fill="#ff8a1f" stroke="#111" strokeWidth={6} /><path d="M2 -104 Q-30 -170 6 -190 Q30 -150 2 -104" fill="#ffcf3f" stroke="#111" strokeWidth={6} /></g>; })()}
     {/* head */}
@@ -81,6 +95,10 @@ export const Stick2D: React.FC<{ x: number; y: number; s?: number; pose: Pose2D;
       <path d="M-150 14 Q-110 -14 0 -10 Q110 -14 150 14 Q120 34 0 30 Q-120 34 -150 14 Z" fill="#d9c58f" stroke="#111" strokeWidth={10} strokeLinejoin="round" />
       <path d="M-92 -2 Q-96 -112 0 -116 Q96 -112 92 -2 Z" fill="#e8dcb0" stroke="#111" strokeWidth={10} strokeLinejoin="round" />
       <path d="M-90 -20 Q0 -8 90 -20 L92 -2 Q0 8 -92 -2 Z" fill="#6b3f1f" stroke="#111" strokeWidth={5} /><circle cx={0} cy={-114} r={10} fill="#d9c58f" stroke="#111" strokeWidth={5} /></g>}
+    {outfit === "astro" && <><circle cx={0} cy={HEAD + 6} r={124} fill="#bfe9ff" fillOpacity={0.22} stroke="#111" strokeWidth={10} /><path d={`M-80 ${HEAD - 60} Q-60 ${HEAD - 100} -20 ${HEAD - 108}`} stroke="#fff" strokeWidth={14} strokeLinecap="round" opacity={0.7} fill="none" />
+      <path d={`M60 ${HEAD - 104} L90 ${HEAD - 170}`} stroke="#111" strokeWidth={6} /><circle cx={92} cy={HEAD - 176} r={12} fill="#ff4f6d" stroke="#111" strokeWidth={5} /><path d={`M-110 ${HEAD + 110} Q0 ${HEAD + 150} 110 ${HEAD + 110}`} stroke="#9aa3b5" strokeWidth={22} fill="none" strokeLinecap="round" /></>}
+    {outfit === "guard" && <g transform={`translate(0 ${HEAD - 58}) rotate(-4)`}><path d="M-92 4 Q-96 -70 0 -74 Q96 -70 92 4 Z" fill="#2c3e66" stroke="#111" strokeWidth={10} /><path d="M-20 4 Q60 -6 130 24 Q60 34 -20 20 Z" fill="#111" /><rect x={-92} y={-10} width={184} height={16} fill="#111" /><g transform="translate(0 -40) scale(0.55)"><path d="M0 -30 L9 -9 L31 -9 L13 4 L20 26 L0 13 L-20 26 L-13 4 L-31 -9 L-9 -9 Z" fill="#f2c14e" stroke="#111" strokeWidth={5} /><text x={0} y={8} textAnchor="middle" fontFamily="Space Grotesk" fontWeight={700} fontSize={16}>AI</text></g></g>}
+    {outfit === "doctor" && <g transform={`translate(0 ${HEAD - 50})`}><path d="M-84 0 Q0 -26 84 0" stroke="#333" strokeWidth={10} fill="none" /><circle cx={-30} cy={-14} r={26} fill="#dfe8f0" stroke="#111" strokeWidth={6} /><circle cx={-30} cy={-14} r={9} fill="#fff" /></g>}
     {outfit === "dash" && <><path d={`M-92 ${HEAD - 10} Q-96 ${HEAD - 100} 0 ${HEAD - 102} Q96 ${HEAD - 100} 92 ${HEAD - 10}`} fill="none" stroke="#111" strokeWidth={14} />
       <rect x={-112} y={HEAD - 40} width={36} height={78} rx={16} fill="#ff4fb3" stroke="#111" strokeWidth={9} /><rect x={76} y={HEAD - 40} width={36} height={78} rx={16} fill="#ff4fb3" stroke="#111" strokeWidth={9} /></>}
     {outfit === "stan" && <><path d={`M-82 ${HEAD - 40} Q0 ${HEAD - 70} 82 ${HEAD - 40}`} stroke={col} strokeWidth={24} fill="none" /><path d={`M78 ${HEAD - 44} L128 ${HEAD - 70} M78 ${HEAD - 40} L124 ${HEAD - 18}`} stroke={col} strokeWidth={14} strokeLinecap="round" />

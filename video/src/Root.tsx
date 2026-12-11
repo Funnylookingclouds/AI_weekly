@@ -29,6 +29,7 @@ import { ConceptSheriff, ConceptDash, ConceptStan } from "./characters/Concepts"
 import { FactKidney, FactRoblox, FactSecurity, FactMath, FactRobloxTalk, ROBLOX2_DURATION, KIDNEY_DURATION, ROBLOX_DURATION, SECURITY_DURATION, MATH_DURATION } from "./facts/Facts";
 import { SheriffEp1, SHERIFF1_DURATION } from "./characters/SheriffEp1";
 import { SheriffEp2, SHERIFF2_DURATION } from "./characters/SheriffEp2";
+import { SheriffEp3, SHERIFF3_DURATION } from "./characters/SheriffEp3";
 import { Car3DTest, DURATION_3D } from "./pagesand/car3d/Car3DTest";
 import { StickTest, STICK_DURATION } from "./pagesand/car3d/StickTest";
 import { StickyPilot, STICKY_PILOT_DURATION } from "./pagesand/sticky/StickyPilot";
@@ -61,6 +62,7 @@ export const Root: React.FC = () => (
     <Composition id="FactRobloxTalk" component={FactRobloxTalk} durationInFrames={ROBLOX2_DURATION} fps={60} width={1080} height={1920} />
     <Composition id="SheriffEp1" component={SheriffEp1} durationInFrames={SHERIFF1_DURATION} fps={60} width={1080} height={1920} />
     <Composition id="SheriffEp2" component={SheriffEp2} durationInFrames={SHERIFF2_DURATION} fps={60} width={1080} height={1920} />
+    <Composition id="SheriffEp3" component={SheriffEp3} durationInFrames={SHERIFF3_DURATION} fps={60} width={1080} height={1920} />
     <Still id="StickClubStyleA" component={StickClubStyle} width={1080} height={1920} defaultProps={{ variant: 0 }} />
     <Still id="StickClubStyleB" component={StickClubStyle} width={1080} height={1920} defaultProps={{ variant: 1 }} />
     <Still id="PagesandStickyThumbA" component={StickyThumbA} width={1280} height={720} />

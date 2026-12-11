@@ -38,6 +38,7 @@ Alla färdiga videor (Studio v3 / Comedy Club, poster-intro + outro med jingel).
 |---|---|---|---|---|
 | 1 | [sheriff_1_wanted-math-proof.mp4](sheriff_1_wanted-math-proof.mp4) | WANTED: One Unverified AI Math Proof 🤠 | Ny serie: Sheriff Byte (röst Kokoro am_fenrir) sätter upp en WANTED-affisch för OpenAI:s 4D-sfär-påstående: CLAIM-stämpel, sfärer → ∞, 177 sidor på en kärra, NOT VERIFIED, belöning "1 brave mathematician", loop. | ~15 s |
 | 2 | [sheriff_2_not-so-lost-temple.mp4](sheriff_2_not-so-lost-temple.mp4) | 48 AI Agents Found a "Lost" Maya Site… Or Did They? 🗿 | Äventyrsavsnitt: sheriffen i tropikhjälm flyr en stenkula i ett tempel, 48 AI-drönare, 72 h, lidar-scan avslöjar templet, "FOUND!" – sen BONK: en studie från 2025 hade redan kartlagt platsen. Fotnot-twist, loop tillbaka till jakten. | ~14 s |
+| 3 | [sheriff_3_case-files-wk50.mp4](sheriff_3_case-files-wk50.mp4) | AI Went Looking for 1 Thing – and Found 3 Others 🤯 | 58-s-utmaningen: tre fall (dvärgplanet via Claude + TESS, OpenAI/Anthropic-kryptosvagheter, RADAR 13/13) som en obruten zoom-resa: stjärnprick → valv → röntgenring → fallkort → loop. Kostymbyten (astronaut/vakt/läkare), CASE-mätare, egen 3-aktsmusik + foley. | ~54 s |
 
 Övrigt: special 7 = [special_7_ai-wont-replace-you.mp4](special_7_ai-wont-replace-you.mp4) – musikpilot "AI Won't Replace You" (neon-trappa, 23 s).
 
