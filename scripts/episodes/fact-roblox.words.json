@@ -1,0 +1,234 @@
+[
+ {
+  "word": "Type",
+  "display": "Type",
+  "start": 0.28,
+  "end": 0.582,
+  "segment": "r1",
+  "keyword": false
+ },
+ {
+  "word": "one",
+  "display": "one",
+  "start": 0.582,
+  "end": 0.808,
+  "segment": "r1",
+  "keyword": true
+ },
+ {
+  "word": "sentence",
+  "display": "sentence.",
+  "start": 0.808,
+  "end": 1.337,
+  "segment": "r1",
+  "keyword": true
+ },
+ {
+  "word": "Get",
+  "display": "Get",
+  "start": 1.78,
+  "end": 1.95,
+  "segment": "r1",
+  "keyword": false
+ },
+ {
+  "word": "a",
+  "display": "a",
+  "start": 1.95,
+  "end": 2.063,
+  "segment": "r1",
+  "keyword": false
+ },
+ {
+  "word": "playable",
+  "display": "playable",
+  "start": 2.063,
+  "end": 2.515,
+  "segment": "r1",
+  "keyword": true
+ },
+ {
+  "word": "game",
+  "display": "game.",
+  "start": 2.515,
+  "end": 2.741,
+  "segment": "r1",
+  "keyword": true
+ },
+ {
+  "word": "Roblox",
+  "display": "Roblox",
+  "start": 3.411,
+  "end": 3.833,
+  "segment": "r2",
+  "keyword": false
+ },
+ {
+  "word": "just",
+  "display": "just",
+  "start": 3.833,
+  "end": 4.255,
+  "segment": "r2",
+  "keyword": false
+ },
+ {
+  "word": "launched",
+  "display": "launched",
+  "start": 4.255,
+  "end": 4.761,
+  "segment": "r2",
+  "keyword": false
+ },
+ {
+  "word": "its",
+  "display": "its",
+  "start": 4.761,
+  "end": 5.015,
+  "segment": "r2",
+  "keyword": false
+ },
+ {
+  "word": "AI",
+  "display": "AI",
+  "start": 5.015,
+  "end": 5.352,
+  "segment": "r2",
+  "keyword": false
+ },
+ {
+  "word": "game",
+  "display": "game",
+  "start": 5.352,
+  "end": 5.69,
+  "segment": "r2",
+  "keyword": true
+ },
+ {
+  "word": "builder",
+  "display": "builder",
+  "start": 5.69,
+  "end": 6.112,
+  "segment": "r2",
+  "keyword": false
+ },
+ {
+  "word": "in",
+  "display": "in",
+  "start": 6.112,
+  "end": 6.28,
+  "segment": "r2",
+  "keyword": false
+ },
+ {
+  "word": "the",
+  "display": "the",
+  "start": 6.28,
+  "end": 6.449,
+  "segment": "r2",
+  "keyword": false
+ },
+ {
+  "word": "US",
+  "display": "US.",
+  "start": 6.449,
+  "end": 6.787,
+  "segment": "r2",
+  "keyword": true
+ },
+ {
+  "word": "Zombie",
+  "display": "\"Zombie",
+  "start": 7.24,
+  "end": 7.641,
+  "segment": "r3",
+  "keyword": true
+ },
+ {
+  "word": "dodgeball",
+  "display": "dodgeball",
+  "start": 7.641,
+  "end": 8.244,
+  "segment": "r3",
+  "keyword": false
+ },
+ {
+  "word": "on",
+  "display": "on",
+  "start": 8.244,
+  "end": 8.445,
+  "segment": "r3",
+  "keyword": false
+ },
+ {
+  "word": "the",
+  "display": "the",
+  "start": 8.445,
+  "end": 8.646,
+  "segment": "r3",
+  "keyword": false
+ },
+ {
+  "word": "moon",
+  "display": "moon.\"",
+  "start": 8.646,
+  "end": 8.947,
+  "segment": "r3",
+  "keyword": true
+ },
+ {
+  "word": "Done",
+  "display": "Done.",
+  "start": 8.947,
+  "end": 9.248,
+  "segment": "r3",
+  "keyword": true
+ },
+ {
+  "word": "No",
+  "display": "No",
+  "start": 9.764,
+  "end": 9.98,
+  "segment": "r3",
+  "keyword": false
+ },
+ {
+  "word": "coding",
+  "display": "coding.",
+  "start": 9.98,
+  "end": 10.411,
+  "segment": "r3",
+  "keyword": true
+ },
+ {
+  "word": "What",
+  "display": "What",
+  "start": 11.008,
+  "end": 11.206,
+  "segment": "r4",
+  "keyword": false
+ },
+ {
+  "word": "would",
+  "display": "would",
+  "start": 11.206,
+  "end": 11.405,
+  "segment": "r4",
+  "keyword": false
+ },
+ {
+  "word": "you",
+  "display": "you",
+  "start": 11.405,
+  "end": 11.538,
+  "segment": "r4",
+  "keyword": false
+ },
+ {
+  "word": "build",
+  "display": "build?",
+  "start": 11.538,
+  "end": 11.803,
+  "segment": "r4",
+  "keyword": true
+ }
+]

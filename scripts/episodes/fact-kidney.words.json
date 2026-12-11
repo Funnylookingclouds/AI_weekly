@@ -1,0 +1,274 @@
+[
+ {
+  "word": "This",
+  "display": "This",
+  "start": 0.301,
+  "end": 0.544,
+  "segment": "k1",
+  "keyword": false
+ },
+ {
+  "word": "AI",
+  "display": "AI",
+  "start": 0.544,
+  "end": 0.867,
+  "segment": "k1",
+  "keyword": true
+ },
+ {
+  "word": "checked",
+  "display": "checked",
+  "start": 0.867,
+  "end": 1.271,
+  "segment": "k1",
+  "keyword": false
+ },
+ {
+  "word": "four",
+  "display": "four",
+  "start": 1.271,
+  "end": 1.513,
+  "segment": "k1",
+  "keyword": true
+ },
+ {
+  "word": "thousand",
+  "display": "thousand",
+  "start": 1.513,
+  "end": 2.079,
+  "segment": "k1",
+  "keyword": true
+ },
+ {
+  "word": "people",
+  "display": "people",
+  "start": 2.079,
+  "end": 2.482,
+  "segment": "k1",
+  "keyword": false
+ },
+ {
+  "word": "for",
+  "display": "for",
+  "start": 2.482,
+  "end": 2.725,
+  "segment": "k1",
+  "keyword": false
+ },
+ {
+  "word": "kidney",
+  "display": "kidney",
+  "start": 2.725,
+  "end": 3.129,
+  "segment": "k1",
+  "keyword": true
+ },
+ {
+  "word": "cancer",
+  "display": "cancer.",
+  "start": 3.129,
+  "end": 3.533,
+  "segment": "k1",
+  "keyword": true
+ },
+ {
+  "word": "Thirteen",
+  "display": "Thirteen",
+  "start": 4.072,
+  "end": 4.465,
+  "segment": "k2",
+  "keyword": true
+ },
+ {
+  "word": "had",
+  "display": "had",
+  "start": 4.465,
+  "end": 4.701,
+  "segment": "k2",
+  "keyword": false
+ },
+ {
+  "word": "it",
+  "display": "it.",
+  "start": 4.701,
+  "end": 4.859,
+  "segment": "k2",
+  "keyword": false
+ },
+ {
+  "word": "It",
+  "display": "It",
+  "start": 5.549,
+  "end": 5.733,
+  "segment": "k3",
+  "keyword": false
+ },
+ {
+  "word": "found",
+  "display": "found...",
+  "start": 5.733,
+  "end": 6.193,
+  "segment": "k3",
+  "keyword": false
+ },
+ {
+  "word": "all",
+  "display": "all",
+  "start": 6.193,
+  "end": 6.377,
+  "segment": "k3",
+  "keyword": true
+ },
+ {
+  "word": "thirteen",
+  "display": "thirteen.",
+  "start": 6.377,
+  "end": 6.837,
+  "segment": "k3",
+  "keyword": true
+ },
+ {
+  "word": "Even",
+  "display": "Even",
+  "start": 7.551,
+  "end": 7.799,
+  "segment": "k4",
+  "keyword": false
+ },
+ {
+  "word": "one",
+  "display": "one",
+  "start": 7.799,
+  "end": 7.985,
+  "segment": "k4",
+  "keyword": false
+ },
+ {
+  "word": "the",
+  "display": "the",
+  "start": 7.985,
+  "end": 8.109,
+  "segment": "k4",
+  "keyword": false
+ },
+ {
+  "word": "screening",
+  "display": "screening",
+  "start": 8.109,
+  "end": 8.544,
+  "segment": "k4",
+  "keyword": false
+ },
+ {
+  "word": "missed",
+  "display": "missed.",
+  "start": 8.544,
+  "end": 8.792,
+  "segment": "k4",
+  "keyword": true
+ },
+ {
+  "word": "Most",
+  "display": "Most",
+  "start": 9.24,
+  "end": 9.56,
+  "segment": "k5",
+  "keyword": false
+ },
+ {
+  "word": "early",
+  "display": "early",
+  "start": 9.56,
+  "end": 9.752,
+  "segment": "k5",
+  "keyword": false
+ },
+ {
+  "word": "kidney",
+  "display": "kidney",
+  "start": 9.752,
+  "end": 10.073,
+  "segment": "k5",
+  "keyword": true
+ },
+ {
+  "word": "cancers",
+  "display": "cancers",
+  "start": 10.073,
+  "end": 10.457,
+  "segment": "k5",
+  "keyword": false
+ },
+ {
+  "word": "have",
+  "display": "have",
+  "start": 10.457,
+  "end": 10.649,
+  "segment": "k5",
+  "keyword": false
+ },
+ {
+  "word": "no",
+  "display": "no",
+  "start": 10.649,
+  "end": 10.842,
+  "segment": "k5",
+  "keyword": false
+ },
+ {
+  "word": "symptoms",
+  "display": "symptoms.",
+  "start": 10.842,
+  "end": 11.354,
+  "segment": "k5",
+  "keyword": true
+ },
+ {
+  "word": "AI",
+  "display": "AI",
+  "start": 11.884,
+  "end": 12.157,
+  "segment": "k5",
+  "keyword": true
+ },
+ {
+  "word": "could",
+  "display": "could",
+  "start": 12.157,
+  "end": 12.362,
+  "segment": "k5",
+  "keyword": false
+ },
+ {
+  "word": "catch",
+  "display": "catch",
+  "start": 12.362,
+  "end": 12.635,
+  "segment": "k5",
+  "keyword": false
+ },
+ {
+  "word": "yours",
+  "display": "yours",
+  "start": 12.635,
+  "end": 12.908,
+  "segment": "k5",
+  "keyword": false
+ },
+ {
+  "word": "in",
+  "display": "in",
+  "start": 12.908,
+  "end": 13.045,
+  "segment": "k5",
+  "keyword": false
+ },
+ {
+  "word": "time",
+  "display": "time.",
+  "start": 13.045,
+  "end": 13.318,
+  "segment": "k5",
+  "keyword": true
+ }
+]

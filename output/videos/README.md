@@ -22,6 +22,15 @@ Alla färdiga videor (Studio v3 / Comedy Club, poster-intro + outro med jingel).
 | 16 | [joke_5_ai-at-school.mp4](joke_5_ai-at-school.mp4) | Did an AI Write This Essay? 😂🎓 | AI-skämt #5, 3 skämt om skolan (uppsatsen säger emot, träningsdata, "step by step" i 40 sidor) – Pixel: "Error 404". | 43.3 s |
 | 17 | [joke_6_robots.mp4](joke_6_robots.mp4) | Why Do Robots Never Get Scared? 🤖😂 | AI-skämt #6, 3 robotskämt (laddar batterierna, nerver av stål, eggs.exe) – nervösa Chip heckar. | 39.1 s |
 
+## Fact Shorts (≤ 15 s, one fact, loop – formula from channel analytics Dec 2026)
+
+| # | Fil | Titel (YouTube) | Kort beskrivning | Längd |
+|---|---|---|---|---|
+| 1 | [fact_1_kidney-cancer-13-of-13.mp4](fact_1_kidney-cancer-13-of-13.mp4) | AI Checked 4,000 People for Cancer. It Found All 13. 🤯 | Vecka 50: Cambridges RADAR hittade alla 13 njurcancerfall bland ~4 000 screenade (Nature Health), även ett som screeningen missade. Räknare, 4 000 figurer, loop. | ~14 s |
+| 2 | [fact_2_roblox-ai-game-builder.mp4](fact_2_roblox-ai-game-builder.mp4) | Type 1 Sentence, Get a Playable Game 🎮🤯 | Vecka 50: Roblox Build (text → spel) lanseras i USA. Promptruta skriver, spelvärlden byggs, "DONE ✓", loop. | ~12.5 s |
+
+Övrigt: special 7 = [special_7_ai-wont-replace-you.mp4](special_7_ai-wont-replace-you.mp4) – musikpilot "AI Won't Replace You" (neon-trappa, 23 s).
+
 ## AI Bounce Docs (16:9, via GitHub Releases)
 
 | # | Fil | Titel | Kort beskrivning | Längd |

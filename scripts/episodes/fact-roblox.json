@@ -1,0 +1,66 @@
+{
+ "chapters": [
+  {
+   "id": "r1",
+   "title": "A",
+   "start": 0.25,
+   "voice": "am_michael",
+   "end": 3.224
+  },
+  {
+   "id": "r2",
+   "title": "B",
+   "start": 3.374,
+   "voice": "am_michael",
+   "end": 7.073
+  },
+  {
+   "id": "r3",
+   "title": "C",
+   "start": 7.173,
+   "voice": "am_michael",
+   "end": 10.851
+  },
+  {
+   "id": "r4",
+   "title": "D",
+   "start": 10.901,
+   "voice": "am_michael",
+   "end": 12.231
+  }
+ ],
+ "segments": [
+  {
+   "id": "r1",
+   "start": 0.25,
+   "end": 3.174,
+   "text": "Type one sentence. Get a playable game.",
+   "voice": "am_michael"
+  },
+  {
+   "id": "r2",
+   "start": 3.374,
+   "end": 7.023,
+   "text": "Roblox just launched its AI game builder in the US.",
+   "voice": "am_michael"
+  },
+  {
+   "id": "r3",
+   "start": 7.173,
+   "end": 10.801,
+   "text": "\"Zombie dodgeball on the moon.\" Done. No coding.",
+   "voice": "am_michael"
+  },
+  {
+   "id": "r4",
+   "start": 10.901,
+   "end": 12.181,
+   "text": "What would you build?",
+   "voice": "am_michael"
+  }
+ ],
+ "total": 12.231,
+ "voice": "bm_george",
+ "tts": "kokoro-v1.0 (Apache-2.0)",
+ "tail": 0.6
+}

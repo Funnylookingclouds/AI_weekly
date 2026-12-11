@@ -1,0 +1,80 @@
+{
+ "chapters": [
+  {
+   "id": "k1",
+   "title": "A",
+   "start": 0.25,
+   "voice": "am_michael",
+   "end": 3.885
+  },
+  {
+   "id": "k2",
+   "title": "B",
+   "start": 3.985,
+   "voice": "am_michael",
+   "end": 5.337
+  },
+  {
+   "id": "k3",
+   "title": "C",
+   "start": 5.487,
+   "voice": "am_michael",
+   "end": 7.415
+  },
+  {
+   "id": "k4",
+   "title": "D",
+   "start": 7.515,
+   "voice": "am_michael",
+   "end": 9.144
+  },
+  {
+   "id": "k5",
+   "title": "E",
+   "start": 9.194,
+   "voice": "am_michael",
+   "end": 13.939
+  }
+ ],
+ "segments": [
+  {
+   "id": "k1",
+   "start": 0.25,
+   "end": 3.835,
+   "text": "This AI checked four thousand people for kidney cancer.",
+   "voice": "am_michael"
+  },
+  {
+   "id": "k2",
+   "start": 3.985,
+   "end": 5.287,
+   "text": "Thirteen had it.",
+   "voice": "am_michael"
+  },
+  {
+   "id": "k3",
+   "start": 5.487,
+   "end": 7.365,
+   "text": "It found... all thirteen.",
+   "voice": "am_michael"
+  },
+  {
+   "id": "k4",
+   "start": 7.515,
+   "end": 9.094,
+   "text": "Even one the screening missed.",
+   "voice": "am_michael"
+  },
+  {
+   "id": "k5",
+   "start": 9.194,
+   "end": 13.889,
+   "text": "Most early kidney cancers have no symptoms. AI could catch yours in time.",
+   "voice": "am_michael"
+  }
+ ],
+ "total": 13.939,
+ "voice": "bm_george",
+ "tts": "kokoro-v1.0 (Apache-2.0)",
+ "tail": 0.6
+}
