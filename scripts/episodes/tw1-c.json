@@ -1,0 +1,24 @@
+{
+ "chapters": [
+  {
+   "id": "c1",
+   "title": "C",
+   "start": 0.25,
+   "voice": "am_puck",
+   "end": 13.525
+  }
+ ],
+ "segments": [
+  {
+   "id": "c1",
+   "start": 0.25,
+   "end": 13.475,
+   "text": "Hi. I'm a possible dwarf planet, hiding in old telescope images. Then a student asked an AI to find Planet Nine. It found me instead. In under five hours. I'm up to nine hundred kilometres wide. Now... name me.",
+   "voice": "am_puck"
+  }
+ ],
+ "total": 13.525,
+ "voice": "bm_george",
+ "tts": "kokoro-v1.0 (Apache-2.0)",
+ "tail": 0.6
+}

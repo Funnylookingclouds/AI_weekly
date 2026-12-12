@@ -27,6 +27,13 @@
 | 3 (26 dec–1 jan) | **"Year in AI"-våg:** årsbästa-lista uppdelad i 10 Shorts ("AI:s största fynd 2026 #1–10"). Folk söker efter årssammanfattningar just då. | Seriebindning + söktrafik |
 | 4 (2–11 jan) | **Skala:** 3/dag i vinnande format + ett längre avsnitt (Case Files / dokumentär) för att konvertera nya tittare till följare | Mål: 10 000 |
 
+### Vinnartabell – testvecka 1
+| Dag | Klipp | Format | Längd | Visningar 48 h | Andel som tittar vidare | Snitt-visningstid | Nya följare |
+|---|---|---|---|---|---|---|---|
+| 12 dec | sheriff_4_gaberil | Sheriff | ~11 s | | | | |
+| 12 dec | fact_5_doctors-plus-ai | Fact | ~11 s | | | | |
+| 12 dec | fact_6_talking-planet | Talking object-split | ~14 s | | | | |
+
 ## 4. Hur vi jobbar ihop varje dag
 1. **Morgon:** jag söker nyheter och föreslår 3–5 klipp (manus + vinkel) **i ett paket**. Du godkänner allt med ett ord, vilket behåller regeln om godkännande men tar bort väntan.
 2. **Jag renderar, kvalitetskontrollerar och levererar** filer + YouTube-text.

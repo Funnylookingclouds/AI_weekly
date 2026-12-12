@@ -1,0 +1,24 @@
+{
+ "chapters": [
+  {
+   "id": "b1",
+   "title": "B",
+   "start": 0.25,
+   "voice": "am_michael",
+   "end": 10.984
+  }
+ ],
+ "segments": [
+  {
+   "id": "b1",
+   "start": 0.25,
+   "end": 10.934,
+   "text": "Eleven doctors. Five hundred sixty-four brain scans. With AI helping, eight of eleven got more accurate. And the AI got better with them too. Team-up wins.",
+   "voice": "am_michael"
+  }
+ ],
+ "total": 10.984,
+ "voice": "bm_george",
+ "tts": "kokoro-v1.0 (Apache-2.0)",
+ "tail": 0.6
+}

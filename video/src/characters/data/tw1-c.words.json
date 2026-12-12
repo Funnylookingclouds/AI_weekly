@@ -1,0 +1,314 @@
+[
+ {
+  "word": "Hi",
+  "display": "Hi.",
+  "start": 0.308,
+  "end": 0.632,
+  "segment": "c1",
+  "keyword": false
+ },
+ {
+  "word": "I'm",
+  "display": "I'm",
+  "start": 0.913,
+  "end": 1.102,
+  "segment": "c1",
+  "keyword": false
+ },
+ {
+  "word": "a",
+  "display": "a",
+  "start": 1.102,
+  "end": 1.227,
+  "segment": "c1",
+  "keyword": false
+ },
+ {
+  "word": "possible",
+  "display": "possible",
+  "start": 1.227,
+  "end": 1.604,
+  "segment": "c1",
+  "keyword": false
+ },
+ {
+  "word": "dwarf",
+  "display": "dwarf",
+  "start": 1.604,
+  "end": 1.918,
+  "segment": "c1",
+  "keyword": true
+ },
+ {
+  "word": "planet",
+  "display": "planet,",
+  "start": 1.918,
+  "end": 2.295,
+  "segment": "c1",
+  "keyword": true
+ },
+ {
+  "word": "hiding",
+  "display": "hiding",
+  "start": 2.46,
+  "end": 2.834,
+  "segment": "c1",
+  "keyword": false
+ },
+ {
+  "word": "in",
+  "display": "in",
+  "start": 2.834,
+  "end": 2.958,
+  "segment": "c1",
+  "keyword": false
+ },
+ {
+  "word": "old",
+  "display": "old",
+  "start": 2.958,
+  "end": 3.207,
+  "segment": "c1",
+  "keyword": false
+ },
+ {
+  "word": "telescope",
+  "display": "telescope",
+  "start": 3.207,
+  "end": 3.767,
+  "segment": "c1",
+  "keyword": false
+ },
+ {
+  "word": "images",
+  "display": "images.",
+  "start": 3.767,
+  "end": 4.202,
+  "segment": "c1",
+  "keyword": false
+ },
+ {
+  "word": "Then",
+  "display": "Then",
+  "start": 4.677,
+  "end": 4.867,
+  "segment": "c1",
+  "keyword": false
+ },
+ {
+  "word": "a",
+  "display": "a",
+  "start": 4.867,
+  "end": 4.994,
+  "segment": "c1",
+  "keyword": false
+ },
+ {
+  "word": "student",
+  "display": "student",
+  "start": 4.994,
+  "end": 5.437,
+  "segment": "c1",
+  "keyword": false
+ },
+ {
+  "word": "asked",
+  "display": "asked",
+  "start": 5.437,
+  "end": 5.754,
+  "segment": "c1",
+  "keyword": false
+ },
+ {
+  "word": "an",
+  "display": "an",
+  "start": 5.754,
+  "end": 5.881,
+  "segment": "c1",
+  "keyword": false
+ },
+ {
+  "word": "AI",
+  "display": "AI",
+  "start": 5.881,
+  "end": 6.134,
+  "segment": "c1",
+  "keyword": false
+ },
+ {
+  "word": "to",
+  "display": "to",
+  "start": 6.134,
+  "end": 6.26,
+  "segment": "c1",
+  "keyword": false
+ },
+ {
+  "word": "find",
+  "display": "find",
+  "start": 6.26,
+  "end": 6.577,
+  "segment": "c1",
+  "keyword": false
+ },
+ {
+  "word": "Planet",
+  "display": "Planet",
+  "start": 6.577,
+  "end": 6.957,
+  "segment": "c1",
+  "keyword": true
+ },
+ {
+  "word": "Nine",
+  "display": "Nine.",
+  "start": 6.957,
+  "end": 7.21,
+  "segment": "c1",
+  "keyword": true
+ },
+ {
+  "word": "It",
+  "display": "It",
+  "start": 7.728,
+  "end": 7.848,
+  "segment": "c1",
+  "keyword": false
+ },
+ {
+  "word": "found",
+  "display": "found",
+  "start": 7.848,
+  "end": 8.148,
+  "segment": "c1",
+  "keyword": false
+ },
+ {
+  "word": "me",
+  "display": "me",
+  "start": 8.148,
+  "end": 8.268,
+  "segment": "c1",
+  "keyword": false
+ },
+ {
+  "word": "instead",
+  "display": "instead.",
+  "start": 8.268,
+  "end": 8.628,
+  "segment": "c1",
+  "keyword": false
+ },
+ {
+  "word": "In",
+  "display": "In",
+  "start": 8.991,
+  "end": 9.121,
+  "segment": "c1",
+  "keyword": false
+ },
+ {
+  "word": "under",
+  "display": "under",
+  "start": 9.121,
+  "end": 9.381,
+  "segment": "c1",
+  "keyword": false
+ },
+ {
+  "word": "five",
+  "display": "five",
+  "start": 9.381,
+  "end": 9.641,
+  "segment": "c1",
+  "keyword": true
+ },
+ {
+  "word": "hours",
+  "display": "hours.",
+  "start": 9.641,
+  "end": 9.901,
+  "segment": "c1",
+  "keyword": true
+ },
+ {
+  "word": "I'm",
+  "display": "I'm",
+  "start": 10.26,
+  "end": 10.423,
+  "segment": "c1",
+  "keyword": false
+ },
+ {
+  "word": "up",
+  "display": "up",
+  "start": 10.423,
+  "end": 10.532,
+  "segment": "c1",
+  "keyword": false
+ },
+ {
+  "word": "to",
+  "display": "to",
+  "start": 10.532,
+  "end": 10.64,
+  "segment": "c1",
+  "keyword": false
+ },
+ {
+  "word": "nine",
+  "display": "nine",
+  "start": 10.64,
+  "end": 10.857,
+  "segment": "c1",
+  "keyword": true
+ },
+ {
+  "word": "hundred",
+  "display": "hundred",
+  "start": 10.857,
+  "end": 11.237,
+  "segment": "c1",
+  "keyword": true
+ },
+ {
+  "word": "kilometres",
+  "display": "kilometres",
+  "start": 11.237,
+  "end": 11.725,
+  "segment": "c1",
+  "keyword": false
+ },
+ {
+  "word": "wide",
+  "display": "wide.",
+  "start": 11.725,
+  "end": 11.942,
+  "segment": "c1",
+  "keyword": false
+ },
+ {
+  "word": "Now",
+  "display": "Now...",
+  "start": 12.405,
+  "end": 12.64,
+  "segment": "c1",
+  "keyword": false
+ },
+ {
+  "word": "name",
+  "display": "name",
+  "start": 12.64,
+  "end": 12.953,
+  "segment": "c1",
+  "keyword": true
+ },
+ {
+  "word": "me",
+  "display": "me.",
+  "start": 12.953,
+  "end": 13.11,
+  "segment": "c1",
+  "keyword": false
+ }
+]

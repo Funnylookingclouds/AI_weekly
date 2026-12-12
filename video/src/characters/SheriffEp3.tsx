@@ -24,7 +24,7 @@ const sp = (f: number, at: number, damping = 12, stiffness = 220) => spring({ fr
 
 // ---------------------------------------------------------------- shared art
 const STARS = [...Array(260)].map((_, i) => ({ x: random(`sx${i}`) * 1080, y: random(`sy${i}`) * 1920, r: 0.8 + random(`sr${i}`) ** 3 * 3.2, p: random(`sp${i}`) * 6 }));
-const Starfield: React.FC<{ f: number; tint?: string }> = ({ f, tint = "#1a1440" }) =>
+export const Starfield: React.FC<{ f: number; tint?: string }> = ({ f, tint = "#1a1440" }) =>
   <svg width={1080} height={1920} style={{ position: "absolute", inset: 0 }}>
     <defs><radialGradient id="neb" cx="70%" cy="30%" r="70%"><stop offset="0" stopColor="#6a3cff" stopOpacity={0.45} /><stop offset="0.5" stopColor={tint} stopOpacity={0.4} /><stop offset="1" stopColor="#05040c" stopOpacity={1} /></radialGradient></defs>
     <rect width={1080} height={1920} fill="#05040c" /><rect width={1080} height={1920} fill="url(#neb)" />
@@ -32,7 +32,7 @@ const Starfield: React.FC<{ f: number; tint?: string }> = ({ f, tint = "#1a1440"
   </svg>;
 const Dot: React.FC<{ x: number; y: number; r?: number; glow?: string }> = ({ x, y, r = 9, glow = GOLD }) =>
   <><circle cx={x} cy={y} r={r * 3} fill={glow} opacity={0.18} /><circle cx={x} cy={y} r={r} fill="#fff" stroke={glow} strokeWidth={3} /></>;
-const Planet: React.FC<{ r: number; x: number; y: number; f: number; c1?: string; c2?: string }> = ({ r, x, y, f, c1 = "#d9c7b0", c2 = "#6b5a7a" }) =>
+export const Planet: React.FC<{ r: number; x: number; y: number; f: number; c1?: string; c2?: string }> = ({ r, x, y, f, c1 = "#d9c7b0", c2 = "#6b5a7a" }) =>
   <svg width={r * 2.4} height={r * 2.4} viewBox={`${-r * 1.2} ${-r * 1.2} ${r * 2.4} ${r * 2.4}`} style={{ position: "absolute", left: x - r * 1.2, top: y - r * 1.2, overflow: "visible" }}>
     <defs><radialGradient id={`pl${c1}`} cx="35%" cy="30%"><stop offset="0" stopColor="#fff" /><stop offset="0.35" stopColor={c1} /><stop offset="1" stopColor={c2} /></radialGradient>
       <clipPath id={`pc${c1}`}><circle r={r} /></clipPath></defs>

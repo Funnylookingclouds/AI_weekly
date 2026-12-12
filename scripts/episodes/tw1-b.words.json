@@ -1,0 +1,210 @@
+[
+ {
+  "word": "Eleven",
+  "display": "Eleven",
+  "start": 0.313,
+  "end": 0.869,
+  "segment": "b1",
+  "keyword": true
+ },
+ {
+  "word": "doctors",
+  "display": "doctors.",
+  "start": 0.869,
+  "end": 1.332,
+  "segment": "b1",
+  "keyword": true
+ },
+ {
+  "word": "Five",
+  "display": "Five",
+  "start": 1.709,
+  "end": 1.952,
+  "segment": "b1",
+  "keyword": false
+ },
+ {
+  "word": "hundred",
+  "display": "hundred",
+  "start": 1.952,
+  "end": 2.377,
+  "segment": "b1",
+  "keyword": true
+ },
+ {
+  "word": "sixty-four",
+  "display": "sixty-four",
+  "start": 2.377,
+  "end": 2.924,
+  "segment": "b1",
+  "keyword": false
+ },
+ {
+  "word": "brain",
+  "display": "brain",
+  "start": 2.924,
+  "end": 3.228,
+  "segment": "b1",
+  "keyword": false
+ },
+ {
+  "word": "scans",
+  "display": "scans.",
+  "start": 3.228,
+  "end": 3.532,
+  "segment": "b1",
+  "keyword": false
+ },
+ {
+  "word": "With",
+  "display": "With",
+  "start": 4.011,
+  "end": 4.17,
+  "segment": "b1",
+  "keyword": false
+ },
+ {
+  "word": "AI",
+  "display": "AI",
+  "start": 4.17,
+  "end": 4.383,
+  "segment": "b1",
+  "keyword": false
+ },
+ {
+  "word": "helping",
+  "display": "helping,",
+  "start": 4.383,
+  "end": 4.702,
+  "segment": "b1",
+  "keyword": false
+ },
+ {
+  "word": "eight",
+  "display": "eight",
+  "start": 5.114,
+  "end": 5.362,
+  "segment": "b1",
+  "keyword": true
+ },
+ {
+  "word": "of",
+  "display": "of",
+  "start": 5.362,
+  "end": 5.528,
+  "segment": "b1",
+  "keyword": false
+ },
+ {
+  "word": "eleven",
+  "display": "eleven",
+  "start": 5.528,
+  "end": 6.025,
+  "segment": "b1",
+  "keyword": true
+ },
+ {
+  "word": "got",
+  "display": "got",
+  "start": 6.025,
+  "end": 6.191,
+  "segment": "b1",
+  "keyword": false
+ },
+ {
+  "word": "more",
+  "display": "more",
+  "start": 6.191,
+  "end": 6.439,
+  "segment": "b1",
+  "keyword": true
+ },
+ {
+  "word": "accurate",
+  "display": "accurate.",
+  "start": 6.439,
+  "end": 7.019,
+  "segment": "b1",
+  "keyword": true
+ },
+ {
+  "word": "And",
+  "display": "And",
+  "start": 7.404,
+  "end": 7.649,
+  "segment": "b1",
+  "keyword": false
+ },
+ {
+  "word": "the",
+  "display": "the",
+  "start": 7.649,
+  "end": 7.812,
+  "segment": "b1",
+  "keyword": false
+ },
+ {
+  "word": "AI",
+  "display": "AI",
+  "start": 7.812,
+  "end": 8.139,
+  "segment": "b1",
+  "keyword": false
+ },
+ {
+  "word": "got",
+  "display": "got",
+  "start": 8.139,
+  "end": 8.303,
+  "segment": "b1",
+  "keyword": false
+ },
+ {
+  "word": "better",
+  "display": "better",
+  "start": 8.303,
+  "end": 8.629,
+  "segment": "b1",
+  "keyword": true
+ },
+ {
+  "word": "with",
+  "display": "with",
+  "start": 8.629,
+  "end": 8.874,
+  "segment": "b1",
+  "keyword": false
+ },
+ {
+  "word": "them",
+  "display": "them",
+  "start": 8.874,
+  "end": 9.119,
+  "segment": "b1",
+  "keyword": false
+ },
+ {
+  "word": "too",
+  "display": "too.",
+  "start": 9.119,
+  "end": 9.283,
+  "segment": "b1",
+  "keyword": false
+ },
+ {
+  "word": "Team-up",
+  "display": "Team-up",
+  "start": 9.727,
+  "end": 10.178,
+  "segment": "b1",
+  "keyword": false
+ },
+ {
+  "word": "wins",
+  "display": "wins.",
+  "start": 10.178,
+  "end": 10.539,
+  "segment": "b1",
+  "keyword": false
+ }
+]

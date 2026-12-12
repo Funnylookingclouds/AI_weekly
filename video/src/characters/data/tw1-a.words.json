@@ -1,0 +1,242 @@
+[
+ {
+  "word": "Hold",
+  "display": "Hold",
+  "start": 0.309,
+  "end": 0.564,
+  "segment": "a1",
+  "keyword": false
+ },
+ {
+  "word": "it",
+  "display": "it",
+  "start": 0.564,
+  "end": 0.666,
+  "segment": "a1",
+  "keyword": false
+ },
+ {
+  "word": "right",
+  "display": "right",
+  "start": 0.666,
+  "end": 0.87,
+  "segment": "a1",
+  "keyword": false
+ },
+ {
+  "word": "there",
+  "display": "there,",
+  "start": 0.87,
+  "end": 1.022,
+  "segment": "a1",
+  "keyword": false
+ },
+ {
+  "word": "partner",
+  "display": "partner.",
+  "start": 1.022,
+  "end": 1.328,
+  "segment": "a1",
+  "keyword": true
+ },
+ {
+  "word": "An",
+  "display": "An",
+  "start": 1.617,
+  "end": 1.774,
+  "segment": "a1",
+  "keyword": false
+ },
+ {
+  "word": "AI",
+  "display": "AI",
+  "start": 1.774,
+  "end": 2.089,
+  "segment": "a1",
+  "keyword": true
+ },
+ {
+  "word": "wrote",
+  "display": "wrote:",
+  "start": 2.089,
+  "end": 2.403,
+  "segment": "a1",
+  "keyword": false
+ },
+ {
+  "word": "They",
+  "display": "\"They",
+  "start": 2.857,
+  "end": 3.096,
+  "segment": "a2",
+  "keyword": false
+ },
+ {
+  "word": "should",
+  "display": "should",
+  "start": 3.096,
+  "end": 3.335,
+  "segment": "a2",
+  "keyword": true
+ },
+ {
+  "word": "not",
+  "display": "not",
+  "start": 3.335,
+  "end": 3.494,
+  "segment": "a2",
+  "keyword": true
+ },
+ {
+  "word": "see",
+  "display": "see",
+  "start": 3.494,
+  "end": 3.653,
+  "segment": "a2",
+  "keyword": true
+ },
+ {
+  "word": "it",
+  "display": "it.\"",
+  "start": 3.653,
+  "end": 3.812,
+  "segment": "a2",
+  "keyword": false
+ },
+ {
+  "word": "Then",
+  "display": "Then",
+  "start": 4.375,
+  "end": 4.528,
+  "segment": "a3",
+  "keyword": false
+ },
+ {
+  "word": "it",
+  "display": "it",
+  "start": 4.528,
+  "end": 4.63,
+  "segment": "a3",
+  "keyword": false
+ },
+ {
+  "word": "switched",
+  "display": "switched",
+  "start": 4.63,
+  "end": 4.935,
+  "segment": "a3",
+  "keyword": false
+ },
+ {
+  "word": "to",
+  "display": "to",
+  "start": 4.935,
+  "end": 5.037,
+  "segment": "a3",
+  "keyword": false
+ },
+ {
+  "word": "a",
+  "display": "a",
+  "start": 5.037,
+  "end": 5.138,
+  "segment": "a3",
+  "keyword": false
+ },
+ {
+  "word": "made-up",
+  "display": "made-up",
+  "start": 5.138,
+  "end": 5.444,
+  "segment": "a3",
+  "keyword": false
+ },
+ {
+  "word": "language",
+  "display": "language.",
+  "start": 5.444,
+  "end": 5.851,
+  "segment": "a3",
+  "keyword": false
+ },
+ {
+  "word": "Gaberil",
+  "display": "Gaberil.",
+  "start": 6.118,
+  "end": 6.565,
+  "segment": "a3",
+  "keyword": true
+ },
+ {
+  "word": "Did",
+  "display": "Did",
+  "start": 7.103,
+  "end": 7.267,
+  "segment": "a4",
+  "keyword": false
+ },
+ {
+  "word": "it",
+  "display": "it",
+  "start": 7.267,
+  "end": 7.376,
+  "segment": "a4",
+  "keyword": false
+ },
+ {
+  "word": "really",
+  "display": "really",
+  "start": 7.376,
+  "end": 7.648,
+  "segment": "a4",
+  "keyword": false
+ },
+ {
+  "word": "hide",
+  "display": "hide",
+  "start": 7.648,
+  "end": 7.866,
+  "segment": "a4",
+  "keyword": false
+ },
+ {
+  "word": "anything",
+  "display": "anything?",
+  "start": 7.866,
+  "end": 8.193,
+  "segment": "a4",
+  "keyword": false
+ },
+ {
+  "word": "Not",
+  "display": "Not",
+  "start": 8.529,
+  "end": 8.697,
+  "segment": "a4",
+  "keyword": true
+ },
+ {
+  "word": "proven",
+  "display": "proven.",
+  "start": 8.697,
+  "end": 9.202,
+  "segment": "a4",
+  "keyword": true
+ },
+ {
+  "word": "Case",
+  "display": "Case",
+  "start": 9.513,
+  "end": 9.803,
+  "segment": "a4",
+  "keyword": false
+ },
+ {
+  "word": "open",
+  "display": "open.",
+  "start": 9.803,
+  "end": 10.165,
+  "segment": "a4",
+  "keyword": true
+ }
+]
