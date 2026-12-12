@@ -33,6 +33,7 @@ import { SheriffEp3, SHERIFF3_DURATION } from "./characters/SheriffEp3";
 import { TW1Sheriff, TW1Fact, TW1Planet, TW1A_DURATION, TW1B_DURATION, TW1C_DURATION } from "./pilots/TestWeek1";
 import { Gulch3D, GULCH3D_DURATION } from "./pilots/Gulch3D";
 import { SheriffEp4, SHERIFF4_DURATION } from "./characters/SheriffEp4";
+import { SheriffEp5, SHERIFF5_DURATION } from "./characters/SheriffEp5";
 import { Car3DTest, DURATION_3D } from "./pagesand/car3d/Car3DTest";
 import { StickTest, STICK_DURATION } from "./pagesand/car3d/StickTest";
 import { StickyPilot, STICKY_PILOT_DURATION } from "./pagesand/sticky/StickyPilot";
@@ -71,6 +72,7 @@ export const Root: React.FC = () => (
     <Composition id="TW1Planet" component={TW1Planet} durationInFrames={TW1C_DURATION} fps={60} width={1080} height={1920} />
     <Composition id="Gulch3D" component={Gulch3D} durationInFrames={GULCH3D_DURATION} fps={60} width={1080} height={1920} />
     <Composition id="SheriffEp4" component={SheriffEp4} durationInFrames={SHERIFF4_DURATION} fps={60} width={1080} height={1920} />
+    <Composition id="SheriffEp5" component={SheriffEp5} durationInFrames={SHERIFF5_DURATION} fps={60} width={1080} height={1920} />
     <Still id="StickClubStyleA" component={StickClubStyle} width={1080} height={1920} defaultProps={{ variant: 0 }} />
     <Still id="StickClubStyleB" component={StickClubStyle} width={1080} height={1920} defaultProps={{ variant: 1 }} />
     <Still id="PagesandStickyThumbA" component={StickyThumbA} width={1280} height={720} />

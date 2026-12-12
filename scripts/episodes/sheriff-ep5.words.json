@@ -1,0 +1,962 @@
+[
+ {
+  "word": "Hold",
+  "display": "Hold",
+  "start": 0.327,
+  "end": 0.593,
+  "segment": "hook",
+  "keyword": false
+ },
+ {
+  "word": "it",
+  "display": "it",
+  "start": 0.593,
+  "end": 0.7,
+  "segment": "hook",
+  "keyword": false
+ },
+ {
+  "word": "right",
+  "display": "right",
+  "start": 0.7,
+  "end": 0.913,
+  "segment": "hook",
+  "keyword": false
+ },
+ {
+  "word": "there",
+  "display": "there,",
+  "start": 0.913,
+  "end": 1.073,
+  "segment": "hook",
+  "keyword": false
+ },
+ {
+  "word": "partner",
+  "display": "partner.",
+  "start": 1.073,
+  "end": 1.393,
+  "segment": "hook",
+  "keyword": true
+ },
+ {
+  "word": "Three",
+  "display": "Three",
+  "start": 1.688,
+  "end": 1.886,
+  "segment": "hook",
+  "keyword": true
+ },
+ {
+  "word": "times",
+  "display": "times",
+  "start": 1.886,
+  "end": 2.217,
+  "segment": "hook",
+  "keyword": false
+ },
+ {
+  "word": "AI",
+  "display": "AI",
+  "start": 2.217,
+  "end": 2.481,
+  "segment": "hook",
+  "keyword": false
+ },
+ {
+  "word": "made",
+  "display": "made",
+  "start": 2.481,
+  "end": 2.745,
+  "segment": "hook",
+  "keyword": false
+ },
+ {
+  "word": "history",
+  "display": "history.",
+  "start": 2.745,
+  "end": 3.208,
+  "segment": "hook",
+  "keyword": true
+ },
+ {
+  "word": "Three",
+  "display": "Three",
+  "start": 3.513,
+  "end": 3.728,
+  "segment": "hook",
+  "keyword": true
+ },
+ {
+  "word": "disguises",
+  "display": "disguises.",
+  "start": 3.728,
+  "end": 4.373,
+  "segment": "hook",
+  "keyword": true
+ },
+ {
+  "word": "Case",
+  "display": "Case",
+  "start": 5.018,
+  "end": 5.325,
+  "segment": "c1",
+  "keyword": false
+ },
+ {
+  "word": "one",
+  "display": "one.",
+  "start": 5.325,
+  "end": 5.556,
+  "segment": "c1",
+  "keyword": false
+ },
+ {
+  "word": "New",
+  "display": "New",
+  "start": 5.811,
+  "end": 5.975,
+  "segment": "c1",
+  "keyword": false
+ },
+ {
+  "word": "York",
+  "display": "York,",
+  "start": 5.975,
+  "end": 6.302,
+  "segment": "c1",
+  "keyword": false
+ },
+ {
+  "word": "1997",
+  "display": "1997.",
+  "start": 6.302,
+  "end": 7.284,
+  "segment": "c1",
+  "keyword": true
+ },
+ {
+  "word": "A",
+  "display": "A",
+  "start": 7.548,
+  "end": 7.694,
+  "segment": "c1",
+  "keyword": false
+ },
+ {
+  "word": "computer",
+  "display": "computer",
+  "start": 7.694,
+  "end": 8.28,
+  "segment": "c1",
+  "keyword": false
+ },
+ {
+  "word": "called",
+  "display": "called",
+  "start": 8.28,
+  "end": 8.573,
+  "segment": "c1",
+  "keyword": false
+ },
+ {
+  "word": "Deep",
+  "display": "Deep",
+  "start": 8.573,
+  "end": 8.792,
+  "segment": "c1",
+  "keyword": true
+ },
+ {
+  "word": "Blue",
+  "display": "Blue",
+  "start": 8.792,
+  "end": 9.012,
+  "segment": "c1",
+  "keyword": true
+ },
+ {
+  "word": "beat",
+  "display": "beat",
+  "start": 9.012,
+  "end": 9.232,
+  "segment": "c1",
+  "keyword": false
+ },
+ {
+  "word": "world",
+  "display": "world",
+  "start": 9.232,
+  "end": 9.524,
+  "segment": "c1",
+  "keyword": false
+ },
+ {
+  "word": "chess",
+  "display": "chess",
+  "start": 9.524,
+  "end": 9.817,
+  "segment": "c1",
+  "keyword": false
+ },
+ {
+  "word": "champion",
+  "display": "champion",
+  "start": 9.817,
+  "end": 10.403,
+  "segment": "c1",
+  "keyword": false
+ },
+ {
+  "word": "Garry",
+  "display": "Garry",
+  "start": 10.403,
+  "end": 10.696,
+  "segment": "c1",
+  "keyword": false
+ },
+ {
+  "word": "Kasparov",
+  "display": "Kasparov.",
+  "start": 10.696,
+  "end": 11.282,
+  "segment": "c1",
+  "keyword": true
+ },
+ {
+  "word": "The",
+  "display": "The",
+  "start": 11.631,
+  "end": 11.766,
+  "segment": "c1",
+  "keyword": false
+ },
+ {
+  "word": "first",
+  "display": "first",
+  "start": 11.766,
+  "end": 12.036,
+  "segment": "c1",
+  "keyword": true
+ },
+ {
+  "word": "time",
+  "display": "time",
+  "start": 12.036,
+  "end": 12.306,
+  "segment": "c1",
+  "keyword": false
+ },
+ {
+  "word": "a",
+  "display": "a",
+  "start": 12.306,
+  "end": 12.442,
+  "segment": "c1",
+  "keyword": false
+ },
+ {
+  "word": "machine",
+  "display": "machine",
+  "start": 12.442,
+  "end": 12.779,
+  "segment": "c1",
+  "keyword": false
+ },
+ {
+  "word": "won",
+  "display": "won",
+  "start": 12.779,
+  "end": 12.982,
+  "segment": "c1",
+  "keyword": false
+ },
+ {
+  "word": "a",
+  "display": "a",
+  "start": 12.982,
+  "end": 13.117,
+  "segment": "c1",
+  "keyword": false
+ },
+ {
+  "word": "full",
+  "display": "full",
+  "start": 13.117,
+  "end": 13.319,
+  "segment": "c1",
+  "keyword": false
+ },
+ {
+  "word": "match",
+  "display": "match",
+  "start": 13.319,
+  "end": 13.589,
+  "segment": "c1",
+  "keyword": false
+ },
+ {
+  "word": "against",
+  "display": "against",
+  "start": 13.589,
+  "end": 13.995,
+  "segment": "c1",
+  "keyword": false
+ },
+ {
+  "word": "the",
+  "display": "the",
+  "start": 13.995,
+  "end": 14.13,
+  "segment": "c1",
+  "keyword": false
+ },
+ {
+  "word": "champ",
+  "display": "champ.",
+  "start": 14.13,
+  "end": 14.467,
+  "segment": "c1",
+  "keyword": false
+ },
+ {
+  "word": "Three",
+  "display": "Three",
+  "start": 14.828,
+  "end": 14.998,
+  "segment": "c1",
+  "keyword": true
+ },
+ {
+  "word": "and",
+  "display": "and",
+  "start": 14.998,
+  "end": 15.167,
+  "segment": "c1",
+  "keyword": false
+ },
+ {
+  "word": "a",
+  "display": "a",
+  "start": 15.167,
+  "end": 15.28,
+  "segment": "c1",
+  "keyword": false
+ },
+ {
+  "word": "half",
+  "display": "half",
+  "start": 15.28,
+  "end": 15.449,
+  "segment": "c1",
+  "keyword": true
+ },
+ {
+  "word": "to",
+  "display": "to",
+  "start": 15.449,
+  "end": 15.562,
+  "segment": "c1",
+  "keyword": false
+ },
+ {
+  "word": "two",
+  "display": "two",
+  "start": 15.562,
+  "end": 15.675,
+  "segment": "c1",
+  "keyword": false
+ },
+ {
+  "word": "and",
+  "display": "and",
+  "start": 15.675,
+  "end": 15.844,
+  "segment": "c1",
+  "keyword": false
+ },
+ {
+  "word": "a",
+  "display": "a",
+  "start": 15.844,
+  "end": 15.957,
+  "segment": "c1",
+  "keyword": false
+ },
+ {
+  "word": "half",
+  "display": "half.",
+  "start": 15.957,
+  "end": 16.126,
+  "segment": "c1",
+  "keyword": true
+ },
+ {
+  "word": "Case",
+  "display": "Case",
+  "start": 16.937,
+  "end": 17.331,
+  "segment": "c2",
+  "keyword": false
+ },
+ {
+  "word": "two",
+  "display": "two.",
+  "start": 17.331,
+  "end": 17.527,
+  "segment": "c2",
+  "keyword": false
+ },
+ {
+  "word": "Proteins",
+  "display": "Proteins",
+  "start": 17.791,
+  "end": 18.321,
+  "segment": "c2",
+  "keyword": false
+ },
+ {
+  "word": "fold",
+  "display": "fold",
+  "start": 18.321,
+  "end": 18.652,
+  "segment": "c2",
+  "keyword": false
+ },
+ {
+  "word": "into",
+  "display": "into",
+  "start": 18.652,
+  "end": 18.917,
+  "segment": "c2",
+  "keyword": false
+ },
+ {
+  "word": "shapes",
+  "display": "shapes",
+  "start": 18.917,
+  "end": 19.248,
+  "segment": "c2",
+  "keyword": false
+ },
+ {
+  "word": "that",
+  "display": "that",
+  "start": 19.248,
+  "end": 19.447,
+  "segment": "c2",
+  "keyword": false
+ },
+ {
+  "word": "took",
+  "display": "took",
+  "start": 19.447,
+  "end": 19.646,
+  "segment": "c2",
+  "keyword": false
+ },
+ {
+  "word": "scientists",
+  "display": "scientists",
+  "start": 19.646,
+  "end": 20.308,
+  "segment": "c2",
+  "keyword": false
+ },
+ {
+  "word": "years",
+  "display": "years",
+  "start": 20.308,
+  "end": 20.639,
+  "segment": "c2",
+  "keyword": true
+ },
+ {
+  "word": "to",
+  "display": "to",
+  "start": 20.639,
+  "end": 20.772,
+  "segment": "c2",
+  "keyword": false
+ },
+ {
+  "word": "work",
+  "display": "work",
+  "start": 20.772,
+  "end": 20.97,
+  "segment": "c2",
+  "keyword": false
+ },
+ {
+  "word": "out",
+  "display": "out.",
+  "start": 20.97,
+  "end": 21.169,
+  "segment": "c2",
+  "keyword": false
+ },
+ {
+  "word": "AlphaFold",
+  "display": "AlphaFold",
+  "start": 21.472,
+  "end": 21.973,
+  "segment": "c2",
+  "keyword": true
+ },
+ {
+  "word": "predicts",
+  "display": "predicts",
+  "start": 21.973,
+  "end": 22.417,
+  "segment": "c2",
+  "keyword": false
+ },
+ {
+  "word": "them",
+  "display": "them",
+  "start": 22.417,
+  "end": 22.584,
+  "segment": "c2",
+  "keyword": false
+ },
+ {
+  "word": "in",
+  "display": "in",
+  "start": 22.584,
+  "end": 22.695,
+  "segment": "c2",
+  "keyword": false
+ },
+ {
+  "word": "minutes",
+  "display": "minutes.",
+  "start": 22.695,
+  "end": 23.029,
+  "segment": "c2",
+  "keyword": true
+ },
+ {
+  "word": "Over",
+  "display": "Over",
+  "start": 23.259,
+  "end": 23.513,
+  "segment": "c2",
+  "keyword": false
+ },
+ {
+  "word": "two",
+  "display": "two",
+  "start": 23.513,
+  "end": 23.641,
+  "segment": "c2",
+  "keyword": false
+ },
+ {
+  "word": "hundred",
+  "display": "hundred",
+  "start": 23.641,
+  "end": 24.087,
+  "segment": "c2",
+  "keyword": false
+ },
+ {
+  "word": "million",
+  "display": "million",
+  "start": 24.087,
+  "end": 24.469,
+  "segment": "c2",
+  "keyword": true
+ },
+ {
+  "word": "structures",
+  "display": "structures.",
+  "start": 24.469,
+  "end": 25.042,
+  "segment": "c2",
+  "keyword": false
+ },
+ {
+  "word": "Its",
+  "display": "Its",
+  "start": 25.28,
+  "end": 25.525,
+  "segment": "c2",
+  "keyword": false
+ },
+ {
+  "word": "creators",
+  "display": "creators",
+  "start": 25.525,
+  "end": 26.181,
+  "segment": "c2",
+  "keyword": false
+ },
+ {
+  "word": "won",
+  "display": "won",
+  "start": 26.181,
+  "end": 26.427,
+  "segment": "c2",
+  "keyword": false
+ },
+ {
+  "word": "the",
+  "display": "the",
+  "start": 26.427,
+  "end": 26.591,
+  "segment": "c2",
+  "keyword": false
+ },
+ {
+  "word": "2024",
+  "display": "2024",
+  "start": 26.591,
+  "end": 27.574,
+  "segment": "c2",
+  "keyword": true
+ },
+ {
+  "word": "Nobel",
+  "display": "Nobel",
+  "start": 27.574,
+  "end": 28.065,
+  "segment": "c2",
+  "keyword": true
+ },
+ {
+  "word": "Prize",
+  "display": "Prize.",
+  "start": 28.065,
+  "end": 28.475,
+  "segment": "c2",
+  "keyword": false
+ },
+ {
+  "word": "Case",
+  "display": "Case",
+  "start": 29.138,
+  "end": 29.5,
+  "segment": "c3",
+  "keyword": false
+ },
+ {
+  "word": "three",
+  "display": "three.",
+  "start": 29.5,
+  "end": 29.772,
+  "segment": "c3",
+  "keyword": true
+ },
+ {
+  "word": "Scrolls",
+  "display": "Scrolls",
+  "start": 30.055,
+  "end": 30.651,
+  "segment": "c3",
+  "keyword": false
+ },
+ {
+  "word": "burned",
+  "display": "burned",
+  "start": 30.651,
+  "end": 30.992,
+  "segment": "c3",
+  "keyword": false
+ },
+ {
+  "word": "by",
+  "display": "by",
+  "start": 30.992,
+  "end": 31.248,
+  "segment": "c3",
+  "keyword": false
+ },
+ {
+  "word": "Vesuvius",
+  "display": "Vesuvius",
+  "start": 31.248,
+  "end": 31.929,
+  "segment": "c3",
+  "keyword": true
+ },
+ {
+  "word": "in",
+  "display": "in",
+  "start": 31.929,
+  "end": 32.099,
+  "segment": "c3",
+  "keyword": false
+ },
+ {
+  "word": "79",
+  "display": "79",
+  "start": 32.099,
+  "end": 32.61,
+  "segment": "c3",
+  "keyword": true
+ },
+ {
+  "word": "AD",
+  "display": "AD.",
+  "start": 32.61,
+  "end": 32.781,
+  "segment": "c3",
+  "keyword": false
+ },
+ {
+  "word": "Too",
+  "display": "Too",
+  "start": 33.078,
+  "end": 33.222,
+  "segment": "c3",
+  "keyword": false
+ },
+ {
+  "word": "fragile",
+  "display": "fragile",
+  "start": 33.222,
+  "end": 33.728,
+  "segment": "c3",
+  "keyword": true
+ },
+ {
+  "word": "to",
+  "display": "to",
+  "start": 33.728,
+  "end": 33.872,
+  "segment": "c3",
+  "keyword": false
+ },
+ {
+  "word": "open",
+  "display": "open.",
+  "start": 33.872,
+  "end": 34.234,
+  "segment": "c3",
+  "keyword": false
+ },
+ {
+  "word": "In",
+  "display": "In",
+  "start": 34.479,
+  "end": 34.833,
+  "segment": "c3",
+  "keyword": false
+ },
+ {
+  "word": "2023",
+  "display": "2023,",
+  "start": 34.833,
+  "end": 36.959,
+  "segment": "c3",
+  "keyword": true
+ },
+ {
+  "word": "a",
+  "display": "a",
+  "start": 37.139,
+  "end": 37.239,
+  "segment": "c3",
+  "keyword": false
+ },
+ {
+  "word": "student's",
+  "display": "student's",
+  "start": 37.239,
+  "end": 37.637,
+  "segment": "c3",
+  "keyword": false
+ },
+ {
+  "word": "AI",
+  "display": "AI",
+  "start": 37.637,
+  "end": 37.837,
+  "segment": "c3",
+  "keyword": false
+ },
+ {
+  "word": "read",
+  "display": "read",
+  "start": 37.837,
+  "end": 37.986,
+  "segment": "c3",
+  "keyword": false
+ },
+ {
+  "word": "the",
+  "display": "the",
+  "start": 37.986,
+  "end": 38.085,
+  "segment": "c3",
+  "keyword": false
+ },
+ {
+  "word": "first",
+  "display": "first",
+  "start": 38.085,
+  "end": 38.285,
+  "segment": "c3",
+  "keyword": true
+ },
+ {
+  "word": "word",
+  "display": "word:",
+  "start": 38.285,
+  "end": 38.434,
+  "segment": "c3",
+  "keyword": false
+ },
+ {
+  "word": "purple",
+  "display": "purple.",
+  "start": 38.434,
+  "end": 38.683,
+  "segment": "c3",
+  "keyword": true
+ },
+ {
+  "word": "Then",
+  "display": "Then",
+  "start": 38.971,
+  "end": 39.181,
+  "segment": "c3",
+  "keyword": false
+ },
+ {
+  "word": "whole",
+  "display": "whole",
+  "start": 39.181,
+  "end": 39.46,
+  "segment": "c3",
+  "keyword": false
+ },
+ {
+  "word": "passages",
+  "display": "passages.",
+  "start": 39.46,
+  "end": 40.018,
+  "segment": "c3",
+  "keyword": true
+ },
+ {
+  "word": "After",
+  "display": "After",
+  "start": 40.265,
+  "end": 40.582,
+  "segment": "c3",
+  "keyword": false
+ },
+ {
+  "word": "two",
+  "display": "two",
+  "start": 40.582,
+  "end": 40.709,
+  "segment": "c3",
+  "keyword": false
+ },
+ {
+  "word": "thousand",
+  "display": "thousand",
+  "start": 40.709,
+  "end": 41.153,
+  "segment": "c3",
+  "keyword": true
+ },
+ {
+  "word": "years",
+  "display": "years.",
+  "start": 41.153,
+  "end": 41.469,
+  "segment": "c3",
+  "keyword": true
+ },
+ {
+  "word": "A",
+  "display": "A",
+  "start": 42.104,
+  "end": 42.25,
+  "segment": "end",
+  "keyword": false
+ },
+ {
+  "word": "chess",
+  "display": "chess",
+  "start": 42.25,
+  "end": 42.542,
+  "segment": "end",
+  "keyword": false
+ },
+ {
+  "word": "match",
+  "display": "match.",
+  "start": 42.542,
+  "end": 42.835,
+  "segment": "end",
+  "keyword": false
+ },
+ {
+  "word": "A",
+  "display": "A",
+  "start": 43.101,
+  "end": 43.254,
+  "segment": "end",
+  "keyword": false
+ },
+ {
+  "word": "protein",
+  "display": "protein.",
+  "start": 43.254,
+  "end": 43.79,
+  "segment": "end",
+  "keyword": false
+ },
+ {
+  "word": "A",
+  "display": "A",
+  "start": 44.029,
+  "end": 44.159,
+  "segment": "end",
+  "keyword": false
+ },
+ {
+  "word": "purple",
+  "display": "purple",
+  "start": 44.159,
+  "end": 44.484,
+  "segment": "end",
+  "keyword": true
+ },
+ {
+  "word": "scroll",
+  "display": "scroll.",
+  "start": 44.484,
+  "end": 44.874,
+  "segment": "end",
+  "keyword": false
+ },
+ {
+  "word": "Facts",
+  "display": "Facts",
+  "start": 45.15,
+  "end": 45.51,
+  "segment": "end",
+  "keyword": false
+ },
+ {
+  "word": "first",
+  "display": "first,",
+  "start": 45.51,
+  "end": 45.798,
+  "segment": "end",
+  "keyword": true
+ },
+ {
+  "word": "partner",
+  "display": "partner.",
+  "start": 45.798,
+  "end": 46.23,
+  "segment": "end",
+  "keyword": true
+ }
+]
