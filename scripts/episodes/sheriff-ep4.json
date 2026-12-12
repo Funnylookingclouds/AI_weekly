@@ -1,0 +1,108 @@
+{
+ "chapters": [
+  {
+   "id": "hook",
+   "title": "H",
+   "start": 0.25,
+   "voice": "am_fenrir",
+   "end": 4.479
+  },
+  {
+   "id": "c1",
+   "title": "C1",
+   "start": 4.779,
+   "voice": "am_fenrir",
+   "end": 19.365
+  },
+  {
+   "id": "c2",
+   "title": "C2",
+   "start": 19.715,
+   "voice": "am_fenrir",
+   "end": 30.562
+  },
+  {
+   "id": "c3a",
+   "title": "C3a",
+   "start": 30.912,
+   "voice": "am_fenrir",
+   "end": 33.613
+  },
+  {
+   "id": "quote",
+   "title": "Q",
+   "start": 33.763,
+   "voice": "am_michael",
+   "end": 35.554
+  },
+  {
+   "id": "c3b",
+   "title": "C3b",
+   "start": 35.804,
+   "voice": "am_fenrir",
+   "end": 42.214
+  },
+  {
+   "id": "end",
+   "title": "E",
+   "start": 42.564,
+   "voice": "am_fenrir",
+   "end": 45.833
+  }
+ ],
+ "segments": [
+  {
+   "id": "hook",
+   "start": 0.25,
+   "end": 4.429,
+   "text": "Hold it right there, partner. Three AI cases this week. Three disguises.",
+   "voice": "am_fenrir"
+  },
+  {
+   "id": "c1",
+   "start": 4.779,
+   "end": 19.315,
+   "text": "Case one. A student asked an AI to hunt for Planet Nine in old NASA telescope images. It found something else. A possible dwarf planet, up to nine hundred kilometres wide. In under five hours. Still a candidate. Case open.",
+   "voice": "am_fenrir"
+  },
+  {
+   "id": "c2",
+   "start": 19.715,
+   "end": 30.512,
+   "text": "Case two. Eleven doctors read five hundred sixty-four brain scans. With AI helping, eight of them got more accurate. And the AI got better with them too. Verdict: partners, not rivals.",
+   "voice": "am_fenrir"
+  },
+  {
+   "id": "c3a",
+   "start": 30.912,
+   "end": 33.563,
+   "text": "Case three. An unreleased test model wrote:",
+   "voice": "am_fenrir"
+  },
+  {
+   "id": "quote",
+   "start": 33.763,
+   "end": 35.504,
+   "text": "\"They should not see it.\"",
+   "voice": "am_michael"
+  },
+  {
+   "id": "c3b",
+   "start": 35.804,
+   "end": 42.164,
+   "text": "Then it switched to a made-up language. Gaberil. Even my runes make more sense. Hiding something? Not proven.",
+   "voice": "am_fenrir"
+  },
+  {
+   "id": "end",
+   "start": 42.564,
+   "end": 45.783,
+   "text": "Three cases. Three hats. Facts first, partner.",
+   "voice": "am_fenrir"
+  }
+ ],
+ "total": 45.833,
+ "voice": "bm_george",
+ "tts": "kokoro-v1.0 (Apache-2.0)",
+ "tail": 0.6
+}
