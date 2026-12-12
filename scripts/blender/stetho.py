@@ -50,9 +50,9 @@ light("AREA", (0, -4, 3), 180, "#d8e6ff", rot=(R(70), 0, 0), size=6, shadow=Fals
 
 # paper sheet that rolls into a tube (SimpleDeform BEND), and the finished tube
 pap = mat("paper", srgb("#f4ecd4"), 0.7)
-bpy.ops.mesh.primitive_grid_add(x_subdivisions=40, y_subdivisions=4, size=1, location=(-0.3, -0.05, 1.22))
-roll = bpy.context.object; roll.scale = (0.36, 0.26, 1); bpy.ops.object.transform_apply(scale=True); roll.data.materials.append(pap)
-roll.rotation_euler = (R(90), 0, R(-20))
+bpy.ops.mesh.primitive_grid_add(x_subdivisions=40, y_subdivisions=4, size=1, location=(0, 0, 0))
+roll = bpy.context.object; roll.scale = (0.36, 0.26, 1); roll.rotation_euler = (R(90), 0, 0); bpy.ops.object.transform_apply(scale=True, rotation=True)  # sheet stands in XZ; roll.data.materials.append(pap)
+roll.location = (-1.9, 0.85, 0.93); roll.rotation_euler = (0, 0, R(15))
 sd = roll.modifiers.new("bend", "SIMPLE_DEFORM"); sd.deform_method = "BEND"; sd.deform_axis = "Z"
 so = roll.modifiers.new("solid", "SOLIDIFY"); so.thickness = 0.004
 for t, a in ((18.2, 0), (18.7, 0), (20.0, 340)):
@@ -175,7 +175,7 @@ shot(10.2, 12.3, (0.05, -1.9, 1.75), (0.0, 0.2, 1.55), (0.02, -1.5, 1.7), (0.0, 
 shot(12.3, 13.4, (-0.1, -0.9, 1.95), (-0.55, 0.2, 1.95), (-0.12, -0.8, 1.95), (-0.55, 0.2, 1.95), lens=40)
 shot(13.4, 15.3, (CX - 0.8, -6.2, 2.6), (CX, 1.0, 0.8), (CX + 0.5, -5.6, 2.1), (CX, 1.0, 0.85), lens=26, fstop=6)
 shot(15.3, 18.2, (CX + 1.0, -0.6, 1.05), (CX + 1.95, 0.85, 0.95), (CX + 1.15, -0.4, 1.0), (CX + 1.95, 0.85, 0.95), lens=30, fstop=3)
-shot(18.2, 20.9, (0.05, -0.95, 1.42), (-0.3, -0.05, 1.2), (0.0, -0.8, 1.38), (-0.3, -0.05, 1.2), lens=40, fstop=2.2)
+shot(18.2, 20.9, (-1.66, -0.25, 1.3), (-1.9, 0.85, 0.93), (-1.72, -0.05, 1.25), (-1.9, 0.85, 0.93), lens=40, fstop=2.8)
 shot(20.9, 22.1, (0.25, -1.8, 1.6), (0.1, 0.2, 1.5), (0.22, -1.45, 1.58), (0.1, 0.2, 1.52), lens=32)
 shot(22.1, 24.4, (-1.0, -1.6, 0.6), (-0.6, 0.2, 1.9), (-0.8, -1.4, 0.7), (-0.6, 0.2, 2.0), lens=24, fstop=4)
 shot(24.4, 27.3, (DX - 1.3, 0.95, 1.05), (DX - 1.5, 1.5, 0.8), (DX - 1.35, 1.1, 0.95), (DX - 1.5, 1.5, 0.8), lens=45, fstop=2.0)
