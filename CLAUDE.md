@@ -67,7 +67,7 @@ Use the commit SHA (not the branch name) so the link always points to that exact
 **File size:** Target ≈ 40 MB per video. `scripts/build.sh` encodes at a fixed video bitrate of 5.5 Mbps (≈ 38–42 MB for 52–58 s). Keep it below GitHub's 50 MB warning limit.
 
 ## 7. YouTube description & links (every video)
-For every weekly video, write `output/youtube_description.md` and paste it in the chat (ready to copy). It must contain:
+After every finished video, paste the YouTube package **directly in the chat as separate copy-ready code blocks** (plain text inside, no Markdown, never just a link to a file): each of the 3 titles in its own block (recommended marked outside the block), the description in one block, tags in one block, the pinned comment in one block. The chat version is the one the owner copies. Also save the same content to `output/videos/<name>.youtube.md`. It must contain:
 1. **Title options (3):** Max ~60 characters, curiosity-driven, with the main search term early (e.g. "AI May Have Solved a $1M Math Problem 🤯"). Mark one as recommended.
 2. **Description:**
    * First 1–2 lines = hook + main keywords (this is what shows in search and above the fold).
