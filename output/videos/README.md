@@ -52,6 +52,7 @@ Alla färdiga videor (Studio v3 / Comedy Club, poster-intro + outro med jingel).
 | # | Fil | Titel | Beskrivning | Längd |
 |---|---|---|---|---|
 | 1 | [ticktock_1_weather-by-hand.mp4](ticktock_1_weather-by-hand.mp4) | It Took 6 Weeks to Forecast 6 Hours… AI Does 10 Days in 1 Minute | Ny serie. Fickuret öppnas → regnigt bondhus ~1917 (Tick i flat cap): Richardsons väderprognos för hand, 6 veckor för 6 timmar, "wildly wrong", drömmen om 64 000 mänskliga räknare → urtavlan snurrar → kontrollrum med jordglob 2023 (Tick i hoodie): GraphCast, 10 dagar på under en minut, bättre på 90 % av testerna → delad bild 6 WEEKS vs < 1 MIN → klockan stängs (loop). Röst bm_fable, vals + regn → synthpuls. | ~33 s |
+| 2 | [ticktock_2_paper-stethoscope.mp4](ticktock_2_paper-stethoscope.mp4) | Why Did a Doctor Roll Up Paper to Hear a Heart? | Första helt-3D-avsnittet (story-stil efter ägarens referens: 3D-streckgubbar, klipp var 1–2 s, ett ord i taget som text). Paris 1816: Laennec (Tick i frack) hör inte patientens hjärta, pinsamt nära → barn knackar genom en bjälke → han rullar papper till ett rör, BA-DUM → urtavlan snurrar → modern vårdcentral: AI-stetoskop, 15 s, ×2 diagnoser (i en studie, med reservation) → delad bild → klockan stängs (loop). Röst bm_fable, cembalo-menuett → hjärtslagspuls. | ~42 s |
 
 ## AI Bounce Docs (16:9, via GitHub Releases)
 

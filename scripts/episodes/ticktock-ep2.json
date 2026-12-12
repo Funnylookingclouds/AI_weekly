@@ -1,0 +1,66 @@
+{
+ "chapters": [
+  {
+   "id": "hook",
+   "title": "H",
+   "start": 0.25,
+   "voice": "bm_fable",
+   "end": 3.577
+  },
+  {
+   "id": "before",
+   "title": "B",
+   "start": 3.877,
+   "voice": "bm_fable",
+   "end": 24.477
+  },
+  {
+   "id": "after",
+   "title": "A",
+   "start": 24.827,
+   "voice": "bm_fable",
+   "end": 37.887
+  },
+  {
+   "id": "end",
+   "title": "E",
+   "start": 38.187,
+   "voice": "bm_fable",
+   "end": 42.019
+  }
+ ],
+ "segments": [
+  {
+   "id": "hook",
+   "start": 0.25,
+   "end": 3.527,
+   "text": "Why did a doctor roll up paper to listen to a heart?",
+   "voice": "bm_fable"
+  },
+  {
+   "id": "before",
+   "start": 3.877,
+   "end": 24.427,
+   "text": "Paris, eighteen sixteen. Doctor Laennec has a problem. His patient's heart is too quiet, and pressing his ear to her chest? Awkward. Then he remembers kids in a courtyard, tapping messages through a long wooden beam. He rolls paper into a tube\u2026 and the heartbeat booms. The stethoscope is born.",
+   "voice": "bm_fable"
+  },
+  {
+   "id": "after",
+   "start": 24.827,
+   "end": 37.837,
+   "text": "Two hundred years later, it got a brain. In a huge UK trial, an AI stethoscope listened for just fifteen seconds. Patients it checked were twice as likely to be diagnosed with heart failure.",
+   "voice": "bm_fable"
+  },
+  {
+   "id": "end",
+   "start": 38.187,
+   "end": 41.969,
+   "text": "From paper tube to AI. Tick tock.",
+   "voice": "bm_fable"
+  }
+ ],
+ "total": 42.019,
+ "voice": "bm_george",
+ "tts": "kokoro-v1.0 (Apache-2.0)",
+ "tail": 0.6
+}

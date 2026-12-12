@@ -27,27 +27,27 @@ const XE = tw("six", 2) - 18;           // after → end (split screen)
 const TCLOSE = tw("tick");              // watch closes → loops to frame 0
 
 // ---------------------------------------------------------------- pieces
-const Badge: React.FC<{ after: boolean; end: boolean }> = ({ after, end }) =>
+export const Badge: React.FC<{ after: boolean; end: boolean }> = ({ after, end }) =>
   <div style={{ position: "absolute", left: 44, top: 70, display: "flex", gap: 12, alignItems: "center", fontFamily: FONT.grot, fontWeight: 800, fontSize: 26, letterSpacing: 3, color: "#fff", textShadow: "0 3px 0 #000" }}>
     <span style={{ background: GOLD, color: "#111", padding: "4px 12px", borderRadius: 6, textShadow: "none" }}>⏱ TICK TOCK</span>
     <span style={{ padding: "3px 10px", borderRadius: 6, border: "3px solid #fff", background: !after || end ? AMBER : "transparent", color: !after || end ? "#111" : "#fff", textShadow: "none" }}>BEFORE AI</span>
     <span style={{ padding: "3px 10px", borderRadius: 6, border: "3px solid #fff", background: after ? CYAN : "transparent", color: after ? "#111" : "#fff", textShadow: "none" }}>AFTER AI</span>
   </div>;
-const Source: React.FC<{ text: string }> = ({ text }) =>
+export const Source: React.FC<{ text: string }> = ({ text }) =>
   <div style={{ position: "absolute", left: 46, right: 46, top: 122, fontFamily: FONT.grot, fontSize: 23, color: "#fff", opacity: 0.75, textShadow: "0 2px 4px #000" }}>{text}</div>;
-const Counter: React.FC<{ f: number; at: number; until: number; label: string; value: string; color: string; x: number; y: number; size?: number }> = ({ f, at, until, label, value, color, x, y, size = 88 }) => {
+export const Counter: React.FC<{ f: number; at: number; until: number; label: string; value: string; color: string; x: number; y: number; size?: number }> = ({ f, at, until, label, value, color, x, y, size = 88 }) => {
   if (f < at || f > until) return null; const s = sp(f, at, 11, 240); const o = interpolate(f, [until - 10, until], [1, 0], cl);
   return <div style={{ position: "absolute", left: x, top: y, transform: `translate(-50%,0) scale(${s})`, opacity: o, textAlign: "center", background: "rgba(6,5,14,0.82)", border: `6px solid ${color}`, borderRadius: 22, padding: "4px 30px 10px", boxShadow: `0 0 30px ${color}66` }}>
     <div style={{ fontFamily: FONT.grot, fontWeight: 700, fontSize: 26, letterSpacing: 5, color: "#fff" }}>{label}</div>
     <div style={{ fontFamily: "Alfa Slab One", fontSize: size, lineHeight: 1, color, textShadow: "0 6px 0 #000", whiteSpace: "nowrap" }}>{value}</div>
   </div>;
 };
-const Tag: React.FC<{ f: number; at: number; until?: number; text: string; color: string; x: number; y: number; rot?: number; size?: number }> = ({ f, at, until = 1e9, text, color, x, y, rot = -4, size = 32 }) => {
+export const Tag: React.FC<{ f: number; at: number; until?: number; text: string; color: string; x: number; y: number; rot?: number; size?: number }> = ({ f, at, until = 1e9, text, color, x, y, rot = -4, size = 32 }) => {
   if (f < at || f > until) return null; const s = sp(f, at, 10, 260);
   return <div style={{ position: "absolute", left: x, top: y, transform: `translate(-50%,-50%) rotate(${rot}deg) scale(${s})`, background: color, color: "#111", fontFamily: FONT.grot, fontWeight: 800, fontSize: size, letterSpacing: 2, padding: "6px 16px", borderRadius: 10, border: "4px solid #111", whiteSpace: "nowrap", boxShadow: "0 6px 0 rgba(0,0,0,0.4)" }}>{text}</div>;
 };
 // the time machine: giant pocket watch dial (open / spinning / closing)
-const Watch: React.FC<{ f: number; spin: number; lid: number; scale: number; opacity?: number }> = ({ f, spin, lid, scale, opacity = 1 }) =>
+export const Watch: React.FC<{ f: number; spin: number; lid: number; scale: number; opacity?: number }> = ({ f, spin, lid, scale, opacity = 1 }) =>
   <svg width={1080} height={1920} style={{ position: "absolute", inset: 0, opacity }} viewBox="-540 -960 1080 1920">
     <g transform={`scale(${scale})`}>
       <circle r={430} fill="#c8963e" stroke="#111" strokeWidth={22} /><circle r={392} fill="#e8c060" stroke="#8a5a20" strokeWidth={10} />
