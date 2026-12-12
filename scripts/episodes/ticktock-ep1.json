@@ -1,0 +1,66 @@
+{
+ "chapters": [
+  {
+   "id": "hook",
+   "title": "H",
+   "start": 0.25,
+   "voice": "bm_fable",
+   "end": 4.708
+  },
+  {
+   "id": "before",
+   "title": "B",
+   "start": 4.958,
+   "voice": "bm_fable",
+   "end": 15.907
+  },
+  {
+   "id": "after",
+   "title": "A",
+   "start": 16.257,
+   "voice": "bm_fable",
+   "end": 27.027
+  },
+  {
+   "id": "end",
+   "title": "E",
+   "start": 27.327,
+   "voice": "bm_fable",
+   "end": 32.793
+  }
+ ],
+ "segments": [
+  {
+   "id": "hook",
+   "start": 0.25,
+   "end": 4.658,
+   "text": "A hundred years ago, one man tried to forecast the weather\u2026 by hand.",
+   "voice": "bm_fable"
+  },
+  {
+   "id": "before",
+   "start": 4.958,
+   "end": 15.857,
+   "text": "Lewis Fry Richardson spent six weeks on pencil math, for a six-hour forecast. It was wildly wrong. He dreamed of a hall of sixty-four thousand human calculators.",
+   "voice": "bm_fable"
+  },
+  {
+   "id": "after",
+   "start": 16.257,
+   "end": 26.977,
+   "text": "Twenty twenty-three. Google DeepMind's GraphCast. Ten days of weather, in under a minute. And it beat the top forecast system on ninety percent of tests.",
+   "voice": "bm_fable"
+  },
+  {
+   "id": "end",
+   "start": 27.327,
+   "end": 32.743,
+   "text": "Six weeks by hand. One minute by AI. Tick tock.",
+   "voice": "bm_fable"
+  }
+ ],
+ "total": 32.793,
+ "voice": "bm_george",
+ "tts": "kokoro-v1.0 (Apache-2.0)",
+ "tail": 0.6
+}

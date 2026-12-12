@@ -1,0 +1,602 @@
+[
+ {
+  "word": "A",
+  "display": "A",
+  "start": 0.356,
+  "end": 0.497,
+  "segment": "hook",
+  "keyword": false
+ },
+ {
+  "word": "hundred",
+  "display": "hundred",
+  "start": 0.497,
+  "end": 0.991,
+  "segment": "hook",
+  "keyword": true
+ },
+ {
+  "word": "years",
+  "display": "years",
+  "start": 0.991,
+  "end": 1.344,
+  "segment": "hook",
+  "keyword": false
+ },
+ {
+  "word": "ago",
+  "display": "ago,",
+  "start": 1.344,
+  "end": 1.627,
+  "segment": "hook",
+  "keyword": false
+ },
+ {
+  "word": "one",
+  "display": "one",
+  "start": 1.627,
+  "end": 1.768,
+  "segment": "hook",
+  "keyword": false
+ },
+ {
+  "word": "man",
+  "display": "man",
+  "start": 1.768,
+  "end": 1.98,
+  "segment": "hook",
+  "keyword": false
+ },
+ {
+  "word": "tried",
+  "display": "tried",
+  "start": 1.98,
+  "end": 2.333,
+  "segment": "hook",
+  "keyword": false
+ },
+ {
+  "word": "to",
+  "display": "to",
+  "start": 2.333,
+  "end": 2.474,
+  "segment": "hook",
+  "keyword": false
+ },
+ {
+  "word": "forecast",
+  "display": "forecast",
+  "start": 2.474,
+  "end": 3.039,
+  "segment": "hook",
+  "keyword": false
+ },
+ {
+  "word": "the",
+  "display": "the",
+  "start": 3.039,
+  "end": 3.181,
+  "segment": "hook",
+  "keyword": false
+ },
+ {
+  "word": "weather",
+  "display": "weather\u2026",
+  "start": 3.181,
+  "end": 3.463,
+  "segment": "hook",
+  "keyword": true
+ },
+ {
+  "word": "by",
+  "display": "by",
+  "start": 3.463,
+  "end": 3.675,
+  "segment": "hook",
+  "keyword": false
+ },
+ {
+  "word": "hand",
+  "display": "hand.",
+  "start": 3.675,
+  "end": 3.958,
+  "segment": "hook",
+  "keyword": true
+ },
+ {
+  "word": "Lewis",
+  "display": "Lewis",
+  "start": 5.053,
+  "end": 5.318,
+  "segment": "before",
+  "keyword": false
+ },
+ {
+  "word": "Fry",
+  "display": "Fry",
+  "start": 5.318,
+  "end": 5.584,
+  "segment": "before",
+  "keyword": false
+ },
+ {
+  "word": "Richardson",
+  "display": "Richardson",
+  "start": 5.584,
+  "end": 6.182,
+  "segment": "before",
+  "keyword": false
+ },
+ {
+  "word": "spent",
+  "display": "spent",
+  "start": 6.182,
+  "end": 6.514,
+  "segment": "before",
+  "keyword": false
+ },
+ {
+  "word": "six",
+  "display": "six",
+  "start": 6.514,
+  "end": 6.78,
+  "segment": "before",
+  "keyword": true
+ },
+ {
+  "word": "weeks",
+  "display": "weeks",
+  "start": 6.78,
+  "end": 7.045,
+  "segment": "before",
+  "keyword": true
+ },
+ {
+  "word": "on",
+  "display": "on",
+  "start": 7.045,
+  "end": 7.112,
+  "segment": "before",
+  "keyword": false
+ },
+ {
+  "word": "pencil",
+  "display": "pencil",
+  "start": 7.112,
+  "end": 7.51,
+  "segment": "before",
+  "keyword": false
+ },
+ {
+  "word": "math",
+  "display": "math,",
+  "start": 7.51,
+  "end": 7.709,
+  "segment": "before",
+  "keyword": false
+ },
+ {
+  "word": "for",
+  "display": "for",
+  "start": 7.709,
+  "end": 7.909,
+  "segment": "before",
+  "keyword": false
+ },
+ {
+  "word": "a",
+  "display": "a",
+  "start": 7.909,
+  "end": 8.042,
+  "segment": "before",
+  "keyword": false
+ },
+ {
+  "word": "six-hour",
+  "display": "six-hour",
+  "start": 8.042,
+  "end": 8.506,
+  "segment": "before",
+  "keyword": false
+ },
+ {
+  "word": "forecast",
+  "display": "forecast.",
+  "start": 8.506,
+  "end": 9.038,
+  "segment": "before",
+  "keyword": false
+ },
+ {
+  "word": "It",
+  "display": "It",
+  "start": 9.848,
+  "end": 10.101,
+  "segment": "before",
+  "keyword": false
+ },
+ {
+  "word": "was",
+  "display": "was",
+  "start": 10.101,
+  "end": 10.354,
+  "segment": "before",
+  "keyword": false
+ },
+ {
+  "word": "wildly",
+  "display": "wildly",
+  "start": 10.354,
+  "end": 11.24,
+  "segment": "before",
+  "keyword": false
+ },
+ {
+  "word": "wrong",
+  "display": "wrong.",
+  "start": 11.24,
+  "end": 11.493,
+  "segment": "before",
+  "keyword": true
+ },
+ {
+  "word": "He",
+  "display": "He",
+  "start": 11.853,
+  "end": 11.989,
+  "segment": "before",
+  "keyword": false
+ },
+ {
+  "word": "dreamed",
+  "display": "dreamed",
+  "start": 11.989,
+  "end": 12.328,
+  "segment": "before",
+  "keyword": false
+ },
+ {
+  "word": "of",
+  "display": "of",
+  "start": 12.328,
+  "end": 12.396,
+  "segment": "before",
+  "keyword": false
+ },
+ {
+  "word": "a",
+  "display": "a",
+  "start": 12.396,
+  "end": 12.532,
+  "segment": "before",
+  "keyword": false
+ },
+ {
+  "word": "hall",
+  "display": "hall",
+  "start": 12.532,
+  "end": 12.735,
+  "segment": "before",
+  "keyword": false
+ },
+ {
+  "word": "of",
+  "display": "of",
+  "start": 12.735,
+  "end": 12.803,
+  "segment": "before",
+  "keyword": false
+ },
+ {
+  "word": "sixty-four",
+  "display": "sixty-four",
+  "start": 12.803,
+  "end": 13.414,
+  "segment": "before",
+  "keyword": false
+ },
+ {
+  "word": "thousand",
+  "display": "thousand",
+  "start": 13.414,
+  "end": 13.889,
+  "segment": "before",
+  "keyword": true
+ },
+ {
+  "word": "human",
+  "display": "human",
+  "start": 13.889,
+  "end": 14.296,
+  "segment": "before",
+  "keyword": false
+ },
+ {
+  "word": "calculators",
+  "display": "calculators.",
+  "start": 14.296,
+  "end": 15.11,
+  "segment": "before",
+  "keyword": false
+ },
+ {
+  "word": "Twenty",
+  "display": "Twenty",
+  "start": 16.313,
+  "end": 16.86,
+  "segment": "after",
+  "keyword": false
+ },
+ {
+  "word": "twenty-three",
+  "display": "twenty-three.",
+  "start": 16.86,
+  "end": 17.681,
+  "segment": "after",
+  "keyword": false
+ },
+ {
+  "word": "Google",
+  "display": "Google",
+  "start": 18.05,
+  "end": 18.513,
+  "segment": "after",
+  "keyword": false
+ },
+ {
+  "word": "DeepMind's",
+  "display": "DeepMind's",
+  "start": 18.513,
+  "end": 19.347,
+  "segment": "after",
+  "keyword": false
+ },
+ {
+  "word": "GraphCast",
+  "display": "GraphCast.",
+  "start": 19.347,
+  "end": 20.274,
+  "segment": "after",
+  "keyword": true
+ },
+ {
+  "word": "Ten",
+  "display": "Ten",
+  "start": 20.616,
+  "end": 20.887,
+  "segment": "after",
+  "keyword": true
+ },
+ {
+  "word": "days",
+  "display": "days",
+  "start": 20.887,
+  "end": 21.248,
+  "segment": "after",
+  "keyword": false
+ },
+ {
+  "word": "of",
+  "display": "of",
+  "start": 21.248,
+  "end": 21.338,
+  "segment": "after",
+  "keyword": false
+ },
+ {
+  "word": "weather",
+  "display": "weather,",
+  "start": 21.338,
+  "end": 21.7,
+  "segment": "after",
+  "keyword": true
+ },
+ {
+  "word": "in",
+  "display": "in",
+  "start": 21.7,
+  "end": 21.88,
+  "segment": "after",
+  "keyword": false
+ },
+ {
+  "word": "under",
+  "display": "under",
+  "start": 21.88,
+  "end": 22.242,
+  "segment": "after",
+  "keyword": false
+ },
+ {
+  "word": "a",
+  "display": "a",
+  "start": 22.242,
+  "end": 22.422,
+  "segment": "after",
+  "keyword": false
+ },
+ {
+  "word": "minute",
+  "display": "minute.",
+  "start": 22.422,
+  "end": 22.874,
+  "segment": "after",
+  "keyword": true
+ },
+ {
+  "word": "And",
+  "display": "And",
+  "start": 23.285,
+  "end": 23.515,
+  "segment": "after",
+  "keyword": false
+ },
+ {
+  "word": "it",
+  "display": "it",
+  "start": 23.515,
+  "end": 23.669,
+  "segment": "after",
+  "keyword": false
+ },
+ {
+  "word": "beat",
+  "display": "beat",
+  "start": 23.669,
+  "end": 23.899,
+  "segment": "after",
+  "keyword": false
+ },
+ {
+  "word": "the",
+  "display": "the",
+  "start": 23.899,
+  "end": 24.052,
+  "segment": "after",
+  "keyword": false
+ },
+ {
+  "word": "top",
+  "display": "top",
+  "start": 24.052,
+  "end": 24.205,
+  "segment": "after",
+  "keyword": false
+ },
+ {
+  "word": "forecast",
+  "display": "forecast",
+  "start": 24.205,
+  "end": 24.819,
+  "segment": "after",
+  "keyword": false
+ },
+ {
+  "word": "system",
+  "display": "system",
+  "start": 24.819,
+  "end": 25.279,
+  "segment": "after",
+  "keyword": false
+ },
+ {
+  "word": "on",
+  "display": "on",
+  "start": 25.279,
+  "end": 25.356,
+  "segment": "after",
+  "keyword": false
+ },
+ {
+  "word": "ninety",
+  "display": "ninety",
+  "start": 25.356,
+  "end": 25.816,
+  "segment": "after",
+  "keyword": true
+ },
+ {
+  "word": "percent",
+  "display": "percent",
+  "start": 25.816,
+  "end": 26.276,
+  "segment": "after",
+  "keyword": true
+ },
+ {
+  "word": "of",
+  "display": "of",
+  "start": 26.276,
+  "end": 26.353,
+  "segment": "after",
+  "keyword": false
+ },
+ {
+  "word": "tests",
+  "display": "tests.",
+  "start": 26.353,
+  "end": 26.736,
+  "segment": "after",
+  "keyword": false
+ },
+ {
+  "word": "Six",
+  "display": "Six",
+  "start": 27.397,
+  "end": 27.858,
+  "segment": "end",
+  "keyword": true
+ },
+ {
+  "word": "weeks",
+  "display": "weeks",
+  "start": 27.858,
+  "end": 28.319,
+  "segment": "end",
+  "keyword": true
+ },
+ {
+  "word": "by",
+  "display": "by",
+  "start": 28.319,
+  "end": 28.665,
+  "segment": "end",
+  "keyword": false
+ },
+ {
+  "word": "hand",
+  "display": "hand.",
+  "start": 28.665,
+  "end": 29.126,
+  "segment": "end",
+  "keyword": true
+ },
+ {
+  "word": "One",
+  "display": "One",
+  "start": 29.475,
+  "end": 29.723,
+  "segment": "end",
+  "keyword": false
+ },
+ {
+  "word": "minute",
+  "display": "minute",
+  "start": 29.723,
+  "end": 30.343,
+  "segment": "end",
+  "keyword": true
+ },
+ {
+  "word": "by",
+  "display": "by",
+  "start": 30.343,
+  "end": 30.715,
+  "segment": "end",
+  "keyword": false
+ },
+ {
+  "word": "AI",
+  "display": "AI.",
+  "start": 30.715,
+  "end": 31.212,
+  "segment": "end",
+  "keyword": false
+ },
+ {
+  "word": "Tick",
+  "display": "Tick",
+  "start": 31.58,
+  "end": 32.127,
+  "segment": "end",
+  "keyword": false
+ },
+ {
+  "word": "tock",
+  "display": "tock.",
+  "start": 32.127,
+  "end": 32.492,
+  "segment": "end",
+  "keyword": true
+ }
+]
