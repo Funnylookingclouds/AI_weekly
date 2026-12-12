@@ -182,4 +182,6 @@ def run(out=None):
         for fr in [int(x) for x in os.environ["STILLS"].split(",")]:
             sc.frame_set(fr); sc.render.filepath = out.rstrip("/") + f"/s_{fr:04d}.jpg"; bpy.ops.render.render(write_still=True)
     else:
+        sc.frame_step = int(os.environ.get("STEP", "1"))
+        sc.render.use_overwrite = False
         sc.render.filepath = out.rstrip("/") + "/g_"; bpy.ops.render.render(animation=True)
