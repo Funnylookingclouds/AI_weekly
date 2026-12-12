@@ -24,9 +24,9 @@ const sfx = (at: number, src: string, v = 0.5) => <Sequence key={src + at} from=
 const X1 = tw("case", 1) - 20, X2 = tw("case", 2) - 20, X3 = tw("case", 3) - 20, X4 = tw("chess", 2) - 30, D = SHERIFF5_DURATION;
 const SCENES: { a: number; b: number; src: string; clip: number; from?: number }[] = [
   { a: 0, b: X1, src: "gulch3d/bg.mp4", clip: 2.5, from: 5.5 },
-  { a: X1, b: X2, src: "sheriff5/bg_chess.mp4", clip: 5.0 },
-  { a: X2, b: X3, src: "sheriff5/bg_lab.mp4", clip: 5.0 },
-  { a: X3, b: X4, src: "sheriff5/bg_rome.mp4", clip: 5.0 },
+  { a: X1, b: X2, src: "sheriff5/bg_chess.mp4", clip: 4.93 },
+  { a: X2, b: X3, src: "sheriff5/bg_lab.mp4", clip: 4.93 },
+  { a: X3, b: X4, src: "sheriff5/bg_rome.mp4", clip: 4.93 },
   { a: X4, b: D, src: "gulch3d/bg.mp4", clip: 2.5, from: 5.5 },
 ];
 
