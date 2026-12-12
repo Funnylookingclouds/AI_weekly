@@ -47,6 +47,12 @@ Alla färdiga videor (Studio v3 / Comedy Club, poster-intro + outro med jingel).
 
 Övrigt: special 7 = [special_7_ai-wont-replace-you.mp4](special_7_ai-wont-replace-you.mp4) – musikpilot "AI Won't Replace You" (neon-trappa, 23 s).
 
+## TICK TOCK – Before AI / After AI (tidsresenären Tick, ~30 s, loop)
+
+| # | Fil | Titel | Beskrivning | Längd |
+|---|---|---|---|---|
+| 1 | [ticktock_1_weather-by-hand.mp4](ticktock_1_weather-by-hand.mp4) | It Took 6 Weeks to Forecast 6 Hours… AI Does 10 Days in 1 Minute | Ny serie. Fickuret öppnas → regnigt bondhus ~1917 (Tick i flat cap): Richardsons väderprognos för hand, 6 veckor för 6 timmar, "wildly wrong", drömmen om 64 000 mänskliga räknare → urtavlan snurrar → kontrollrum med jordglob 2023 (Tick i hoodie): GraphCast, 10 dagar på under en minut, bättre på 90 % av testerna → delad bild 6 WEEKS vs < 1 MIN → klockan stängs (loop). Röst bm_fable, vals + regn → synthpuls. | ~33 s |
+
 ## AI Bounce Docs (16:9, via GitHub Releases)
 
 | # | Fil | Titel | Kort beskrivning | Längd |
