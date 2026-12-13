@@ -56,21 +56,29 @@ def M(name, hexcol, rough=0.6, **kw):
     return COLORS[key]
 
 
-def stick(name, outfit="tailcoat", hat="tickcap", s=1.0, sheriff=False):
-    """sheriff=True: Sheriff Byte identity on any costume – gold star badge + moustache."""
-    ink = M("ink", "#141414", 0.5); skin = M("headwhite", "#f0e2cc", 0.45); glove = M("glove", "#ffffff", 0.5)
+def stick(name, outfit="tailcoat", hat="tickcap", s=1.0, sheriff=False, skin="#f0e2cc", hands=None, coat=None, girth=1.0,
+          head_scale=(1, 1, 1), eye_k=1.0, brow_col="#141414", brow_k=1.0, mouth_k=1.0):
+    """sheriff=True: Sheriff Byte identity on any costume – gold star badge + moustache.
+    Variety (cast3d.py builds archetypes on top): skin tone, hands ('skin' = bare hands, None = white gloves), coat colour,
+    girth (coat width), head_scale (egg / wide / long heads), eye_k (eye size), brow colour + thickness, mouth width."""
+    skin_hex = skin
+    ink = M("ink", "#141414", 0.5); skin = M("skin", skin_hex, 0.5)
+    glove = M("glove", "#ffffff", 0.5) if hands is None else M("skin", skin_hex, 0.5) if hands == "skin" else M("glove", hands, 0.6)
     root = _empty(name + "_root", (0, 0, 0))
     body = _empty(name + "_body", (0, 0, 0.98), root)
-    parts = {"root": root, "body": body, "name": name}
+    parts = {"root": root, "body": body, "name": name, "eye_k": eye_k, "mouth_k": mouth_k, "skin": skin_hex}
     # torso stick + coat
     bpy.ops.mesh.primitive_cylinder_add(radius=0.035, depth=0.62, location=(0, 0, 1.29), vertices=12)
     t = bpy.context.object; t.data.materials.append(ink); t.parent = body; t.location = (0, 0, 0.31)
     coats = {"tailcoat": ("#24345a", 0.2, 0.17, 0.78, 0.0), "whitecoat": ("#f4f6f8", 0.21, 0.24, 0.9, -0.12), "dress": ("#c86a7a", 0.18, 0.42, 1.3, -0.55),
-             "kidjacket": ("#7a5a3a", 0.17, 0.17, 0.5, 0.05), "tshirt": ("#3f9a6a", 0.19, 0.19, 0.52, 0.05), "waistcoat": ("#e0a83a", 0.18, 0.16, 0.55, 0.0), "sheriff": ("#c8873e", 0.2, 0.2, 0.62, 0.0), "shirt": ("#3a78b8", 0.19, 0.19, 0.6, 0.0)}
+             "kidjacket": ("#7a5a3a", 0.17, 0.17, 0.5, 0.05), "tshirt": ("#3f9a6a", 0.19, 0.19, 0.52, 0.05), "waistcoat": ("#e0a83a", 0.18, 0.16, 0.55, 0.0), "sheriff": ("#c8873e", 0.2, 0.2, 0.62, 0.0), "shirt": ("#3a78b8", 0.19, 0.19, 0.6, 0.0),
+             "tweed": ("#6e6244", 0.21, 0.23, 0.74, 0.0), "duster": ("#5e4128", 0.2, 0.34, 1.12, 0.0), "tunic": ("#3e5a36", 0.22, 0.27, 0.72, 0.0),
+             "hoodie": ("#2f8a8a", 0.21, 0.21, 0.6, 0.0), "sweater": ("#2a3a5a", 0.2, 0.22, 0.64, 0.0)}
     if outfit in coats:
         col, r_top, r_bot, h, zoff = coats[outfit]
         bpy.ops.mesh.primitive_cone_add(radius1=r_bot, radius2=r_top, depth=h, location=(0, 0, 1.6 - h / 2 + zoff * 0 - 0.02), vertices=24)
-        c = bpy.context.object; c.data.materials.append(M("coat_" + outfit, col, 0.75)); bpy.ops.object.shade_smooth()
+        c = bpy.context.object; c.data.materials.append(M("coat_" + outfit, coat or col, 0.75)); bpy.ops.object.shade_smooth()
+        c.scale = (girth, girth, 1.0); parts["coat"] = c
         c.parent = body; c.location = (0, 0, 0.6 - h / 2)
         if outfit == "tailcoat":  # tails + cravat + buttons
             bpy.ops.mesh.primitive_cube_add(location=(0, 0.14, 0.75)); tl = bpy.context.object; tl.scale = (0.14, 0.02, 0.3)
@@ -95,7 +103,7 @@ def stick(name, outfit="tailcoat", hat="tickcap", s=1.0, sheriff=False):
     eyes, pupils, lids = [], [], []
     for sx in (-1, 1):
         e = _mesh(bpy.ops.mesh.primitive_uv_sphere_add, head, (sx * 0.13, -0.29, 2.05), white, radius=0.105, segments=24, ring_count=12)
-        e.scale = (1.0, 0.62, 1.2); bpy.ops.object.shade_smooth(); eyes.append(e)
+        e.scale = (eye_k, 0.62, 1.2 * eye_k); bpy.ops.object.shade_smooth(); eyes.append(e)
         pu = _mesh(bpy.ops.mesh.primitive_uv_sphere_add, head, (sx * 0.13, -0.345, 2.045), ink, radius=0.06, segments=16, ring_count=8); bpy.ops.object.shade_smooth()
         pu.scale = (1.0, 0.6, 1.15); pupils.append(pu)
         _mesh(bpy.ops.mesh.primitive_uv_sphere_add, pu, (sx * 0.13 - 0.02, -0.38, 2.075), emis("eyehi", srgb("#ffffff"), 3), radius=0.017, segments=8, ring_count=4)
@@ -110,7 +118,7 @@ def stick(name, outfit="tailcoat", hat="tickcap", s=1.0, sheriff=False):
     parts["eyes"] = eyes; parts["pupils"] = pupils; parts["lids"] = lids
     brows = []
     for sx in (-1, 1):
-        b = _mesh(bpy.ops.mesh.primitive_cube_add, head, (sx * 0.13, -0.31, 2.22), ink, size=1, scale=(0.12, 0.03, 0.035)); b.rotation_euler = (R(-12), 0, 0)
+        b = _mesh(bpy.ops.mesh.primitive_cube_add, head, (sx * 0.13, -0.31, 2.22), M("brow", brow_col, 0.8), size=1, scale=(0.12 * (0.8 + 0.2 * brow_k), 0.03, 0.035 * brow_k)); b.rotation_euler = (R(-12), 0, 0)
         md = b.modifiers.new("bv", "BEVEL"); md.width = 0.012; md.segments = 3; brows.append(b)
     parts["brows"] = brows
     mouth = _mesh(bpy.ops.mesh.primitive_uv_sphere_add, head, (0, -0.325, 1.85), M("mouth", "#3a0e0e", 0.6), radius=0.06, segments=16, ring_count=8)
@@ -193,6 +201,7 @@ def stick(name, outfit="tailcoat", hat="tickcap", s=1.0, sheriff=False):
         c = bpy.context.object; c.data.materials.append(ink); bpy.ops.object.shade_smooth(); c.parent = kn; c.location = (0, 0, -0.22)
         bt = _mesh(bpy.ops.mesh.primitive_cube_add, kn, (sx, -0.06, 0.05), M("boot", "#3a2416" if outfit != "whitecoat" else "#2a2a30", 0.6), size=1, scale=(0.11, 0.22, 0.09))
         md = bt.modifiers.new("b", "BEVEL"); md.width = 0.03; md.segments = 3
+    head.scale = head_scale
     root.scale = (s, s, s)
     return parts
 
@@ -240,7 +249,7 @@ def brows(p, t, ang, up=0.0):
 
 def eyes_wide(p, t, k=1.0):
     for e in p["eyes"]:
-        e.scale = (1.0 * k, 0.55, 1.2 * k); e.keyframe_insert("scale", frame=F(t))
+        ek = p.get("eye_k", 1.0); e.scale = (ek * k, 0.62, 1.2 * ek * k); e.keyframe_insert("scale", frame=F(t))
 
 
 def lids(p, t, close=0.0):
@@ -267,7 +276,7 @@ def look(p, t, dx=0.0, dz=0.0):
 EXPR = {  # brow angle (+ = angry/in-down), brow up, lid close (<0 = extra wide), eye scale, mouth arc, arc size, blush, sweat, mouth open
     "neutral":    (0, 0.00, 0.05, 1.0, None, 0, 0, 0, 0.25),
     "happy":      (-8, 0.02, 0.2, 1.0, "smile", 1.1, 0.8, 0, 0.2),
-    "grin":       (-12, 0.04, 0.3, 1.0, "smile", 1.5, 1.0, 0, 0.7),
+    "grin":       (-12, 0.04, 0.3, 1.0, "smile", 1.2, 1.0, 0, 0.55),
     "proud":      (-6, 0.03, 0.6, 1.0, "smile", 1.3, 0.7, 0, 0.15),
     "surprised":  (-20, 0.08, -0.25, 1.3, None, 0, 0, 0, 1.1),
     "shocked":    (-26, 0.11, -0.3, 1.5, None, 0, 0, 1, 1.5),
@@ -281,7 +290,7 @@ EXPR = {  # brow angle (+ = angry/in-down), brow up, lid close (<0 = extra wide)
 
 def expr(p, t, name):
     ang, up, lc, ek, arc, asz, bl, swt, mo = EXPR[name]
-    m = p["mouth"]; m.scale = (1.3 - 0.35 * max(0, mo - 0.25), 0.35, mo); m.keyframe_insert("scale", frame=F(t))
+    mk = p.get("mouth_k", 1.0); m = p["mouth"]; m.scale = ((1.3 - 0.35 * max(0, mo - 0.25)) * mk, 0.35, mo); m.keyframe_insert("scale", frame=F(t))
     brows(p, t, ang, up); lids(p, t, lc); eyes_wide(p, t, ek)
     for nm, a in p["arcs"].items():
         k = asz if nm == arc else 0.0
@@ -300,7 +309,7 @@ def lipsync(p, words_path, off, t0=0.0, t1=1e9):
         t = (fr - 1) / FPS + off
         w = next((x for x in W if x["start"] <= t <= x["end"] + 0.02), None)
         o = 0.25 + (0.9 * abs(math.sin((t - w["start"]) * 15)) if w else 0)
-        m.scale = (1.3 - 0.25 * (o - 0.25), 0.35, o); m.keyframe_insert("scale", frame=fr)
+        m.scale = ((1.3 - 0.25 * (o - 0.25)) * p.get("mouth_k", 1.0), 0.35, o); m.keyframe_insert("scale", frame=fr)
 
 
 def show(objs, t_on=None, t_off=None):
