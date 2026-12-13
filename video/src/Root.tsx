@@ -34,6 +34,7 @@ import { TW1Sheriff, TW1Fact, TW1Planet, TW1A_DURATION, TW1B_DURATION, TW1C_DURA
 import { Gulch3D, GULCH3D_DURATION } from "./pilots/Gulch3D";
 import { SheriffEp4, SHERIFF4_DURATION } from "./characters/SheriffEp4";
 import { SheriffEp5, SHERIFF5_DURATION } from "./characters/SheriffEp5";
+import { SheriffEp7, SHERIFF7_DURATION } from "./characters/SheriffEp7";
 import { TickTock1, TICKTOCK1_DURATION } from "./ticktock/TickTock1";
 import { TickTock2, TICKTOCK2_DURATION } from "./ticktock/TickTock2";
 import { Car3DTest, DURATION_3D } from "./pagesand/car3d/Car3DTest";
@@ -75,6 +76,7 @@ export const Root: React.FC = () => (
     <Composition id="Gulch3D" component={Gulch3D} durationInFrames={GULCH3D_DURATION} fps={60} width={1080} height={1920} />
     <Composition id="SheriffEp4" component={SheriffEp4} durationInFrames={SHERIFF4_DURATION} fps={60} width={1080} height={1920} />
     <Composition id="SheriffEp5" component={SheriffEp5} durationInFrames={SHERIFF5_DURATION} fps={60} width={1080} height={1920} />
+    <Composition id="SheriffEp7" component={SheriffEp7} durationInFrames={SHERIFF7_DURATION} fps={60} width={1080} height={1920} />
     <Composition id="TickTock1" component={TickTock1} durationInFrames={TICKTOCK1_DURATION} fps={60} width={1080} height={1920} />
     <Composition id="TickTock2" component={TickTock2} durationInFrames={TICKTOCK2_DURATION} fps={60} width={1080} height={1920} />
     <Still id="StickClubStyleA" component={StickClubStyle} width={1080} height={1920} defaultProps={{ variant: 0 }} />

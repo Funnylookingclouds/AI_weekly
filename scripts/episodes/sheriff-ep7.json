@@ -1,0 +1,80 @@
+{
+ "chapters": [
+  {
+   "id": "hook",
+   "title": "H",
+   "start": 0.25,
+   "voice": "am_fenrir",
+   "end": 2.66
+  },
+  {
+   "id": "before",
+   "title": "B",
+   "start": 2.86,
+   "voice": "am_fenrir",
+   "end": 13.422
+  },
+  {
+   "id": "boom",
+   "title": "D",
+   "start": 13.972,
+   "voice": "am_fenrir",
+   "end": 16.161
+  },
+  {
+   "id": "after",
+   "title": "A",
+   "start": 16.461,
+   "voice": "am_fenrir",
+   "end": 25.417
+  },
+  {
+   "id": "end",
+   "title": "E",
+   "start": 25.717,
+   "voice": "am_fenrir",
+   "end": 28.525
+  }
+ ],
+ "segments": [
+  {
+   "id": "hook",
+   "start": 0.25,
+   "end": 2.61,
+   "text": "This rolled-up paper changed medicine, partner.",
+   "voice": "am_fenrir"
+  },
+  {
+   "id": "before",
+   "start": 2.86,
+   "end": 13.372,
+   "text": "Paris, eighteen sixteen. Doctor Laennec can't hear a patient's heart. Ear on her chest? Way too awkward. Then he spots kids tapping secret messages through a wooden beam. He rolls paper into a tube\u2026",
+   "voice": "am_fenrir"
+  },
+  {
+   "id": "boom",
+   "start": 13.972,
+   "end": 16.111,
+   "text": "BA-DUM! The stethoscope is born.",
+   "voice": "am_fenrir"
+  },
+  {
+   "id": "after",
+   "start": 16.461,
+   "end": 25.367,
+   "text": "Two hundred years later? It got an AI brain. Fifteen seconds to flag heart failure. In a UK trial, patients it checked were twice as likely to be diagnosed.",
+   "voice": "am_fenrir"
+  },
+  {
+   "id": "end",
+   "start": 25.717,
+   "end": 28.475,
+   "text": "Paper tube to AI. Facts first, partner.",
+   "voice": "am_fenrir"
+  }
+ ],
+ "total": 28.525,
+ "voice": "bm_george",
+ "tts": "kokoro-v1.0 (Apache-2.0)",
+ "tail": 0.6
+}
