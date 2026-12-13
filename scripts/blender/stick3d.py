@@ -213,4 +213,5 @@ def show(objs, t_on=None, t_off=None):
                 o.hide_render = True; o.keyframe_insert("hide_render", frame=1)
                 o.hide_render = False; o.keyframe_insert("hide_render", frame=F(t_on))
             if t_off is not None:
+                if t_on is None: o.hide_render = False; o.keyframe_insert("hide_render", frame=1)
                 o.hide_render = True; o.keyframe_insert("hide_render", frame=F(t_off))
