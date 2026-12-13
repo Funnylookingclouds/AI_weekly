@@ -150,6 +150,7 @@ pose(L, 1.45, lean=25, head=(10, 25, 0)); pose(L, 1.75, lean=12, head=(-6, 5, -5
 pose(P, 1.6, head=(4, -10, 10)); expr(P, 1.5, "happy")
 heart_glow(P, [(0.35, 1.0), (0.62, 0.8), (13.78, 1.3), (14.05, 1.0)])
 # B: Paris, 1816 – he walks in from the left, tips the top hat at "Laennec", cups an ear at "can't hear"
+pose(L, TA - 0.05, at=LA, turn=55)  # hold the hook tableau until the whip
 pose(L, TA, at=(-2.4, -0.9), turn=116, lean=8, head=(0, 0, 0), armR=(0, 8, 10), armL=(0, 8, 10)); expr(L, TA, "proud")
 walk_cycle(L, TA + 0.05, 3.95, (-2.4, -0.9), (-0.3, 0.12), 116)
 pose(L, 4.0, at=(-0.3, 0.12), turn=25, lean=0, legL=(0, 3, 0), legR=(0, 3, 0), armL=(0, 8, 10), armR=(0, 8, 10), hop=0.0)
