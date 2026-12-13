@@ -56,8 +56,9 @@ def M(name, hexcol, rough=0.6, **kw):
     return COLORS[key]
 
 
-def stick(name, outfit="tailcoat", hat="tickcap", s=1.0):
-    ink = M("ink", "#141414", 0.5); skin = M("headwhite", "#f6f2ea", 0.45); glove = M("glove", "#ffffff", 0.5)
+def stick(name, outfit="tailcoat", hat="tickcap", s=1.0, sheriff=False):
+    """sheriff=True: Sheriff Byte identity on any costume – gold star badge + moustache."""
+    ink = M("ink", "#141414", 0.5); skin = M("headwhite", "#f0e2cc", 0.45); glove = M("glove", "#ffffff", 0.5)
     root = _empty(name + "_root", (0, 0, 0))
     body = _empty(name + "_body", (0, 0, 0.98), root)
     parts = {"root": root, "body": body, "name": name}
@@ -65,7 +66,7 @@ def stick(name, outfit="tailcoat", hat="tickcap", s=1.0):
     bpy.ops.mesh.primitive_cylinder_add(radius=0.035, depth=0.62, location=(0, 0, 1.29), vertices=12)
     t = bpy.context.object; t.data.materials.append(ink); t.parent = body; t.location = (0, 0, 0.31)
     coats = {"tailcoat": ("#24345a", 0.2, 0.17, 0.78, 0.0), "whitecoat": ("#f4f6f8", 0.21, 0.24, 0.9, -0.12), "dress": ("#c86a7a", 0.18, 0.42, 1.3, -0.55),
-             "kidjacket": ("#7a5a3a", 0.17, 0.17, 0.5, 0.05), "tshirt": ("#3f9a6a", 0.19, 0.19, 0.52, 0.05), "waistcoat": ("#e0a83a", 0.18, 0.16, 0.55, 0.0)}
+             "kidjacket": ("#7a5a3a", 0.17, 0.17, 0.5, 0.05), "tshirt": ("#3f9a6a", 0.19, 0.19, 0.52, 0.05), "waistcoat": ("#e0a83a", 0.18, 0.16, 0.55, 0.0), "sheriff": ("#c8873e", 0.2, 0.2, 0.62, 0.0), "shirt": ("#3a78b8", 0.19, 0.19, 0.6, 0.0)}
     if outfit in coats:
         col, r_top, r_bot, h, zoff = coats[outfit]
         bpy.ops.mesh.primitive_cone_add(radius1=r_bot, radius2=r_top, depth=h, location=(0, 0, 1.6 - h / 2 + zoff * 0 - 0.02), vertices=24)
@@ -88,18 +89,61 @@ def stick(name, outfit="tailcoat", hat="tickcap", s=1.0):
     # head
     head = _empty(name + "_head", (0, 0, 1.98), body); parts["head"] = head
     hm = _mesh(bpy.ops.mesh.primitive_uv_sphere_add, head, (0, 0, 1.98), skin, radius=0.36, segments=32, ring_count=16); bpy.ops.object.shade_smooth()
-    eyes = []
+    # ---- expressive face v2: sclera + pupils (look), upper lids (blink/squint), thick brows, talk mouth with teeth,
+    #      smile / frown arcs, blush, sweat drop.  Driven by expr(p, t, name), look(p, t, dx, dz), blink, lipsync.
+    white = M("eyewhite", "#ffffff", 0.25); lidm = skin
+    eyes, pupils, lids = [], [], []
     for sx in (-1, 1):
-        e = _mesh(bpy.ops.mesh.primitive_uv_sphere_add, head, (sx * 0.12, -0.315, 2.03), ink, radius=0.062, segments=16, ring_count=8)
-        e.scale = (0.85, 0.45, 1.25); bpy.ops.object.shade_smooth(); eyes.append(e)
-        _mesh(bpy.ops.mesh.primitive_uv_sphere_add, e, (sx * 0.12 - 0.018, -0.345, 2.06), emis("eyehi", srgb("#ffffff"), 2), radius=0.016, segments=8, ring_count=4)
-    parts["eyes"] = eyes
+        e = _mesh(bpy.ops.mesh.primitive_uv_sphere_add, head, (sx * 0.13, -0.29, 2.05), white, radius=0.105, segments=24, ring_count=12)
+        e.scale = (1.0, 0.62, 1.2); bpy.ops.object.shade_smooth(); eyes.append(e)
+        pu = _mesh(bpy.ops.mesh.primitive_uv_sphere_add, head, (sx * 0.13, -0.345, 2.045), ink, radius=0.06, segments=16, ring_count=8); bpy.ops.object.shade_smooth()
+        pu.scale = (1.0, 0.6, 1.15); pupils.append(pu)
+        _mesh(bpy.ops.mesh.primitive_uv_sphere_add, pu, (sx * 0.13 - 0.02, -0.38, 2.075), emis("eyehi", srgb("#ffffff"), 3), radius=0.017, segments=8, ring_count=4)
+        lp = _empty(name + f"_lid{sx}", (sx * 0.13, -0.29, 2.05), head)
+        bpy.ops.mesh.primitive_uv_sphere_add(radius=0.114, segments=24, ring_count=12, location=(sx * 0.13, -0.29, 2.05))
+        ld = bpy.context.object
+        for v in ld.data.vertices:  # keep the top half only (a lid cap)
+            if v.co.z < 0: v.co.z = 0.0
+        ld.data.materials.append(lidm); bpy.ops.object.shade_smooth(); ld.parent = lp; ld.location = (0, 0, 0); ld.scale = (1.0, 0.66, 1.25)
+        lp.rotation_euler = (R(-75), 0, 0)  # open: lid rolled up/back
+        lids.append(lp)
+    parts["eyes"] = eyes; parts["pupils"] = pupils; parts["lids"] = lids
     brows = []
     for sx in (-1, 1):
-        b = _mesh(bpy.ops.mesh.primitive_cube_add, head, (sx * 0.12, -0.31, 2.16), ink, size=1, scale=(0.09, 0.02, 0.022)); b.rotation_euler = (R(-12), 0, 0); brows.append(b)
+        b = _mesh(bpy.ops.mesh.primitive_cube_add, head, (sx * 0.13, -0.31, 2.22), ink, size=1, scale=(0.12, 0.03, 0.035)); b.rotation_euler = (R(-12), 0, 0)
+        md = b.modifiers.new("bv", "BEVEL"); md.width = 0.012; md.segments = 3; brows.append(b)
     parts["brows"] = brows
-    mouth = _mesh(bpy.ops.mesh.primitive_uv_sphere_add, head, (0, -0.33, 1.86), M("mouth", "#3a0e0e", 0.6), radius=0.06, segments=16, ring_count=8)
+    mouth = _mesh(bpy.ops.mesh.primitive_uv_sphere_add, head, (0, -0.325, 1.85), M("mouth", "#3a0e0e", 0.6), radius=0.06, segments=16, ring_count=8)
     mouth.scale = (1.3, 0.35, 0.25); mouth.rotation_euler = (R(-15), 0, 0); parts["mouth"] = mouth
+    _mesh(bpy.ops.mesh.primitive_cube_add, mouth, (0, -0.34, 1.875), M("teeth", "#fbfbf6", 0.4), size=1, scale=(0.08, 0.02, 0.035))
+    tg = _mesh(bpy.ops.mesh.primitive_uv_sphere_add, mouth, (0, -0.335, 1.83), M("tongue", "#e0606a", 0.6), radius=0.04, segments=12, ring_count=6); tg.scale = (1.2, 0.5, 0.6)
+    arcs = {}
+    for nm, flip in (("smile", 0), ("frown", 1)):
+        a = _mesh(bpy.ops.mesh.primitive_torus_add, head, (0, -0.33, 1.9 if not flip else 1.83), None, major_radius=0.085, minor_radius=0.016, major_segments=32, minor_segments=8)
+        for v in a.data.vertices:  # keep the lower half = smile (upper half = frown)
+            if (v.co.y > 0.01) if not flip else (v.co.y < -0.01): v.co.y = 0.01 if not flip else -0.01
+        a.rotation_euler = (R(90), 0, 0); a.data.materials.append(ink); bpy.ops.object.shade_smooth()
+        a.scale = (0, 0, 0); arcs[nm] = a
+    parts["arcs"] = arcs
+    blush = []
+    for sx in (-1, 1):
+        c = _mesh(bpy.ops.mesh.primitive_uv_sphere_add, head, (sx * 0.22, -0.27, 1.9), emis("blush", srgb("#ff6a8a"), 0.9), radius=0.055, segments=12, ring_count=6)
+        c.scale = (0, 0, 0); blush.append(c)
+    parts["blush"] = blush
+    sw = _mesh(bpy.ops.mesh.primitive_uv_sphere_add, head, (0.3, -0.18, 2.17), M("sweat", "#8fd8ff", 0.05, emit=srgb("#8fd8ff"), estr=0.4), radius=0.04, segments=12, ring_count=6)
+    sw.scale = (0, 0, 0); parts["sweat"] = sw
+    if sheriff:  # moustache + star badge
+        for sx in (-1, 1):
+            m_ = _mesh(bpy.ops.mesh.primitive_uv_sphere_add, head, (sx * 0.06, -0.335, 1.93), M("stache", "#4a2a14", 0.7), radius=0.06, segments=16, ring_count=8)
+            m_.scale = (1.3, 0.45, 0.42); m_.rotation_euler = (0, R(sx * -18), 0); bpy.ops.object.shade_smooth()
+        bpy.ops.mesh.primitive_circle_add(vertices=10, radius=0.075, fill_type="NGON", location=(0, 0, 0))
+        st = bpy.context.object
+        for i, v in enumerate(st.data.vertices):
+            if i % 2: v.co *= 0.45
+        st.data.materials.append(M("starg", "#f0c040", 0.25, metal=1.0)); sd_ = st.modifiers.new("t", "SOLIDIFY"); sd_.thickness = 0.02
+        bv_ = st.modifiers.new("b", "BEVEL"); bv_.width = 0.005
+        st.rotation_euler = (R(90), 0, 0); st.parent = body; st.location = Vector((-0.09, -0.215, 1.42)) - parent_world(body)
+        parts["star"] = st
     # hats
     if hat == "tickcap":
         cap = _mesh(bpy.ops.mesh.primitive_uv_sphere_add, head, (0, 0.02, 2.06), M("cap", "#7a4a24", 0.8), radius=0.375, segments=24, ring_count=12)
@@ -110,6 +154,20 @@ def stick(name, outfit="tailcoat", hat="tickcap", s=1.0):
         for sx in (-1, 1):
             g = _mesh(bpy.ops.mesh.primitive_torus_add, head, (sx * 0.11, -0.3, 2.3), M("brass", "#c8963e", 0.3, metal=1.0), major_radius=0.075, minor_radius=0.022, rotation=(R(70), 0, 0))
             _mesh(bpy.ops.mesh.primitive_cylinder_add, head, (sx * 0.11, -0.3, 2.3), M("lens", "#8fd8ff", 0.05, emit=srgb("#8fd8ff"), estr=0.6), radius=0.06, depth=0.02, rotation=(R(70), 0, 0))
+    elif hat == "stetson":
+        hc = M("stetson", "#8a5a2a", 0.75)
+        b_ = _mesh(bpy.ops.mesh.primitive_uv_sphere_add, head, (0, 0, 2.3), hc, radius=0.6, segments=32, ring_count=12); b_.scale = (1.0, 0.86, 0.07); bpy.ops.object.shade_smooth()
+        for v in b_.data.vertices:  # curl the brim sides up
+            v.co.z += 3.2 * (abs(v.co.x) / 0.6) ** 3
+        c_ = _mesh(bpy.ops.mesh.primitive_cylinder_add, head, (0, 0, 2.48), hc, radius=0.27, depth=0.34, vertices=32); c_.scale = (1.0, 0.85, 1.0); bpy.ops.object.shade_smooth()
+        bv_ = c_.modifiers.new("b", "BEVEL"); bv_.width = 0.06; bv_.segments = 4
+        _mesh(bpy.ops.mesh.primitive_cylinder_add, head, (0, 0, 2.36), M("band", "#2a1a10", 0.6), radius=0.275, depth=0.06, vertices=32).scale = (1.0, 0.86, 1.0)
+        _mesh(bpy.ops.mesh.primitive_uv_sphere_add, head, (0, 0, 2.66), hc, radius=0.2, segments=16, ring_count=8).scale = (0.4, 1.0, 0.35)  # dent ridge
+    elif hat == "tophat":
+        hc = M("tophat", "#1a1a22", 0.5)
+        _mesh(bpy.ops.mesh.primitive_cylinder_add, head, (0, 0, 2.33), hc, radius=0.46, depth=0.03, vertices=32).scale = (1.0, 0.9, 1.0)
+        t_ = _mesh(bpy.ops.mesh.primitive_cylinder_add, head, (0, 0, 2.59), hc, radius=0.26, depth=0.52, vertices=32); bpy.ops.object.shade_smooth()
+        _mesh(bpy.ops.mesh.primitive_cylinder_add, head, (0, 0, 2.39), M("hatband", "#8a1a2a", 0.6), radius=0.265, depth=0.08, vertices=32)
     elif hat == "flatcap":
         c = _mesh(bpy.ops.mesh.primitive_uv_sphere_add, head, (0, 0, 2.17), M("flat", "#6a5a44", 0.9), radius=0.33, segments=20, ring_count=10); c.scale = (1.05, 1.1, 0.42)
         _mesh(bpy.ops.mesh.primitive_cylinder_add, head, (0, -0.32, 2.2), M("flat", "#6a5a44", 0.9), radius=0.16, depth=0.03, scale=(1.3, 0.8, 1))
@@ -117,7 +175,7 @@ def stick(name, outfit="tailcoat", hat="tickcap", s=1.0):
         c = _mesh(bpy.ops.mesh.primitive_uv_sphere_add, head, (0, 0.06, 2.06), M("bonnet", "#f2e6c8", 0.8), radius=0.39, segments=20, ring_count=10)
         for v in c.data.vertices:
             if v.co.y < -0.12: v.co.y = -0.12
-        _mesh(bpy.ops.mesh.primitive_torus_add, head, (0, -0.08, 2.05), M("ribbon", "#7a2a50", 0.7), major_radius=0.36, minor_radius=0.025, rotation=(0, R(90), 0))
+        _mesh(bpy.ops.mesh.primitive_torus_add, head, (0, -0.08, 2.05), M("ribbon", "#7a2a50", 0.7), major_radius=0.36, minor_radius=0.025, rotation=(R(90), 0, 0))
     # arms (shoulders at 1.55), legs (hips at 0.98 = body origin)
     parts["armL"] = _limb(body, (-0.14, 0, 1.56), 0.38, 0.032, ink, name + "_armL")
     parts["armR"] = _limb(body, (0.14, 0, 1.56), 0.38, 0.032, ink, name + "_armR")
@@ -176,20 +234,63 @@ def pose(p, t, armL=None, armR=None, legL=None, legR=None, lean=None, head=None,
 def brows(p, t, ang, up=0.0):
     for k, b in enumerate(p["brows"]):
         sx = -1 if k == 0 else 1
-        b.rotation_euler = (R(-12), R(sx * ang), 0); b.location.z = 0.18 + up
+        b.rotation_euler = (R(-12), R(sx * ang), 0); b.location.z = 0.24 + up
         b.keyframe_insert("rotation_euler", frame=F(t)); b.keyframe_insert("location", frame=F(t))
 
 
 def eyes_wide(p, t, k=1.0):
     for e in p["eyes"]:
-        e.scale = (0.85 * k, 0.45, 1.25 * k); e.keyframe_insert("scale", frame=F(t))
+        e.scale = (1.0 * k, 0.55, 1.2 * k); e.keyframe_insert("scale", frame=F(t))
+
+
+def lids(p, t, close=0.0):
+    """0 = open, 1 = shut (upper lid rolls down)."""
+    for l in p["lids"]:
+        l.rotation_euler = (R(-75 + 85 * close), 0, 0); l.keyframe_insert("rotation_euler", frame=F(t))
 
 
 def blink(p, times):
     for t in times:
-        for e in p["eyes"]:
-            for dt, sz in ((-0.06, 1.25), (0.0, 0.12), (0.08, 1.25)):
-                e.scale = (0.85, 0.45, sz); e.keyframe_insert("scale", frame=F(t + dt))
+        for dt, c in ((-0.06, None), (0.0, 1.0), (0.09, None)):
+            if c is None:
+                for l in p["lids"]: l.keyframe_insert("rotation_euler", frame=F(t + dt))  # hold current
+            else: lids(p, t + dt, c)
+
+
+def look(p, t, dx=0.0, dz=0.0):
+    """move pupils inside the eyes (dx, dz in −1..1)."""
+    for pu in p["pupils"]:
+        if "rest" not in pu: pu["rest"] = tuple(pu.location)
+        r0 = pu["rest"]; pu.location = (r0[0] + dx * 0.03, r0[1], r0[2] + dz * 0.025); pu.keyframe_insert("location", frame=F(t))
+
+
+EXPR = {  # brow angle (+ = angry/in-down), brow up, lid close (<0 = extra wide), eye scale, mouth arc, arc size, blush, sweat, mouth open
+    "neutral":    (0, 0.00, 0.05, 1.0, None, 0, 0, 0, 0.25),
+    "happy":      (-8, 0.02, 0.2, 1.0, "smile", 1.1, 0.8, 0, 0.2),
+    "grin":       (-12, 0.04, 0.3, 1.0, "smile", 1.5, 1.0, 0, 0.7),
+    "proud":      (-6, 0.03, 0.6, 1.0, "smile", 1.3, 0.7, 0, 0.15),
+    "surprised":  (-20, 0.08, -0.25, 1.3, None, 0, 0, 0, 1.1),
+    "shocked":    (-26, 0.11, -0.3, 1.5, None, 0, 0, 1, 1.5),
+    "worried":    (-30, 0.04, 0.15, 1.1, "frown", 1.0, 0, 1, 0.15),
+    "awkward":    (-22, 0.04, 0.3, 1.0, "smile", 0.8, 1.3, 1, 0.15),
+    "determined": (26, -0.03, 0.45, 1.0, None, 0, 0, 0, 0.2),
+    "angry":      (34, -0.04, 0.4, 1.0, "frown", 1.1, 0, 0, 0.3),
+    "curious":    (-10, 0.04, 0.1, 1.15, None, 0, 0, 0, 0.45),
+}
+
+
+def expr(p, t, name):
+    ang, up, lc, ek, arc, asz, bl, swt, mo = EXPR[name]
+    m = p["mouth"]; m.scale = (1.3 - 0.35 * max(0, mo - 0.25), 0.35, mo); m.keyframe_insert("scale", frame=F(t))
+    brows(p, t, ang, up); lids(p, t, lc); eyes_wide(p, t, ek)
+    for nm, a in p["arcs"].items():
+        k = asz if nm == arc else 0.0
+        a.scale = (k, k, k); a.keyframe_insert("scale", frame=F(t))
+    for c in p["blush"]:
+        c.scale = (bl, 0.4 * bl, 0.7 * bl); c.keyframe_insert("scale", frame=F(t))
+    sw = p["sweat"]; sw.scale = (swt, swt * 0.8, swt * 1.4); sw.keyframe_insert("scale", frame=F(t))
+    if name == "curious":
+        b = p["brows"][1]; b.location.z += 0.04; b.keyframe_insert("location", frame=F(t))
 
 
 def lipsync(p, words_path, off, t0=0.0, t1=1e9):
