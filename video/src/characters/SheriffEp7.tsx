@@ -87,7 +87,7 @@ const Chip: React.FC<{ ai: boolean }> = ({ ai }) =>
     <span style={{ background: ai ? CYAN : AMBER, color: "#111", padding: "4px 12px", borderRadius: 6, border: "3px solid #111" }}>{ai ? "CASE: THE AI EAR" : "CASE: THE PAPER TUBE"}</span>
   </div>;
 
-export const SheriffEp7: React.FC = () => {
+export const SheriffEp7: React.FC<{ bg?: React.ReactNode }> = ({ bg }) => {
   const f = useCurrentFrame(); const ai = f >= TG && f < TL;
   const tParis = tw("paris"), tEight = tw("eighteen"), tLae = tw("laennec"), tHeart = tw("heart"), tAwk = tw("awkward"), tKids = tw("kids"), tBeam = tw("beam");
   const tRolls = tw("rolls"), tBorn = tw("born"), tTwo = tw("two"), tBrain = tw("brain"), tFif = tw("fifteen"), tFail = tw("failure"), tUK = tw("uk"), tTwice = tw("twice");
@@ -138,7 +138,7 @@ export const SheriffEp7: React.FC = () => {
 
   return <AbsoluteFill style={{ background: "#0a0a14", overflow: "hidden" }}>
     <AbsoluteFill style={{ transform: `translate(${Math.sin(f * 1.9) * shake}px, ${Math.cos(f * 2.3) * shake}px) scale(${1 + punch})` }}>
-      <OffthreadVideo src={staticFile("sheriff7/film.mp4")} muted style={{ width: 1080, height: 1920, objectFit: "cover" }} />
+      {bg ?? <OffthreadVideo src={staticFile("sheriff7/film.mp4")} muted style={{ width: 1080, height: 1920, objectFit: "cover" }} />}
       <AbsoluteFill style={{ background: "radial-gradient(ellipse 60% 40% at 50% 45%, transparent 30%, rgba(0,0,0,0.95))", opacity: hole }} />
     </AbsoluteFill>
     {hud}
